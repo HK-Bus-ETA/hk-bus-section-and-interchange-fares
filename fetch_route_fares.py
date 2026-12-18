@@ -25,7 +25,7 @@ MONEY = re.compile(r"\$\s*(\d+(?:\.\d+)?)")
 
 def fetch(url, *, optional=False):
     response = subprocess.run(
-        ["curl", "--silent", "--show-error", "--location", "--retry", "2",
+        ["curl", "--silent", "--show-error", "--location", "--retry", "9",
          "--retry-all-errors", "--max-time", "45", "--write-out", "\n%{http_code}", url],
         capture_output=True,
     )

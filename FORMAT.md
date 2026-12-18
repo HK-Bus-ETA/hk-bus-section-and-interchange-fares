@@ -24,3 +24,5 @@ In a joint file, each interchange entry groups the operator reports for one disp
 - Empty arrays mean the export found no usable records in the selected sources. For NLB, a PDF link can still be available under `sources` when the fare table layout yields no usable rows.
 
 Full exports mark a source with `status: "unavailable"` when an individual route request fails. During publishing, a route with verified prior data keeps that data and gets a `refresh` object containing `status: "stale"`, the attempt time, and the unavailable sources. A failed route catalogue fetch aborts the export.
+
+Each HTTP request allows up to 10 attempts. Retries use curl's exponential backoff starting at one second and honor the server's `Retry-After` header.
