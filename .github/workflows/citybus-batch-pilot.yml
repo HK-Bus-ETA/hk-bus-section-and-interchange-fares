@@ -43,12 +43,24 @@ jobs:
       - name: Allow a two-minute quiet period
         env:
           TWO_RUNNERS: ${{ inputs.two_runners }}
+          BATCH: ${{ matrix.batch }}
         run: |
-          sleep 120
           if [[ "$TWO_RUNNERS" == "true" ]]; then
-            # Align jobs in each wave to the next 30-second boundary.
-            now=$(date +%s)
-            sleep "$((30 - now % 30))"
+            # Anchor both runners in a wave to the same workflow start time.
+            started_at=$(curl --fail --silent --show-error --max-time 15 \
+              "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" |
+              jq -er '.run_started_at')
+            start_epoch=$(date --date="$started_at" +%s)
+            release_epoch=$((start_epoch + 210 + (BATCH - 1) / 2 * 180))
+            delay=$((release_epoch - $(date +%s)))
+            if (( delay < 120 )); then
+              echo "::error::Runner arrived too late for the scheduled wave and quiet period."
+              exit 1
+            fi
+            echo "Batch $BATCH Citybus release: $(date --utc --date="@$release_epoch" --iso-8601=seconds)"
+            sleep "$delay"
+          else
+            sleep 120
           fi
       - name: Check each fare source once
         env:
