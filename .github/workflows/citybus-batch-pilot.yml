@@ -7,10 +7,11 @@ on:
         description: Limit each runner to five source URLs
         type: boolean
         default: true
-      two_runners:
-        description: Run two five-request batches in parallel
-        type: boolean
-        default: false
+      runner_count:
+        description: Concurrent runners (ten tests 100 URLs; four tests 40 in five-request batches)
+        type: choice
+        options: ['1', '2', '4', '10']
+        default: '1'
 
 permissions:
   contents: read
@@ -25,33 +26,31 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     strategy:
-      max-parallel: ${{ inputs.two_runners && 2 || 1 }}
+      max-parallel: ${{ fromJSON(inputs.runner_count) }}
       fail-fast: true
       matrix:
-        include:
-          - batch: 1
-            routes: "1 10 101 101R 101X"
-          - batch: 2
-            routes: "102 102P 102R 103 104"
-          - batch: 3
-            routes: "104R 106 106A 106P 107"
-          - batch: 4
-            routes: "107P 109 11 110 111"
+        batch: ${{ fromJSON(inputs.runner_count == '10' && '[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20]' || inputs.runner_count == '4' && '[1,2,3,4,5,6,7,8]' || '[1,2,3,4]') }}
 
     steps:
       - uses: actions/checkout@v6
       - name: Allow a two-minute quiet period
         env:
-          TWO_RUNNERS: ${{ inputs.two_runners }}
+          RUNNER_COUNT: ${{ inputs.runner_count }}
           BATCH: ${{ matrix.batch }}
         run: |
-          if [[ "$TWO_RUNNERS" == "true" ]]; then
-            # Anchor both runners in a wave to the same workflow start time.
+          if (( RUNNER_COUNT > 1 )); then
+            # Anchor runners in each wave to the same workflow start time.
             started_at=$(curl --fail --silent --show-error --max-time 15 \
               "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" |
               jq -er '.run_started_at')
             start_epoch=$(date --date="$started_at" +%s)
-            release_epoch=$((start_epoch + 210 + (BATCH - 1) / 2 * 180))
+            lead=210
+            spacing=180
+            if (( RUNNER_COUNT >= 4 )); then
+              lead=300
+              spacing=240
+            fi
+            release_epoch=$((start_epoch + lead + (BATCH - 1) / RUNNER_COUNT * spacing))
             delay=$((release_epoch - $(date +%s)))
             if (( delay < 120 )); then
               echo "::error::Runner arrived too late for the scheduled wave and quiet period."
@@ -64,9 +63,8 @@ jobs:
           fi
       - name: Check each fare source once
         env:
-          ROUTES: ${{ matrix.routes }}
           BATCH: ${{ matrix.batch }}
-          FIVE_SOURCES: ${{ inputs.five_sources || inputs.two_runners }}
+          FIVE_SOURCES: ${{ inputs.five_sources || inputs.runner_count != '1' }}
         run: |
           python3 -u - <<'PY'
           from collections import Counter
@@ -76,13 +74,15 @@ jobs:
           from fetch_route_fares import citybus_source_urls
 
           batch = int(os.environ["BATCH"])
+          routes = (
+              "1 10 101 101R 101X 102 102P 102R 103 104 104R 106 106A 106P 107 107P 109 11 110 111 "
+              "111P 112 113 115 115P 116 117 118 118P 118R 12 12A 12M 13"
+          ).split()
           if os.environ["FIVE_SOURCES"] == "true":
-              # Match the first twenty URLs from the 15-request batch pilot.
-              routes = ["1", "10", "101", "101R", "101X", "102", "102P"]
               urls = [url for route in routes for url in citybus_source_urls(route)]
               urls = urls[(batch - 1) * 5:batch * 5]
           else:
-              urls = [url for route in os.environ["ROUTES"].split()
+              urls = [url for route in routes[(batch - 1) * 5:batch * 5]
                       for url in citybus_source_urls(route)]
           counters = Counter()
           stopped = False
