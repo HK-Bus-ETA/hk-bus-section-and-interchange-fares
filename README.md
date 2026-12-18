@@ -11,7 +11,7 @@ The [data branch](../../tree/data) is published at [bussifares.hkbuseta.com](htt
 - Joint KMB and Citybus: `/fares/joint/<route-number>.json`
 - New Lantao Bus: `/fares/nlb/<route-id>.json`
 
-GitHub Actions refreshes the data daily at **04:00 Hong Kong time (20:00 UTC the previous day)**.
+GitHub Actions refreshes the data daily at 04:00 Hong Kong time.
 
 ## Source and format
 
