@@ -13,6 +13,8 @@ import re
 import subprocess
 from tempfile import NamedTemporaryFile
 
+from citybus_requests import fetch_citybus_sources
+
 KMB = "https://www.kmb.hk/storage/"
 CITYBUS = "https://www.citybus.com.hk/"
 NLB = "https://www.nlb.com.hk/"
@@ -261,13 +263,24 @@ def kmb_route(route, sections, feeds, sources):
     return route, sections.get(route, []), transfers, sources if route in sections else []
 
 
-def citybus_route(route, allow_unavailable=False):
-    fare_url = f"{CITYBUS}app/newfare/data/{route}.json"
+def citybus_source_urls(route):
+    return (
+        f"{CITYBUS}app/newfare/data/{route}.json",
+        f"{CITYBUS}concessionApi/public/bbi/api/v1/route/en/{route}",
+        f"{CITYBUS}concessionApi/public/bbi/api/v1/route/tc/{route}",
+    )
+
+
+def citybus_route(route, allow_unavailable=False, fetched=None):
+    fare_url, en_url, zh_url = citybus_source_urls(route)
     sources = []
 
     def read_source(url, language=None):
         try:
-            return fetch_json(url, optional=True)
+            result = fetched[url] if fetched is not None else fetch_json(url, optional=True)
+            if isinstance(result, ValueError):
+                raise result
+            return result
         except (ValueError, subprocess.SubprocessError) as error:
             if not allow_unavailable:
                 raise
@@ -288,8 +301,7 @@ def citybus_route(route, allow_unavailable=False):
                     ))
 
     transfers = []
-    for language, locale in (("en", "en"), ("zh", "tc")):
-        url = f"{CITYBUS}concessionApi/public/bbi/api/v1/route/{locale}/{route}"
+    for language, url in (("en", en_url), ("zh", zh_url)):
         groups = read_source(url, language)
         if groups is None or groups == []:
             continue
@@ -312,6 +324,11 @@ def citybus_route(route, allow_unavailable=False):
     terms = [{"language": language, "sourceUrl": f"{CITYBUS}concession/{locale}/route/{route}"}
              for language, locale in (("en", "en"), ("zh", "tc"))]
     return route, sections, transfers, terms + sources
+
+
+def citybus_documents(routes, allow_unavailable):
+    results = fetch_citybus_sources([url for route in routes for url in citybus_source_urls(route)])
+    return {("ctb", route): citybus_route(route, allow_unavailable, results) for route in routes}
 
 
 def nlb_sections(layout, url):
@@ -596,6 +613,7 @@ def main():
         joint.update(joint_catalogue())
     with ThreadPoolExecutor(max_workers=6) as pool, ThreadPoolExecutor(max_workers=1) as citybus_pool:
         jobs = {}
+        citybus_job = None
         if args.kmb or joint or args.all:
             sections, feeds, sources = fetch_kmb()
             routes = {route.upper() for route in args.kmb} | joint
@@ -609,8 +627,7 @@ def main():
             routes = {route.upper() for route in args.citybus} | joint
             if args.all:
                 routes.update(item["route"] for item in fetch_json(CITYBUS_ROUTES)["data"])
-            for route in sorted(routes):
-                jobs["ctb", route] = citybus_pool.submit(citybus_route, route, args.all)
+            citybus_job = citybus_pool.submit(citybus_documents, sorted(routes), args.all)
         if args.nlb or args.all:
             catalogue = {str(item["routeId"]): item for item in fetch_json(NLB_ROUTES)["routes"]}
             unknown_ids = set(args.nlb) - catalogue.keys()
@@ -623,6 +640,8 @@ def main():
                 )
 
         documents = {key: job.result() for key, job in jobs.items()}
+        if citybus_job is not None:
+            documents.update(citybus_job.result())
     for route in sorted(joint):
         documents["joint", route] = joint_route(
             documents.pop(("kmb", route)), documents.pop(("ctb", route))

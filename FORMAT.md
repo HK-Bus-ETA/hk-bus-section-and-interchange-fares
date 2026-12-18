@@ -25,4 +25,4 @@ In a joint file, each interchange entry groups the operator reports for one disp
 
 Full exports mark a source with `status: "unavailable"` when an individual route request fails. During publishing, a route with verified prior data keeps that data and gets a `refresh` object containing `status: "stale"`, the attempt time, and the unavailable sources. A failed route catalogue fetch aborts the export.
 
-Each HTTP request allows up to 10 attempts. Retries use curl's exponential backoff starting at one second and honor the server's `Retry-After` header. Citybus fare requests run one at a time.
+Each HTTP request allows up to 10 attempts with exponential backoff starting at one second and support for the server's `Retry-After` header. Citybus fare requests run one at a time. Other Citybus sources can be fetched while a retry waits. Three consecutive connection failures pause the whole Citybus queue for 10 seconds, with longer pauses up to two minutes if failures continue. HTTP 429 pauses the queue for the retry delay. The Citybus batch has a 30-minute budget so unresolved sources can be reported without holding up publication.
