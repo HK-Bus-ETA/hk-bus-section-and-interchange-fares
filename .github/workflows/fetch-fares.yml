@@ -7,7 +7,6 @@ on:
 
 permissions:
   contents: write
-  pages: write
 
 concurrency:
   group: publish-bus-fares
@@ -24,11 +23,6 @@ jobs:
         with:
           ref: main
           path: source
-      - name: Check out published data
-        uses: actions/checkout@v6
-        with:
-          ref: data
-          path: published
       - name: Set up Python
         uses: actions/setup-python@v6
         with:
@@ -48,19 +42,7 @@ jobs:
           fi
           python3 fetch_route_fares.py "${args[@]}"
       - name: Update data branch
-        working-directory: published
-        shell: bash
-        run: |
-          mkdir -p fares
-          rsync -a --delete "$RUNNER_TEMP/route-fares/fares/" fares/
-          printf '%s\n' bussifares.hkbuseta.com > CNAME
-          touch .nojekyll
-          git add --all fares CNAME .nojekyll
-          if ! git diff --cached --quiet; then
-            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Update bus fare data'
-            git push origin HEAD:data
-          fi
-      - name: Rebuild GitHub Pages
+        working-directory: source
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
+        run: python3 publish_data.py "$RUNNER_TEMP/route-fares/fares"
