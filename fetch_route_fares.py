@@ -7,6 +7,7 @@ from datetime import datetime, timezone
 from decimal import Decimal
 import gzip
 from html.parser import HTMLParser
+from html import unescape
 import json
 from pathlib import Path
 import re
@@ -17,6 +18,7 @@ from citybus_requests import fetch_citybus_sources
 
 KMB = "https://www.kmb.hk/storage/"
 CITYBUS = "https://www.citybus.com.hk/"
+CITYBUS_TAP_AGAIN_INFO = CITYBUS + "en/uploadedPressRelease/22170_20260311_ENG.pdf"
 NLB = "https://www.nlb.com.hk/"
 KMB_ROUTES = "https://data.etabus.gov.hk/v1/transport/kmb/route/"
 NLB_ROUTES = "https://rt.data.gov.hk/v2/transport/nlb/route.php?action=list"
@@ -75,13 +77,16 @@ def leg(operator=None, route=None, direction=None, bound=None, description=None)
 
 def section(language, source, amount, description=None, *, origin=None, destination=None,
             day_description=None, conditions=None, source_fare_text=None,
-            kind="twoWaySectionFare"):
-    return {
+            kind="twoWaySectionFare", tap_again=None):
+    record = {
         "language": language, "sourceUrl": source, "kind": kind, "fareCents": amount,
         "description": description, "from": origin, "to": destination,
         "dayDescription": day_description, "conditions": conditions,
         "sourceFareText": source_fare_text,
     }
+    if tap_again is not None:
+        record["tapAgain"] = tap_again
+    return record
 
 
 def interchange(language, source, first, second, *, location=None, limit=None,
@@ -153,13 +158,20 @@ def kmb_sections(html, language, source):
     notes = []
     spans = {}
     instructions = re.search(r'<div class="inner-description">([^<]+)</div>', html)
+    scheme = clean(instructions[1]) if instructions else ""
+    stop_reader = re.search(r"validators? at the bus stops after alighting|下車後到指定", scheme, re.I)
 
     def save_group():
-        conditions = "\n".join(notes) or None
         for route, description, fare, raw in group:
+            marked = re.search(r"[*＊]", description + raw)
+            applicable_notes = [note for note in notes if marked or not note.startswith(("*", "＊"))]
+            onboard = any(re.search(r"onboard validator before alighting|落車前到車頭", note, re.I)
+                          for note in applicable_notes)
+            reader = "onboard" if onboard else "designatedStop" if stop_reader else None
             records.setdefault(route, []).append(
-                section(language, source, fare, description, conditions=conditions,
-                        source_fare_text=raw)
+                section(language, source, fare, description, conditions="\n".join(applicable_notes) or None,
+                        source_fare_text=raw, tap_again={"readers": [reader], "sourceUrl": source}
+                        if reader else None)
             )
         group.clear()
         notes.clear()
@@ -206,7 +218,7 @@ def kmb_sections(html, language, source):
         raise ValueError(f"No KMB section fares parsed from {source}")
     source_note = {
         "language": language, "sourceUrl": source,
-        "conditions": clean(instructions[1]) if instructions else None,
+        "conditions": scheme or None,
     }
     return records, source_note
 
@@ -271,6 +283,29 @@ def citybus_source_urls(route):
     )
 
 
+def citybus_section_fares(route, fare_url, fare_data):
+    sections = []
+    for row in fare_data[route]:
+        if str(row["two_way"]).lower() != "true":
+            continue
+        labels = {language: clean(row[f"route_desc_{language}"]) for language in ("en", "zh")}
+        readers = ["onboard"]
+        # The additional Route 73 validators cover the Cyberport Road to Wah Fu section.
+        if route == "73" and any(re.fullmatch(
+            r"(?:Cyberport(?: Road)?|數碼港(?:道)?)\s*>\s*"
+            r"(?:Wah Fu \(North\)|Wah Sang House|Wah Tai House|華富[（(]北[）)]|華生樓|華泰樓)"
+            r"\s*#?\d*", label, re.I
+        ) for label in labels.values()):
+            readers.append("designatedStop")
+        for language, description in labels.items():
+            sections.append(section(
+                language, fare_url, dollar_cents(row["fare"]), description,
+                source_fare_text=row["fare"],
+                tap_again={"readers": readers, "sourceUrl": CITYBUS_TAP_AGAIN_INFO},
+            ))
+    return sections
+
+
 def citybus_route(route, allow_unavailable=False, fetched=None):
     fare_url, en_url, zh_url = citybus_source_urls(route)
     sources = []
@@ -289,16 +324,7 @@ def citybus_route(route, allow_unavailable=False, fetched=None):
             return None
 
     fare_data = read_source(fare_url)
-    sections = []
-    if fare_data is not None:
-        for row in fare_data[route]:
-            if str(row["two_way"]).lower() == "true":
-                for language in ("en", "zh"):
-                    description = clean(row[f"route_desc_{language}"])
-                    sections.append(section(
-                        language, fare_url, dollar_cents(row["fare"]), description,
-                        source_fare_text=row["fare"],
-                    ))
+    sections = citybus_section_fares(route, fare_url, fare_data) if fare_data is not None else []
 
     transfers = []
     for language, url in (("en", en_url), ("zh", zh_url)):
@@ -412,6 +438,31 @@ def nlb_discount_amounts(text):
     return amounts
 
 
+def nlb_tap_again_fare(page, layout, route_url, fare_url):
+    fare_section = re.search(r'<section\b(?:(?!</section>)[\s\S])*?aria-label="Fare table"'
+                             r'(?:(?!</section>)[\s\S])*</section>', page, re.I)
+    page_text = unescape(re.sub(r"<[^>]+>", " ", fare_section[0])) if fare_section else ""
+    for raw_text, source in ((page_text, route_url), (layout, fare_url)):
+        text = clean(raw_text)
+        if not re.search(r"two[- ]way section(?:al)? fares?", text, re.I):
+            continue
+        for sentence in re.split(r"(?<=[.!?])\s+", text):
+            if re.search(r"\b(?:not|never|no need)\b", sentence, re.I):
+                continue
+            repeat = r"\b(?:re[- ]?tap|tap\b[^.!?]{0,100}\bagain)\b"
+            if not (re.search(rf"\b(?:must|should|required to|please)\s+{repeat}|^\s*{repeat}", sentence, re.I)
+                    and re.search(r"\b(?:before|when|after|upon) (?:alighting|getting off)\b", sentence, re.I)):
+                continue
+            readers = []
+            if re.search(r"on[- ]?board (?:reader|validator)|reader on (?:the )?bus", sentence, re.I):
+                readers.append("onboard")
+            if re.search(r"designated (?:bus )?stop|validator at (?:the )?(?:bus )?stop", sentence, re.I):
+                readers.append("designatedStop")
+            return section("en", source, None, "Two-way sectional fares", conditions=sentence,
+                           tap_again={"readers": readers, "sourceUrl": source})
+    return None
+
+
 def nlb_route(route_id, route, notices):
     number = route["routeNo"]
     route_url = f"{NLB}en/route/{route_id}"
@@ -419,6 +470,7 @@ def nlb_route(route_id, route, notices):
     page = fetch(route_url).decode("utf-8-sig")
     body = fetch(url, optional=True) if f"/route/{route_id}/fare-table" in page else None
     sections = []
+    layout = ""
     sources = [{"language": "en", "sourceUrl": route_url}]
     if body is not None:
         layout = subprocess.run(
@@ -427,6 +479,9 @@ def nlb_route(route_id, route, notices):
         ).stdout.decode()
         sections = nlb_sections(layout, url)
         sources.append({"language": None, "sourceUrl": url, "parsedFareRows": len(sections)})
+    tap_again = nlb_tap_again_fare(page, layout, route_url, url)
+    if tap_again is not None:
+        sections.append(tap_again)
     transfers = []
     route_pattern = re.compile(rf"(?<![A-Z0-9]){re.escape(number)}(?![A-Z0-9])", re.I)
     for language, source, rows, conditions in notices:
