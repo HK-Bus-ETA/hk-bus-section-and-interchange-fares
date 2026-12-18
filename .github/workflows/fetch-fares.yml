@@ -4,73 +4,86 @@ on:
   schedule:
     - cron: '0 20 * * *'
   workflow_dispatch:
-    inputs:
-      citybus_probe_only:
-        description: Compare serial Citybus requests with and without a two-second gap
-        type: boolean
-        default: false
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: publish-bus-fares
   cancel-in-progress: false
 
 jobs:
-  citybus-probe:
-    if: github.event_name == 'workflow_dispatch' && inputs.citybus_probe_only
+  prepare:
     runs-on: ubuntu-latest
-    permissions: {}
+    timeout-minutes: 5
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+      anchor: ${{ steps.plan.outputs.anchor }}
     steps:
-      - name: Compare Citybus request spacing
-        run: |
-          endpoints=(
-            concessionApi/public/bbi/api/v1/route/en/E21
-            concessionApi/public/bbi/api/v1/route/tc/E21
-            app/newfare/data/6.json
-            concessionApi/public/bbi/api/v1/route/en/101
-            concessionApi/public/bbi/api/v1/route/tc/101
-            app/newfare/data/8X.json
-          )
-          probe() {
-            local gap="$1" successes=0 endpoint
-            shift
-            for endpoint in "$@"; do
-              printf '[gap=%ss] Requesting %s\n' "$gap" "$endpoint"
-              if curl --fail --silent --show-error --max-time 20 \
-                --output "$RUNNER_TEMP/citybus-probe.json" \
-                --write-out 'HTTP %{http_code}, %{time_total}s\n' \
-                "https://www.citybus.com.hk/$endpoint" \
-                && jq -e '(type == "object" or type == "array") and length > 0' \
-                  "$RUNNER_TEMP/citybus-probe.json" >/dev/null; then
-                successes=$((successes + 1))
-              fi
-              sleep "$gap"
-            done
-            printf '[gap=%ss] %s/%s endpoints returned valid fare JSON\n' "$gap" "$successes" "$#"
-          }
-          probe 0 "${endpoints[@]}"
-          sleep 5
-          probe 2 "${endpoints[5]}" "${endpoints[4]}" "${endpoints[3]}" \
-            "${endpoints[2]}" "${endpoints[1]}" "${endpoints[0]}"
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Plan Citybus and joint routes
+        id: plan
+        run: python3 citybus_full_export.py prepare
+      - uses: actions/upload-artifact@v4
+        with:
+          name: citybus-plan
+          path: citybus-plan.json
+          if-no-files-found: error
+          retention-days: 3
 
-  fetch-and-publish:
-    if: github.event_name != 'workflow_dispatch' || !inputs.citybus_probe_only
+  batch:
+    name: Citybus batch ${{ matrix.batch }}
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      max-parallel: 10
+      fail-fast: true
+      matrix: ${{ fromJSON(needs.prepare.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Request scheduled batch
+        env:
+          BATCH: ${{ matrix.batch }}
+          ANCHOR: ${{ needs.prepare.outputs.anchor }}
+          URLS: ${{ toJSON(matrix.urls) }}
+        run: python3 citybus_full_export.py batch "$BATCH" "$ANCHOR" "$URLS"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: citybus-batch-${{ matrix.batch }}
+          path: batch-*.json
+          if-no-files-found: error
+          retention-days: 3
+
+  publish:
+    name: Refresh and publish all fares
+    needs: [prepare, batch]
     runs-on: ubuntu-latest
     timeout-minutes: 45
-
+    permissions:
+      contents: write
     steps:
-      - name: Check out code
-        uses: actions/checkout@v6
+      - uses: actions/checkout@v6
         with:
-          ref: main
-          path: source
-      - name: Check out the previous publication
-        uses: actions/checkout@v6
+          persist-credentials: false
+      - uses: actions/checkout@v6
         with:
           ref: data
           path: previous
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: citybus-plan
+          path: plan
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: citybus-batch-*
+          path: fragments
+          merge-multiple: true
       - name: Set up Python
         uses: actions/setup-python@v6
         with:
@@ -80,7 +93,6 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y poppler-utils
       - name: Fetch and process fares
-        working-directory: source
         shell: bash
         run: |
           # NLB omits the GoDaddy intermediate in its server certificate chain.
@@ -91,13 +103,13 @@ jobs:
           export CURL_CA_BUNDLE="$RUNNER_TEMP/curl-ca-bundle.pem"
           cat /etc/ssl/certs/ca-certificates.crt "$issuer" > "$CURL_CA_BUNDLE"
           mapfile -t notices < <(sed -e 's/#.*//' -e '/^[[:space:]]*$/d' nlb-notices.txt)
-          args=(--all --output "$RUNNER_TEMP/route-fares")
+          args=(--all --output "$RUNNER_TEMP/route-fares"
+                --citybus-batches plan/citybus-plan.json fragments)
           if (( ${#notices[@]} )); then
             args+=(--nlb-notice "${notices[@]}")
           fi
           python3 fetch_route_fares.py "${args[@]}"
       - name: Update data branch
-        working-directory: source
         env:
           GH_TOKEN: ${{ github.token }}
-        run: python3 publish_data.py "$RUNNER_TEMP/route-fares/fares" --previous ../previous/fares
+        run: python3 publish_data.py "$RUNNER_TEMP/route-fares/fares" --previous previous/fares
