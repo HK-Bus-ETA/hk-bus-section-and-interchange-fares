@@ -10024,5 +10024,23 @@
       "sourceUrl": "https://www.citybus.com.hk/concession/tc/route/680",
       "sourceOperator": "ctb"
     }
-  ]
+  ],
+  "refresh": {
+    "status": "stale",
+    "attemptedAt": "2026-12-18T23:39:51+00:00",
+    "unavailableSources": [
+      {
+        "language": null,
+        "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/680.json",
+        "status": "unavailable",
+        "sourceOperator": "ctb"
+      },
+      {
+        "language": "en",
+        "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/680",
+        "status": "unavailable",
+        "sourceOperator": "ctb"
+      }
+    ]
+  }
 }
