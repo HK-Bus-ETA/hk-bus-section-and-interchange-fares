@@ -1,0 +1,92 @@
+name: Citybus Full Export
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish-bus-fares
+  cancel-in-progress: false
+
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+      anchor: ${{ steps.plan.outputs.anchor }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Plan Citybus and joint routes
+        id: plan
+        run: python3 citybus_full_export.py prepare
+      - uses: actions/upload-artifact@v4
+        with:
+          name: citybus-plan
+          path: citybus-plan.json
+          if-no-files-found: error
+          retention-days: 3
+
+  batch:
+    name: Citybus batch ${{ matrix.batch }}
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      max-parallel: 10
+      fail-fast: true
+      matrix: ${{ fromJSON(needs.prepare.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Request scheduled batch
+        env:
+          BATCH: ${{ matrix.batch }}
+          ANCHOR: ${{ needs.prepare.outputs.anchor }}
+          URLS: ${{ toJSON(matrix.urls) }}
+        run: python3 citybus_full_export.py batch "$BATCH" "$ANCHOR" "$URLS"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: citybus-batch-${{ matrix.batch }}
+          path: batch-*.json
+          if-no-files-found: error
+          retention-days: 3
+
+  publish:
+    name: Assemble and publish Citybus fares
+    needs: [prepare, batch]
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          ref: data
+          path: previous
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: citybus-plan
+          path: plan
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: citybus-batch-*
+          path: fragments
+          merge-multiple: true
+      - name: Assemble full fare snapshot
+        run: |
+          python3 citybus_full_export.py assemble plan/citybus-plan.json fragments \
+            previous/fares "$RUNNER_TEMP/route-fares"
+      - name: Update data branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 publish_data.py "$RUNNER_TEMP/route-fares/fares" --previous previous/fares
