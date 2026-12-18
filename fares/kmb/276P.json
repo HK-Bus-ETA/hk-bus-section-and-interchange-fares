@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-18T15:13:58+00:00",
+  "retrievedAt": "2026-12-18T16:15:51+00:00",
   "route": {
     "operator": "kmb",
     "id": "276P",
@@ -9,38 +9,76 @@
   "sectionFares": [
     {
       "language": "zh",
-      "sourceUrl": "https://www.kmb.hk/storage/scheme_shortdistance.html",
+      "sourceUrl": "https://search.kmb.hk/KMBWebSite/AnnouncementPicture.ashx?url=1748219599.html",
       "kind": "twoWaySectionFare",
       "fareCents": 510,
-      "description": "天水圍站 至 元朗形點",
+      "description": "屏廈路近天水圍站總站(屏欣苑) / 天福路近天祐苑 / 洪元路近洪福邨 / 洪福邨巴士總站 / 青山公路近洪水橋站(往屯門方向) / 青山公路近洪水橋站(往元朗方向) / 青山公路近大道村 / 宏達路近鳳池村 / 媽橫路近山水樓 / 青山公路近水邊圍邨 / 元朗西巴士總站 / 青山公路近谷亭街 / 青山公路近喜利徑 / 青山公路近同樂街 / 朗日路近形點II / 元朗站總站 / 形點交通交匯處",
       "from": null,
       "to": null,
       "dayDescription": null,
-      "conditions": "# 上述分段收費不可與巴士轉乘優惠同時使用",
+      "conditions": "276P 往上水\n乘客須使用有效八達通卡或電子支付(九巴月票除外)上車時先繳付車費，並於落車時以同一付款方式再次確認，方可獲得回贈金額。",
       "sourceFareText": "$5.1",
       "tapAgain": {
         "readers": [
           "designatedStop"
         ],
-        "sourceUrl": "https://www.kmb.hk/storage/scheme_shortdistance.html"
+        "sourceUrl": "https://search.kmb.hk/KMBWebSite/AnnouncementPicture.ashx?url=1748219599.html",
+        "locations": [
+          "屏廈路近天水圍站總站(屏欣苑)",
+          "天福路近天祐苑",
+          "洪元路近洪福邨",
+          "洪福邨巴士總站",
+          "青山公路近洪水橋站(往屯門方向)",
+          "青山公路近洪水橋站(往元朗方向)",
+          "青山公路近大道村",
+          "宏達路近鳳池村",
+          "媽橫路近山水樓",
+          "青山公路近水邊圍邨",
+          "元朗西巴士總站",
+          "青山公路近谷亭街",
+          "青山公路近喜利徑",
+          "青山公路近同樂街",
+          "朗日路近形點II",
+          "元朗站總站",
+          "形點交通交匯處"
+        ]
       }
     },
     {
       "language": "en",
-      "sourceUrl": "https://www.kmb.hk/storage/en.scheme_shortdistance.html",
+      "sourceUrl": "https://search.kmb.hk/KMBWebSite/AnnouncementPicture.ashx?url=1748219599.html",
       "kind": "twoWaySectionFare",
       "fareCents": 510,
-      "description": "From Tin Shui Wai Station to Yuen Long (YOHO MALL)",
+      "description": "Ping Ha Road near Tin Shui Wai Station Bus Terminus (Ping Yan Court) / Tin Fuk Road near Tin Yau Court / Hung Yuen Road near Hung Fuk Estate / Hung Fuk Estate Bus Terminus / Castle Peak Road (Tuen Mun bound) near Hung Shui Kiu Station / Castle Peak Road (Yuen Long bound) near Hung Shui Kiu Station / Castle Peak Road near Tai Tao Tsuen / Wang Tat Road near Fung Chi Tsuen / Ma Wang Road near San Shui House / Castle Peak Road near Shui Pin Wai Estate / Yuen Long West Bus Terminus / Castle Peak Road near Kuk Ting Street / Castle Peak Road near Hi Lee Path / Castle Peak Road near Tung Lok Street / Long Yat Road near YOHO Mall II / Yuen Long Station Bus Terminus / YOHO Mall Transport Interchange",
       "from": null,
       "to": null,
       "dayDescription": null,
-      "conditions": "# The above fare concession cannot be used with the bus-bus-interchange discount at the same time",
+      "conditions": "276P to Sheung Shui\nPassengers who would like to enjoy the section fare discount should tap the same Octopus card or E-payment method they used when boarding when they alight. The processor will then rebate the discount amount.",
       "sourceFareText": "$5.1",
       "tapAgain": {
         "readers": [
           "designatedStop"
         ],
-        "sourceUrl": "https://www.kmb.hk/storage/en.scheme_shortdistance.html"
+        "sourceUrl": "https://search.kmb.hk/KMBWebSite/AnnouncementPicture.ashx?url=1748219599.html",
+        "locations": [
+          "Ping Ha Road near Tin Shui Wai Station Bus Terminus (Ping Yan Court)",
+          "Tin Fuk Road near Tin Yau Court",
+          "Hung Yuen Road near Hung Fuk Estate",
+          "Hung Fuk Estate Bus Terminus",
+          "Castle Peak Road (Tuen Mun bound) near Hung Shui Kiu Station",
+          "Castle Peak Road (Yuen Long bound) near Hung Shui Kiu Station",
+          "Castle Peak Road near Tai Tao Tsuen",
+          "Wang Tat Road near Fung Chi Tsuen",
+          "Ma Wang Road near San Shui House",
+          "Castle Peak Road near Shui Pin Wai Estate",
+          "Yuen Long West Bus Terminus",
+          "Castle Peak Road near Kuk Ting Street",
+          "Castle Peak Road near Hi Lee Path",
+          "Castle Peak Road near Tung Lok Street",
+          "Long Yat Road near YOHO Mall II",
+          "Yuen Long Station Bus Terminus",
+          "YOHO Mall Transport Interchange"
+        ]
       }
     }
   ],
@@ -188,7 +226,7 @@
         },
         "sourceText": "減 $10.2"
       },
-      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -304,7 +342,7 @@
         },
         "sourceText": "免費"
       },
-      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -768,7 +806,7 @@
         },
         "sourceText": "減 $10.5"
       },
-      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -1145,7 +1183,7 @@
         },
         "sourceText": "減 $4.2"
       },
-      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -1696,7 +1734,7 @@
         },
         "sourceText": "減 $4.2"
       },
-      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -1841,7 +1879,7 @@
         },
         "sourceText": "減 $4.2"
       },
-      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -1986,7 +2024,7 @@
         },
         "sourceText": "減 $4.3"
       },
-      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -2044,7 +2082,7 @@
         },
         "sourceText": "減 $5.1"
       },
-      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -2305,7 +2343,7 @@
         },
         "sourceText": "減 $10.5"
       },
-      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -2537,7 +2575,7 @@
         },
         "sourceText": "減 $10.5"
       },
-      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -2716,14 +2754,7 @@
   ],
   "sources": [
     {
-      "language": "zh",
-      "sourceUrl": "https://www.kmb.hk/storage/scheme_shortdistance.html",
-      "conditions": "為提升社區內的交通連繫，九巴推出「區域性短途分段收費計劃」。當乘客選搭計劃涵蓋的巴士路線，上車時先以八達通卡或「e度嘟」電子支付系統繳付全程車資，然後下車後到指定一站式感應器，拍八達通、信用卡或流動裝置，或掃瞄二維碼，即可獲退回部份車資，享受短途分段優惠。"
-    },
-    {
-      "language": "en",
-      "sourceUrl": "https://www.kmb.hk/storage/en.scheme_shortdistance.html",
-      "conditions": "To strengthen the intra-district transportation network, KMB has launched the \"Regional Short-haul Two-way Section Fare Scheme\". When passengers get a ride on designated routes under the scheme, they must pay the full fare first when they are on board using an Octopus card or e-payment system. By tapping the Octopus card, a contactless credit card, or a mobile device, or by scanning the QR code on designated one-stop validators at the bus stops after alighting, passengers can automatically receive the fare difference return and enjoy the short-journey section discount."
+      "sourceUrl": "https://search.kmb.hk/KMBWebSite/AnnouncementPicture.ashx?url=1748219599.html"
     }
   ]
 }

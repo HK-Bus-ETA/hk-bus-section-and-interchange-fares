@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-18T15:13:58+00:00",
+  "retrievedAt": "2026-12-18T16:15:51+00:00",
   "route": {
     "operator": "kmb",
     "id": "63",
@@ -9,74 +9,50 @@
   "sectionFares": [
     {
       "language": "zh",
-      "sourceUrl": "https://www.kmb.hk/storage/scheme_shortdistance.html",
+      "sourceUrl": "https://search.kmb.hk/KMBWebSite/AnnouncementPicture.ashx?url=1776130875.html",
       "kind": "twoWaySectionFare",
       "fareCents": 720,
-      "description": "元朗朗天苑 至 屯門華都花園",
+      "description": "洪天路近洪福邨 / 屯門公路近屯仁街 / 屯發路近華都花園 / 屯門市中心巴士總站",
       "from": null,
       "to": null,
       "dayDescription": null,
-      "conditions": "# 上述分段收費不可與巴士轉乘優惠同時使用",
-      "sourceFareText": "$7.2",
+      "conditions": "63 往屯門公路轉車站\n乘客須使用有效八達通卡或電子支付(九巴月票除外)上車時先繳付車費，並於落車後使用同一付款方式於上述指定位置重新確認，方可獲得回贈金額。優惠不可與巴士轉乘優惠同時使用。",
+      "sourceFareText": "洪天路前上車: $7.2 / 洪天路或以後上車: $5.7",
       "tapAgain": {
         "readers": [
           "designatedStop"
         ],
-        "sourceUrl": "https://www.kmb.hk/storage/scheme_shortdistance.html"
-      }
-    },
-    {
-      "language": "zh",
-      "sourceUrl": "https://www.kmb.hk/storage/scheme_shortdistance.html",
-      "kind": "twoWaySectionFare",
-      "fareCents": 570,
-      "description": "洪天路洪福邨 至 屯門華都花園",
-      "from": null,
-      "to": null,
-      "dayDescription": null,
-      "conditions": "# 上述分段收費不可與巴士轉乘優惠同時使用",
-      "sourceFareText": "$5.7",
-      "tapAgain": {
-        "readers": [
-          "designatedStop"
-        ],
-        "sourceUrl": "https://www.kmb.hk/storage/scheme_shortdistance.html"
+        "sourceUrl": "https://search.kmb.hk/KMBWebSite/AnnouncementPicture.ashx?url=1776130875.html",
+        "locations": [
+          "洪天路近洪福邨",
+          "屯門公路近屯仁街",
+          "屯發路近華都花園",
+          "屯門市中心巴士總站"
+        ]
       }
     },
     {
       "language": "en",
-      "sourceUrl": "https://www.kmb.hk/storage/en.scheme_shortdistance.html",
+      "sourceUrl": "https://search.kmb.hk/KMBWebSite/AnnouncementPicture.ashx?url=1776130875.html",
       "kind": "twoWaySectionFare",
       "fareCents": 720,
-      "description": "From Long Tin Court to Waldorf Garden",
+      "description": "Hung Tin Road near Hung Fuk Estate / Tuen Mun Road near Tuen Yan Street / Tuen Fat Road near Waldorf Garden / Tuen Mun Central bus terminus",
       "from": null,
       "to": null,
       "dayDescription": null,
-      "conditions": "# The above fare concession cannot be used with the bus-bus-interchange discount at the same time",
-      "sourceFareText": "$7.2",
+      "conditions": "63 to Tuen Mun Road BBI\nPassengers who would like to enjoy the section fare discount should tap the Octopus card or E-payment method when boarding. This discount will be rebated after getting off the bus and re-validate with the same payment method at the above designated locations. This concession cannot be used with the Bus-bus interchange discount at the same time.",
+      "sourceFareText": "Boarding before Hung Tin Road: $7.2 Boarding at or after Hung Tin Road: $5.7",
       "tapAgain": {
         "readers": [
           "designatedStop"
         ],
-        "sourceUrl": "https://www.kmb.hk/storage/en.scheme_shortdistance.html"
-      }
-    },
-    {
-      "language": "en",
-      "sourceUrl": "https://www.kmb.hk/storage/en.scheme_shortdistance.html",
-      "kind": "twoWaySectionFare",
-      "fareCents": 570,
-      "description": "From Hung Tin Road Hung Fuk Estate to Waldorf Garden",
-      "from": null,
-      "to": null,
-      "dayDescription": null,
-      "conditions": "# The above fare concession cannot be used with the bus-bus-interchange discount at the same time",
-      "sourceFareText": "$5.7",
-      "tapAgain": {
-        "readers": [
-          "designatedStop"
-        ],
-        "sourceUrl": "https://www.kmb.hk/storage/en.scheme_shortdistance.html"
+        "sourceUrl": "https://search.kmb.hk/KMBWebSite/AnnouncementPicture.ashx?url=1776130875.html",
+        "locations": [
+          "Hung Tin Road near Hung Fuk Estate",
+          "Tuen Mun Road near Tuen Yan Street",
+          "Tuen Fat Road near Waldorf Garden",
+          "Tuen Mun Central bus terminus"
+        ]
       }
     }
   ],
@@ -224,7 +200,7 @@
         },
         "sourceText": "兩程合共 $14.6"
       },
-      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -282,7 +258,7 @@
         },
         "sourceText": "兩程合共 $10.8"
       },
-      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -340,7 +316,7 @@
         },
         "sourceText": "兩程合共 $14.6"
       },
-      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -398,7 +374,7 @@
         },
         "sourceText": "兩程合共 $14.6"
       },
-      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -746,7 +722,7 @@
         },
         "sourceText": "兩程合共 $12.6"
       },
-      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -1007,7 +983,7 @@
         },
         "sourceText": "兩程合共 $18.8"
       },
-      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -1268,7 +1244,7 @@
         },
         "sourceText": "兩程合共 $20.8"
       },
-      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -1587,7 +1563,7 @@
         },
         "sourceText": "兩程合共 $24.0"
       },
-      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -1703,7 +1679,7 @@
         },
         "sourceText": "減 $10.2"
       },
-      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -1819,7 +1795,7 @@
         },
         "sourceText": "減 $10.2"
       },
-      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -1993,7 +1969,7 @@
         },
         "sourceText": "減 $10.2"
       },
-      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -2022,7 +1998,7 @@
         },
         "sourceText": "減 $10.2"
       },
-      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -2225,7 +2201,7 @@
         },
         "sourceText": "兩程合共 $14.8"
       },
-      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -2312,7 +2288,7 @@
         },
         "sourceText": "兩程合共 $35.7"
       },
-      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -2341,7 +2317,7 @@
         },
         "sourceText": "減 $2.0"
       },
-      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -2399,7 +2375,7 @@
         },
         "sourceText": "減 $2.0"
       },
-      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -2689,7 +2665,7 @@
         },
         "sourceText": "減 $10.2"
       },
-      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -2747,7 +2723,7 @@
         },
         "sourceText": "減 $10.2"
       },
-      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -2897,14 +2873,7 @@
   ],
   "sources": [
     {
-      "language": "zh",
-      "sourceUrl": "https://www.kmb.hk/storage/scheme_shortdistance.html",
-      "conditions": "為提升社區內的交通連繫，九巴推出「區域性短途分段收費計劃」。當乘客選搭計劃涵蓋的巴士路線，上車時先以八達通卡或「e度嘟」電子支付系統繳付全程車資，然後下車後到指定一站式感應器，拍八達通、信用卡或流動裝置，或掃瞄二維碼，即可獲退回部份車資，享受短途分段優惠。"
-    },
-    {
-      "language": "en",
-      "sourceUrl": "https://www.kmb.hk/storage/en.scheme_shortdistance.html",
-      "conditions": "To strengthen the intra-district transportation network, KMB has launched the \"Regional Short-haul Two-way Section Fare Scheme\". When passengers get a ride on designated routes under the scheme, they must pay the full fare first when they are on board using an Octopus card or e-payment system. By tapping the Octopus card, a contactless credit card, or a mobile device, or by scanning the QR code on designated one-stop validators at the bus stops after alighting, passengers can automatically receive the fare difference return and enjoy the short-journey section discount."
+      "sourceUrl": "https://search.kmb.hk/KMBWebSite/AnnouncementPicture.ashx?url=1776130875.html"
     }
   ]
 }
