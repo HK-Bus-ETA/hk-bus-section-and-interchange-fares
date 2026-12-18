@@ -234,6 +234,9 @@ def kmb_notice_pdf_blocks(data):
             if row:
                 fares.append(("row", [(1, row[1]), (1, row[2])]))
         if fares:
+            for line in lines:
+                if re.search(r"Card Reader Location|拍卡機位置", line, re.I):
+                    yield "p", clean(line)
             yield from fares
         elif paragraph.strip():
             yield "p", clean(paragraph)
@@ -244,21 +247,28 @@ def kmb_notice_sections(data, route, source):
               else PublishedTables(data.decode("utf-8-sig")).blocks)
     records = []
     heading = language = current_route = None
+    location_table = False
     pending = []
     direction = re.compile(r"^(?:Route\s+|路線\s*)?([A-Z]*\d+[A-Z]*)\s+(往|to\s+|towards\s+)", re.I)
+    reader_header = re.compile(r"Card Reader Location|拍卡機位置", re.I)
     for tag, value in blocks:
         destination = direction.match(value) if tag == "p" else None
         if destination:
             heading = value
             current_route = destination[1].upper()
             language = "zh" if destination[2] == "往" else "en"
+            location_table = False
             continue
         if heading and tag == "row" and len(value) == 2:
             (_, description), (_, raw_fare) = value
+            if reader_header.search(description):
+                location_table = True
             match = MONEY.search(raw_fare)
             if match and description:
                 pending.append((current_route, language, heading, description,
-                                dollar_cents(match[1]), raw_fare))
+                                dollar_cents(match[1]), raw_fare, location_table))
+        elif tag == "p" and reader_header.search(value):
+            location_table = True
         elif tag == "p" and pending:
             instruction_language = "zh" if re.search(r"[\u3400-\u9fff]", value) else "en"
             after_boarding = re.search(
@@ -274,37 +284,42 @@ def kmb_notice_sections(data, route, source):
                 readers.append("onboard")
             if re.search(r"designated (?:bus )?(?:stops?|locations?)|指定(?:巴士)?(?:車站|位置|感應器)", value, re.I):
                 readers.append("designatedStop")
-            records.extend(section(
-                lang, source, amount, description, conditions=f"{bound}\n{value}",
-                source_fare_text=raw, tap_again={"readers": readers, "sourceUrl": source},
-            ) for number, lang, bound, description, amount, raw in pending
-                           if number == route and lang == instruction_language)
+            for number, lang, bound, description, amount, raw, location_only in pending:
+                if number != route or lang != instruction_language:
+                    continue
+                applicable_readers = list(dict.fromkeys(readers + (["designatedStop"] if location_only else [])))
+                row = section(
+                    lang, source, amount, description, conditions=f"{bound}\n{value}",
+                    source_fare_text=raw, tap_again={"readers": applicable_readers, "sourceUrl": source},
+                )
+                if location_only:
+                    row["noticeLocationOnly"] = True
+                records.append(row)
             pending = [entry for entry in pending if entry[1] != instruction_language]
     return records
 
 
 def merge_kmb_section_fares(regional_rows, notice_rows):
+    def label(text):
+        text = re.sub(r"^from\s+", "", (text or "").casefold())
+        return re.sub(r"[^\w]+", "", text)
+
     merged = list(regional_rows)
     for row in notice_rows:
-        label = re.sub(r"[^\w]+", "", row["description"].casefold())
         readers = row["tapAgain"]["readers"]
         same_fare = [
             existing for existing in merged
             if existing["language"] == row["language"] and existing["fareCents"] == row["fareCents"]
-            and (existing.get("tapAgain") or {}).get("readers") == readers
+            and (not readers or (existing.get("tapAgain") or {}).get("readers") == readers)
         ]
-        if any(existing["description"] == row["description"] and
+        if any(label(existing["description"]) == label(row["description"]) and
                (existing["sourceUrl"] != row["sourceUrl"] or existing["conditions"] == row["conditions"])
                for existing in same_fare):
             continue
-        # Some stop-validator notices name only the alighting stop in an existing regional offer.
-        if readers == ["designatedStop"] and any(
-            (existing["description"] or "").casefold() and
-            re.sub(r"[^\w]+", "", existing["description"].casefold()).endswith(label)
-            for existing in same_fare
-        ):
+        # Validator-location notices supplement matching regional offers without adding a fare row.
+        if row.get("noticeLocationOnly") and any(existing in regional_rows for existing in same_fare):
             continue
-        merged.append(row)
+        merged.append({key: value for key, value in row.items() if key != "noticeLocationOnly"})
     return merged
 
 
