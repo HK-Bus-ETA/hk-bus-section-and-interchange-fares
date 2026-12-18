@@ -261,9 +261,21 @@ def kmb_route(route, sections, feeds, sources):
     return route, sections.get(route, []), transfers, sources if route in sections else []
 
 
-def citybus_route(route):
+def citybus_route(route, allow_unavailable=False):
     fare_url = f"{CITYBUS}app/newfare/data/{route}.json"
-    fare_data = fetch_json(fare_url, optional=True)
+    sources = []
+
+    def read_source(url, language=None):
+        try:
+            return fetch_json(url, optional=True)
+        except (ValueError, subprocess.SubprocessError) as error:
+            if not allow_unavailable:
+                raise
+            print(f"::warning::{str(error).splitlines()[0]}", flush=True)
+            sources.append({"language": language, "sourceUrl": url, "status": "unavailable"})
+            return None
+
+    fare_data = read_source(fare_url)
     sections = []
     if fare_data is not None:
         for row in fare_data[route]:
@@ -278,7 +290,7 @@ def citybus_route(route):
     transfers = []
     for language, locale in (("en", "en"), ("zh", "tc")):
         url = f"{CITYBUS}concessionApi/public/bbi/api/v1/route/{locale}/{route}"
-        groups = fetch_json(url, optional=True)
+        groups = read_source(url, language)
         if groups is None or groups == []:
             continue
         for group in groups.values():
@@ -299,7 +311,7 @@ def citybus_route(route):
                 ))
     terms = [{"language": language, "sourceUrl": f"{CITYBUS}concession/{locale}/route/{route}"}
              for language, locale in (("en", "en"), ("zh", "tc"))]
-    return route, sections, transfers, terms
+    return route, sections, transfers, terms + sources
 
 
 def nlb_sections(layout, url):
@@ -545,6 +557,18 @@ def joint_catalogue():
     return routes
 
 
+def nlb_route_with_status(route_id, route, notices, allow_unavailable):
+    try:
+        return nlb_route(route_id, route, notices)
+    except (ValueError, subprocess.SubprocessError) as error:
+        if not allow_unavailable:
+            raise
+        print(f"::warning::NLB {route_id}: {str(error).splitlines()[0]}", flush=True)
+        return route["routeNo"], [], [], [{
+            "language": None, "sourceUrl": f"{NLB}en/route/{route_id}", "status": "unavailable",
+        }]
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, required=True, help="root for fares/")
@@ -586,7 +610,7 @@ def main():
             if args.all:
                 routes.update(item["route"] for item in fetch_json(CITYBUS_ROUTES)["data"])
             for route in sorted(routes):
-                jobs["ctb", route] = pool.submit(citybus_route, route)
+                jobs["ctb", route] = pool.submit(citybus_route, route, args.all)
         if args.nlb or args.all:
             catalogue = {str(item["routeId"]): item for item in fetch_json(NLB_ROUTES)["routes"]}
             unknown_ids = set(args.nlb) - catalogue.keys()
@@ -594,7 +618,9 @@ def main():
                 parser.error(f"unknown NLB route IDs: {', '.join(sorted(unknown_ids))}")
             notices = [row for result in pool.map(nlb_notice, dict.fromkeys(args.nlb_notice)) for row in result]
             for route_id in sorted(catalogue if args.all else set(args.nlb)):
-                jobs["nlb", route_id] = pool.submit(nlb_route, route_id, catalogue[route_id], notices)
+                jobs["nlb", route_id] = pool.submit(
+                    nlb_route_with_status, route_id, catalogue[route_id], notices, args.all
+                )
 
         documents = {key: job.result() for key, job in jobs.items()}
     for route in sorted(joint):

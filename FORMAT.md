@@ -23,4 +23,4 @@ In a joint file, each interchange entry groups the operator reports for one disp
 - Each record has a language and source URL. The same offer can appear once in each available language. Use `sources` for route-level terms and source material. KMB's interchange feed currently supplies Chinese route and location labels. NLB notices may describe several routes or both directions in the same table, so use the leg descriptions to determine applicability.
 - Empty arrays mean the export found no usable records in the selected sources. For NLB, a PDF link can still be available under `sources` when the fare table layout yields no usable rows.
 
-Transient fetch failures abort generation before existing route files are replaced. Each file is written atomically.
+Full exports mark a source with `status: "unavailable"` when an individual route request fails. During publishing, a route with verified prior data keeps that data and gets a `refresh` object containing `status: "stale"`, the attempt time, and the unavailable sources. A failed route catalogue fetch aborts the export.
