@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-18T08:16:41+00:00",
+  "retrievedAt": "2026-12-18T15:13:58+00:00",
   "route": {
     "operator": "kmb",
     "id": "290A",
@@ -16,8 +16,14 @@
       "from": null,
       "to": null,
       "dayDescription": null,
-      "conditions": "# 上述分段收費不可與巴士轉乘優惠同時使用\n*乘客需要在落車前到車頭的八達通機拍卡確認",
-      "sourceFareText": "$5.8"
+      "conditions": "# 上述分段收費不可與巴士轉乘優惠同時使用",
+      "sourceFareText": "$5.8",
+      "tapAgain": {
+        "readers": [
+          "designatedStop"
+        ],
+        "sourceUrl": "https://www.kmb.hk/storage/scheme_shortdistance.html"
+      }
     },
     {
       "language": "en",
@@ -28,8 +34,14 @@
       "from": null,
       "to": null,
       "dayDescription": null,
-      "conditions": "# The above fare concession cannot be used with the bus-bus-interchange discount at the same time\n*Passengers are required to tap the Octopus card or e-payment system again on the onboard validator before alighting to enjoy the sectional fare discount.",
-      "sourceFareText": "$5.8"
+      "conditions": "# The above fare concession cannot be used with the bus-bus-interchange discount at the same time",
+      "sourceFareText": "$5.8",
+      "tapAgain": {
+        "readers": [
+          "designatedStop"
+        ],
+        "sourceUrl": "https://www.kmb.hk/storage/en.scheme_shortdistance.html"
+      }
     }
   ],
   "interchanges": [

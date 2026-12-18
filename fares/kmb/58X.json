@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-18T08:16:41+00:00",
+  "retrievedAt": "2026-12-18T15:13:58+00:00",
   "route": {
     "operator": "kmb",
     "id": "58X",
@@ -17,7 +17,13 @@
       "to": null,
       "dayDescription": null,
       "conditions": "# 上述分段收費不可與巴士轉乘優惠同時使用",
-      "sourceFareText": "$5.1"
+      "sourceFareText": "$5.1",
+      "tapAgain": {
+        "readers": [
+          "designatedStop"
+        ],
+        "sourceUrl": "https://www.kmb.hk/storage/scheme_shortdistance.html"
+      }
     },
     {
       "language": "en",
@@ -29,7 +35,13 @@
       "to": null,
       "dayDescription": null,
       "conditions": "# The above fare concession cannot be used with the bus-bus-interchange discount at the same time",
-      "sourceFareText": "$5.1"
+      "sourceFareText": "$5.1",
+      "tapAgain": {
+        "readers": [
+          "designatedStop"
+        ],
+        "sourceUrl": "https://www.kmb.hk/storage/en.scheme_shortdistance.html"
+      }
     }
   ],
   "interchanges": [

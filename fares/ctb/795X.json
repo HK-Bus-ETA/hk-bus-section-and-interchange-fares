@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-18T11:38:53+00:00",
+  "retrievedAt": "2026-12-18T15:13:58+00:00",
   "route": {
     "operator": "ctb",
     "id": "795X",
@@ -17,7 +17,13 @@
       "to": null,
       "dayDescription": null,
       "conditions": null,
-      "sourceFareText": "9.4"
+      "sourceFareText": "9.4",
+      "tapAgain": {
+        "readers": [
+          "onboard"
+        ],
+        "sourceUrl": "https://www.citybus.com.hk/en/uploadedPressRelease/22170_20260311_ENG.pdf"
+      }
     },
     {
       "language": "zh",
@@ -29,7 +35,13 @@
       "to": null,
       "dayDescription": null,
       "conditions": null,
-      "sourceFareText": "9.4"
+      "sourceFareText": "9.4",
+      "tapAgain": {
+        "readers": [
+          "onboard"
+        ],
+        "sourceUrl": "https://www.citybus.com.hk/en/uploadedPressRelease/22170_20260311_ENG.pdf"
+      }
     }
   ],
   "interchanges": [
