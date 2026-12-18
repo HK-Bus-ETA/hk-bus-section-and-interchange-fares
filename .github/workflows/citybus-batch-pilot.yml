@@ -21,8 +21,18 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    outputs:
+      anchor: ${{ steps.clock.outputs.anchor }}
+    steps:
+      - name: Record the shared clock
+        id: clock
+        run: echo "anchor=$(date +%s)" >> "$GITHUB_OUTPUT"
+
   citybus-batch:
     name: Citybus batch ${{ matrix.batch }}
+    needs: prepare
     runs-on: ubuntu-latest
     timeout-minutes: 10
     strategy:
@@ -37,20 +47,17 @@ jobs:
         env:
           RUNNER_COUNT: ${{ inputs.runner_count }}
           BATCH: ${{ matrix.batch }}
+          ANCHOR: ${{ needs.prepare.outputs.anchor }}
         run: |
           if (( RUNNER_COUNT > 1 )); then
-            # Anchor runners in each wave to the same workflow start time.
-            started_at=$(curl --fail --silent --show-error --max-time 15 \
-              "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" |
-              jq -er '.run_started_at')
-            start_epoch=$(date --date="$started_at" +%s)
+            # Use the timestamp recorded once by the prepare job.
             lead=210
             spacing=180
             if (( RUNNER_COUNT >= 4 )); then
               lead=300
               spacing=240
             fi
-            release_epoch=$((start_epoch + lead + (BATCH - 1) / RUNNER_COUNT * spacing))
+            release_epoch=$((ANCHOR + lead + (BATCH - 1) / RUNNER_COUNT * spacing))
             delay=$((release_epoch - $(date +%s)))
             if (( delay < 120 )); then
               echo "::error::Runner arrived too late for the scheduled wave and quiet period."
