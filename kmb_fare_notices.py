@@ -3,6 +3,7 @@
 
 import argparse
 from concurrent.futures import ThreadPoolExecutor
+from http.client import HTTPException
 import json
 from pathlib import Path
 import re
@@ -19,6 +20,7 @@ KMB_WEB = "https://search.kmb.hk/KMBWebSite/"
 NOTICE_TITLE = re.compile(r"\bsection(?:al)? fares?\b|分段收費", re.I)
 NOTICE_FILENAME = re.compile(r"[A-Za-z0-9_-]+\.(?:html?|pdf)", re.I)
 REQUEST_INTERVAL = 0.5
+MAX_ATTEMPTS = 10
 MAX_DOCUMENT_SIZE = 5 * 1024 * 1024
 
 
@@ -29,18 +31,27 @@ class NoticeRequests:
         self.next_request = 0.0
 
     def get(self, url):
+        for attempt in range(MAX_ATTEMPTS):
+            try:
+                return self.get_once(url)
+            except HTTPError as error:
+                if error.code == 429:
+                    self.stopped.set()
+                if error.code not in {408, 500, 502, 503, 504} or attempt + 1 == MAX_ATTEMPTS:
+                    raise
+            except (OSError, HTTPException) as error:
+                if self.stopped.is_set() or attempt + 1 == MAX_ATTEMPTS:
+                    raise OSError(str(error)) from error
+            self.stopped.wait(min(2 ** attempt, 30))
+
+    def get_once(self, url):
         with self.lock:
             self.stopped.wait(max(0, self.next_request - time.monotonic()))
             if self.stopped.is_set():
                 raise OSError("KMB requested a pause with HTTP 429")
             self.next_request = time.monotonic() + REQUEST_INTERVAL
-        try:
-            with urlopen(url, timeout=12) as response:
-                body = response.read(MAX_DOCUMENT_SIZE + 1)
-        except HTTPError as error:
-            if error.code == 429:
-                self.stopped.set()
-            raise
+        with urlopen(url, timeout=12) as response:
+            body = response.read(MAX_DOCUMENT_SIZE + 1)
         if len(body) > MAX_DOCUMENT_SIZE:
             raise ValueError("KMB notice exceeds the document size limit")
         return body
