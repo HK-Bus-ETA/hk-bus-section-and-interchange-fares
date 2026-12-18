@@ -1,13 +1,3804 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-18T08:16:41+00:00",
+  "retrievedAt": "2026-12-18T11:38:53+00:00",
   "route": {
     "operator": "ctb",
     "id": "795",
     "number": "795"
   },
   "sectionFares": [],
-  "interchanges": [],
+  "interchanges": [
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Cheung Sha Wan (Hoi Tat)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "20",
+        "direction": "Cheung Sha Wan (Hoi Tat)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Shanghai Street, Waterloo Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Discount only applicable to passengers boarding at bus stops at or before KITEC on first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Cheung Sha Wan (Hoi Tat)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "20",
+        "direction": "Kai Tak (Muk On Street)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "YMCA, Waterloo Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Discount only applicable to passengers boarding at bus stops at or before KITEC on first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Cheung Sha Wan (Hoi Tat)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "20A",
+        "direction": "Kai Tak Cruise Terminal",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Man Ming Lane, Nathan Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Discount only applicable to passengers boarding at bus stops at or before KITEC on first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Cheung Sha Wan (Hoi Tat)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "20A",
+        "direction": "West Kowloon Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Wing Sing Lane, Nathan Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Discount only applicable to passengers boarding at bus stops at or before KITEC on first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Cheung Sha Wan (Hoi Tat)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "50",
+        "direction": "Kowloon Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Wing Sing Lane, Nathan Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Discount only applicable to passengers boarding at bus stops at or before KITEC on first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Cheung Sha Wan (Hoi Tat)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "50",
+        "direction": "Tuen Mun (Ching Tin Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Pitt Street, Nathan Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Discount only applicable to passengers boarding at bus stops at or before KITEC on first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Cheung Sha Wan (Hoi Tat)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "79P",
+        "direction": "Queen's Hill Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Mong Kok Market, Argyle Street",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Discount only applicable to passengers boarding at bus stops after KITEC on first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Cheung Sha Wan (Hoi Tat)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "79P",
+        "direction": "Queen's Hill Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Mong Kok Market, Argyle Street",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 570,
+          "child": 290,
+          "senior": 290
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Discount only applicable to passengers boarding at bus stops at or before KITEC on first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Cheung Sha Wan (Hoi Tat)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "79X",
+        "direction": "Queen's Hill Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Mong Kok Market, Argyle Street",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Discount only applicable to passengers boarding at bus stops after KITEC on first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Cheung Sha Wan (Hoi Tat)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "79X",
+        "direction": "Queen's Hill Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Mong Kok Market, Argyle Street",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 570,
+          "child": 290,
+          "senior": 290
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Discount only applicable to passengers boarding at bus stops at or before KITEC on first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Cheung Sha Wan (Hoi Tat)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "586",
+        "direction": "Sai Sha Residences",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Cheung Sha Wan Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Cheung Sha Wan (Hoi Tat)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "701",
+        "direction": "Hoi Lai Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Mong Kok Market, Argyle Street",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Discount only applicable to passengers boarding at bus stops at or before KITEC on first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Cheung Sha Wan (Hoi Tat)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "701A",
+        "direction": "Hoi Ying Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Mong Kok Market, Argyle Street",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Discount only applicable to passengers boarding at bus stops at or before KITEC on first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Cheung Sha Wan (Hoi Tat)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "790",
+        "direction": "Tsim Sha Tsui (Mody Road)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Lam Tin Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Cheung Sha Wan (Hoi Tat)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "790",
+        "direction": "Tsim Sha Tsui (Mody Road)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Wai Lok Street, Wai Yip Street",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Cheung Sha Wan (Hoi Tat)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "793",
+        "direction": "So Uk Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tung Choi Street, Argyle Street",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Discount only applicable to passengers boarding at bus stops at or before KITEC on first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Cheung Sha Wan (Hoi Tat)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "970",
+        "direction": "Cyberport",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Nathan Hotel, Nathan Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Discount only applicable to passengers boarding at bus stops at or before KITEC on first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Cheung Sha Wan (Hoi Tat)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "970",
+        "direction": "Mong Kok (Bute Street)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Public Square Street, Nathan Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Discount only applicable to passengers boarding at bus stops at or before KITEC on first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Cheung Sha Wan (Hoi Tat)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "970X",
+        "direction": "Aberdeen",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Nathan Hotel, Nathan Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Discount only applicable to passengers boarding at bus stops at or before KITEC on first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Cheung Sha Wan (Hoi Tat)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "970X",
+        "direction": "Cheung Sha Wan (Kom Tsun Street)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Public Square Street, Nathan Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Discount only applicable to passengers boarding at bus stops at or before KITEC on first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Cheung Sha Wan (Hoi Tat)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "971",
+        "direction": "Hoi Lai Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Public Square Street, Nathan Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Discount only applicable to passengers boarding at bus stops at or before KITEC on first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Cheung Sha Wan (Hoi Tat)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "971",
+        "direction": "Shek Pai Wan",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Nathan Hotel, Nathan Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Discount only applicable to passengers boarding at bus stops at or before KITEC on first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Cheung Sha Wan (Hoi Tat)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A25",
+        "direction": "Airport",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Austin Station, Jordan Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4400,
+          "child": 2200,
+          "senior": 2200
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to passengers boarding at bus stops on Tseung Kwan O on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Cheung Sha Wan (Hoi Tat)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A28X",
+        "direction": "Airport",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Austin Station, Jordan Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4400,
+          "child": 2200,
+          "senior": 2200
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to passengers boarding at bus stops on Tseung Kwan O on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "20X",
+        "direction": "Kai Tak Cruise Terminal",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Kowloon Union Church, Jordan Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to passengers boarding before Nathan Hotel, Nathan Road on the first journey\nNot applicable to first trip passengers using front-part section fare"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "20X",
+        "direction": "Kai Tak Cruise Terminal",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Kowloon Union Church, Jordan Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1030,
+          "child": 520,
+          "senior": 520
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to passengers \n- boarding before Nathan Hotel, Nathan Road on the first journey\n- first trip passengers using front-part section fare only"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "790",
+        "direction": "Oscar by the Sea",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Labour Tribunal, Gascoigne Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Not applicable to first trip passengers using front-part section fare"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "790",
+        "direction": "Oscar by the Sea",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Labour Tribunal, Gascoigne Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1070,
+          "child": 540,
+          "senior": 540
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to first trip passengers using front-part section fare only"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "790",
+        "direction": "Oscar by the Sea",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Wings At Sea LOHAS Park, Wan O Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Not applicable to first trip passengers using front-part section fare"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "793",
+        "direction": "So Uk Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Le Prestige LOHAS Park, Wan Po Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Discount only applicable to passengers boarding at bus stops before Tseung Kwan O-Lam Tin Tunnel on first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "796X",
+        "direction": "Hung Hom (Ka Wai Chuen)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Le Prestige LOHAS Park, Wan Po Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Discount only applicable to passengers boarding at bus stops before Tseung Kwan O-Lam Tin Tunnel on first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "20",
+        "direction": "Hoi Tat Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Man Ming Lane, Nathan Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "20",
+        "direction": "Kai Tak (Muk On Street)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Man Ming Lane, Nathan Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "20A",
+        "direction": "Kai Tak Cruise Terminal",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Battery Street, Jordan Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "20A",
+        "direction": "Kai Tak Cruise Terminal",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Man Ming Lane, Nathan Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "20A",
+        "direction": "West Kowloon Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Battery Street, Jordan Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "20A",
+        "direction": "West Kowloon Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Man Ming Lane, Nathan Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "50",
+        "direction": "Kowloon Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Argyle Centre, Nathan Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at bus stops on N.T. on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "50",
+        "direction": "Kowloon Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Mei Foo, Cheung Sha Wan Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at bus stops on N.T. on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "50",
+        "direction": "Tuen Mun (Ching Tin Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Man Ming Lane, Nathan Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "50",
+        "direction": "Tuen Mun (Ching Tin Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Nathan Hotel, Nathan Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "79P",
+        "direction": "West Kowloon Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Argyle Centre, Nathan Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 2430,
+          "child": 1220,
+          "senior": 1220
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Discount only applicable to passengers boarding at bus stops between Queen's Hill and Sha Tau Kok Road on first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "79X",
+        "direction": "Cheung Sha Wan (Kom Tsun Street)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Argyle Centre, Nathan Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 2430,
+          "child": 1220,
+          "senior": 1220
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Discount only applicable to passengers boarding at bus stops between Queen's Hill and Sha Tau Kok Road on first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "586",
+        "direction": "Tsuen Wan Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "AquaMarine, Hing Wah Street West",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "701",
+        "direction": "Mong Kok Road",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Argyle Centre, Nathan Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1460,
+          "child": 730,
+          "senior": 730
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Discount only applicable to passengers boarding at bus stops before Shanghai Street on first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "701A",
+        "direction": "Mong Kok Road",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Argyle Centre, Nathan Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1460,
+          "child": 730,
+          "senior": 730
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Discount only applicable to passengers boarding at bus stops before Shanghai Street on first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "790",
+        "direction": "Oscar by the Sea",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Wings At Sea LOHAS Park, Wan O Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "790",
+        "direction": "Oscar by the Sea",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Wings At Sea LOHAS Park, Wan O Road or MEGA Plus Data Centre, Wan Po Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to passengers boarding at or before Wai Lok Street, Wai Yip Street on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "793",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Argyle Centre, Nathan Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1460,
+          "child": 730,
+          "senior": 730
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Discount only applicable to passengers boarding at bus stops before Nathan Road on first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "970",
+        "direction": "Cyberport",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Argyle Centre, Nathan Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1460,
+          "child": 730,
+          "senior": 730
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Discount only applicable to passengers boarding at bus stops before Nathan Road on first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "970",
+        "direction": "Cyberport",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Austin Station, Jordan Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1460,
+          "child": 730,
+          "senior": 730
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Discount only applicable to passengers boarding at bus stops before Nathan Road on first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "970",
+        "direction": "So Uk Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Austin Station, Jordan Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Discount only applicable to passengers boarding at bus stops on Hong Kong Island on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "970X",
+        "direction": "Aberdeen",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Argyle Centre, Nathan Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1460,
+          "child": 730,
+          "senior": 730
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Discount only applicable to passengers boarding at bus stops before Nathan Road on first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "970X",
+        "direction": "Aberdeen",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Austin Station, Jordan Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1460,
+          "child": 730,
+          "senior": 730
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Discount only applicable to passengers boarding at bus stops before Nathan Road on first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "970X",
+        "direction": "Mong Kok (Bute Street)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Austin Station, Jordan Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Discount only applicable to passengers boarding at bus stops on Hong Kong Island on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "971",
+        "direction": "Hoi Lai Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Austin Station, Jordan Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Discount only applicable to passengers boarding at bus stops on Hong Kong Island on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "971",
+        "direction": "Shek Pai Wan",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Argyle Centre, Nathan Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1460,
+          "child": 730,
+          "senior": 730
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Discount only applicable to passengers boarding at bus stops before Nathan Road on first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "971",
+        "direction": "Shek Pai Wan",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Austin Station, Jordan Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1460,
+          "child": 730,
+          "senior": 730
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Discount only applicable to passengers boarding at bus stops before Nathan Road on first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A22",
+        "direction": "Lam Tin Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Austin Station, Jordan Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4400,
+          "child": 2200,
+          "senior": 2200
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to passengers boarding at or before Lantau Link Bus-Bus Interchange on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A25",
+        "direction": "Kai Tak",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Austin Station, Jordan Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4400,
+          "child": 2200,
+          "senior": 2200
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to passengers boarding at or before Lantau Link Bus-Bus Interchange on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "20X",
+        "direction": "Tsim Sha Tsui",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Hoi Tat Estate",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Diocesan Girls' School, Gascoigne Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1280,
+          "child": 640,
+          "senior": 640
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to passengers boarding before Jordan Road on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "50",
+        "direction": "Kowloon Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Hoi Tat Estate",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Mei Foo, Cheung Sha Wan Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at bus stops on N.T. on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "790",
+        "direction": "Tsim Sha Tsui (Mody Road)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Hoi Tat Estate",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Lam Tin Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1460,
+          "child": 730,
+          "senior": 730
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "793",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Hoi Tat Estate",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "The Beaumount, Wan Po Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "Discount only applicable to passengers boarding at bus stops in Tseung Kwan O on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "796X",
+        "direction": "LOHAS Park",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Hoi Tat Estate",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "The Beaumount, Wan Po Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "Discount only applicable to passengers boarding at bus stops in Tseung Kwan O on first journey."
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "長沙灣(海達)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "20",
+        "direction": "長沙灣(海達)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "上海街, 窩打老道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在九龍灣國際展貿中心或之前各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "長沙灣(海達)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "20",
+        "direction": "啟德(沐安街)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "青年會, 窩打老道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在九龍灣國際展貿中心或之前各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "長沙灣(海達)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "20A",
+        "direction": "西九龍站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "永星里, 彌敦道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在九龍灣國際展貿中心或之前各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "長沙灣(海達)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "20A",
+        "direction": "啟德郵輪碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "文明里, 彌敦道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在九龍灣國際展貿中心或之前各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "長沙灣(海達)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "50",
+        "direction": "九龍站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "永星里, 彌敦道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在九龍灣國際展貿中心或之前各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "長沙灣(海達)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "50",
+        "direction": "屯門(菁田邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "碧街, 彌敦道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在九龍灣國際展貿中心或之前各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "長沙灣(海達)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "79P",
+        "direction": "皇后山邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "旺角街市, 亞皆老街",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在九龍灣國際展貿中心之後各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "長沙灣(海達)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "79P",
+        "direction": "皇后山邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "旺角街市, 亞皆老街",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 570,
+          "child": 290,
+          "senior": 290
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在九龍灣國際展貿中心或之前各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "長沙灣(海達)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "79X",
+        "direction": "皇后山邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "旺角街市, 亞皆老街",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在九龍灣國際展貿中心之後各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "長沙灣(海達)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "79X",
+        "direction": "皇后山邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "旺角街市, 亞皆老街",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 570,
+          "child": 290,
+          "senior": 290
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在九龍灣國際展貿中心或之前各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "長沙灣(海達)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "586",
+        "direction": "西沙灣",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "長沙灣道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "長沙灣(海達)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "701",
+        "direction": "海麗邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "旺角街市, 亞皆老街",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在九龍灣國際展貿中心或之前各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "長沙灣(海達)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "701A",
+        "direction": "海盈邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "旺角街市, 亞皆老街",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在九龍灣國際展貿中心或之前各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "長沙灣(海達)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "790",
+        "direction": "尖沙咀(麼地道)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "偉樂街, 偉業街",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "長沙灣(海達)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "790",
+        "direction": "尖沙咀(麼地道)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "藍田交匯處",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "長沙灣(海達)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "793",
+        "direction": "蘇屋邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "通菜街, 亞皆老街",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在九龍灣國際展貿中心或之前各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "長沙灣(海達)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "970",
+        "direction": "旺角(弼街)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "眾坊街, 彌敦道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在九龍灣國際展貿中心或之前各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "長沙灣(海達)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "970",
+        "direction": "數碼港",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "彌敦酒店, 彌敦道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在九龍灣國際展貿中心或之前各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "長沙灣(海達)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "970X",
+        "direction": "長沙灣(甘泉街)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "眾坊街, 彌敦道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在九龍灣國際展貿中心或之前各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "長沙灣(海達)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "970X",
+        "direction": "香港仔",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "彌敦酒店, 彌敦道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在九龍灣國際展貿中心或之前各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "長沙灣(海達)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "971",
+        "direction": "石排灣",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "彌敦酒店, 彌敦道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在九龍灣國際展貿中心或之前各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "長沙灣(海達)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "971",
+        "direction": "海麗邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "眾坊街, 彌敦道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在九龍灣國際展貿中心或之前各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "長沙灣(海達)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A25",
+        "direction": "機場",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "柯士甸站, 佐敦道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4400,
+          "child": 2200,
+          "senior": 2200
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於首程在將軍澳各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "長沙灣(海達)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A28X",
+        "direction": "機場",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "柯士甸站, 佐敦道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4400,
+          "child": 2200,
+          "senior": 2200
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於首程在將軍澳各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "20X",
+        "direction": "啟德郵輪碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "九龍佑寧堂, 佐敦道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在彌敦酒店, 彌敦道之前登車之乘客\n不適用於首程使用前段分段分段收費之乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "20X",
+        "direction": "啟德郵輪碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "九龍佑寧堂, 佐敦道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1030,
+          "child": 520,
+          "senior": 520
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於首程\n- 在彌敦酒店, 彌敦道之前登車之乘客\n- 只適用於首程使用前段分段收費之乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "790",
+        "direction": "清水灣半島",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "日出康城晉海, 環澳路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "不適用於首程使用前段分段分段收費之乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "790",
+        "direction": "清水灣半島",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "勞資審裁處, 加士居道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "不適用於首程使用前段分段分段收費之乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "790",
+        "direction": "清水灣半島",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "勞資審裁處, 加士居道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1070,
+          "child": 540,
+          "senior": 540
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於首程使用前段分段收費之乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "793",
+        "direction": "蘇屋邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "日出康城領都, 環保大道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在將軍澳藍田隧道前各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "796X",
+        "direction": "紅磡(家維邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "日出康城領都, 環保大道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在將軍澳藍田隧道前各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "20",
+        "direction": "海達邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "文明里, 彌敦道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "20",
+        "direction": "啟德(沐安街)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "文明里, 彌敦道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "20A",
+        "direction": "西九龍站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "文明里, 彌敦道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "20A",
+        "direction": "西九龍站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "炮台街, 佐敦道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "20A",
+        "direction": "啟德郵輪碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "文明里, 彌敦道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "20A",
+        "direction": "啟德郵輪碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "炮台街, 佐敦道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "50",
+        "direction": "九龍站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "旺角中心, 彌敦道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在 新界各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "50",
+        "direction": "九龍站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "美孚, 長沙灣道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在 新界各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "50",
+        "direction": "屯門(菁田邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "文明里, 彌敦道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "50",
+        "direction": "屯門(菁田邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "彌敦酒店, 彌敦道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "79P",
+        "direction": "西九龍站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "旺角中心, 彌敦道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 2430,
+          "child": 1220,
+          "senior": 1220
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於首程在皇后山與沙頭角公路之間各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "79X",
+        "direction": "長沙灣(甘泉街)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "旺角中心, 彌敦道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 2430,
+          "child": 1220,
+          "senior": 1220
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於首程在皇后山與沙頭角公路之間各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "586",
+        "direction": "荃灣站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "碧海藍天, 興華街西",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "701",
+        "direction": "旺角道",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "旺角中心, 彌敦道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1460,
+          "child": 730,
+          "senior": 730
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於首程在上海街之前各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "701A",
+        "direction": "旺角道",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "旺角中心, 彌敦道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1460,
+          "child": 730,
+          "senior": 730
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於首程在上海街之前各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "790",
+        "direction": "清水灣半島",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "日出康城晉海, 環澳路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "790",
+        "direction": "清水灣半島",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "日出康城晉海, 環澳路或MEGA Plus 數據中心, 環保大道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在偉樂街, 偉業街或之前登車之乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "793",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "旺角中心, 彌敦道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1460,
+          "child": 730,
+          "senior": 730
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於首程在彌敦道之前各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "970",
+        "direction": "數碼港",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "旺角中心, 彌敦道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1460,
+          "child": 730,
+          "senior": 730
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於首程在彌敦道之前各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "970",
+        "direction": "數碼港",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "柯士甸站, 佐敦道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1460,
+          "child": 730,
+          "senior": 730
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於首程在彌敦道之前各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "970",
+        "direction": "蘇屋邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "柯士甸站, 佐敦道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在香港島各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "970X",
+        "direction": "旺角(弼街)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "柯士甸站, 佐敦道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在香港島各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "970X",
+        "direction": "香港仔",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "旺角中心, 彌敦道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1460,
+          "child": 730,
+          "senior": 730
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於首程在彌敦道之前各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "970X",
+        "direction": "香港仔",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "柯士甸站, 佐敦道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1460,
+          "child": 730,
+          "senior": 730
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於首程在彌敦道之前各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "971",
+        "direction": "石排灣",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "旺角中心, 彌敦道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1460,
+          "child": 730,
+          "senior": 730
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於首程在彌敦道之前各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "971",
+        "direction": "石排灣",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "柯士甸站, 佐敦道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1460,
+          "child": 730,
+          "senior": 730
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於首程在彌敦道之前各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "971",
+        "direction": "海麗邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "柯士甸站, 佐敦道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在香港島各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A22",
+        "direction": "藍田站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "柯士甸站, 佐敦道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4400,
+          "child": 2200,
+          "senior": 2200
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於首程在青嶼幹線巴士轉乘站或之前登車之乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A25",
+        "direction": "啟德",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "柯士甸站, 佐敦道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4400,
+          "child": 2200,
+          "senior": 2200
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於首程在青嶼幹線巴士轉乘站或之前登車之乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "20X",
+        "direction": "尖沙咀",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "海達邨",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "拔萃女書院, 加士居道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1280,
+          "child": 640,
+          "senior": 640
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於首程在佐敦道之前登車之乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "50",
+        "direction": "九龍站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "海達邨",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "美孚, 長沙灣道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在 新界各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "790",
+        "direction": "尖沙咀(麼地道)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "海達邨",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "藍田交匯處",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1460,
+          "child": 730,
+          "senior": 730
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "793",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "海達邨",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "峻瀅, 環保大道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "只適用於首程在將軍澳各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "796X",
+        "direction": "日出康城",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "海達邨",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "峻瀅, 環保大道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "只適用於首程在將軍澳各站登車的乘客"
+    }
+  ],
   "sources": [
     {
       "language": "en",
@@ -16,21 +3807,6 @@
     {
       "language": "zh",
       "sourceUrl": "https://www.citybus.com.hk/concession/tc/route/795"
-    },
-    {
-      "language": null,
-      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/795.json",
-      "status": "unavailable"
-    },
-    {
-      "language": "en",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/795",
-      "status": "unavailable"
-    },
-    {
-      "language": "zh",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/795",
-      "status": "unavailable"
     }
   ]
 }

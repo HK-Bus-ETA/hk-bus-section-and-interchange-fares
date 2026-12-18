@@ -1,13 +1,6582 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-18T08:16:41+00:00",
+  "retrievedAt": "2026-12-18T11:38:53+00:00",
   "route": {
     "operator": "ctb",
     "id": "E18",
     "number": "E18"
   },
   "sectionFares": [],
-  "interchanges": [],
+  "interchanges": [
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "1",
+        "direction": "Happy Valley (Upper)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Admiralty Station, Queensway",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "5B",
+        "direction": "Causeway Bay (Eastern Hospital Road)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Admiralty Station, Queensway",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "5B",
+        "direction": "Felix Villas",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Central Market, Des Voeux Road Central",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Central Market, Queen Victoria Street",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Admiralty Station, Queensway",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "629",
+        "direction": "Ocean Park",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Admiralty (West)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "930",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "930A",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "930B",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "930X",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "933",
+        "direction": "Sai Wan Ho (Tai On Street)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "950",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "952",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "952C",
+        "direction": "Tai Koo (Kornhill Plaza)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "952P",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "955",
+        "direction": "Sai Wan Ho (Tai On Street)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "962",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "962A",
+        "direction": "Admiralty (Lippo Centre)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "962P",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "962X",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "967",
+        "direction": "Admiralty (West)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "967X",
+        "direction": "Causeway Bay (Leighton Centre)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "969",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "969B",
+        "direction": "Wan Chai",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "969P",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "969X",
+        "direction": "Causeway Bay (Leighton Centre)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "970",
+        "direction": "Cyberport",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "970X",
+        "direction": "Aberdeen",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "971",
+        "direction": "Shek Pai Wan",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "973",
+        "direction": "Stanley Village",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "979",
+        "direction": "Central (Hong Kong Station)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "982C",
+        "direction": "Sai Wan Ho (Tai Hong Street)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "986",
+        "direction": "Sai Wan Ho (Tai On Street)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "989",
+        "direction": "Sai Wan Ho (Tai On Street)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A10",
+        "direction": "Ap Lei Chau (Lee Lok Street)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4970,
+          "child": 2490,
+          "senior": 2490
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A11",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4190,
+          "child": 2100,
+          "senior": 2100
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A12",
+        "direction": "Siu Sai Wan (Island Resort)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4710,
+          "child": 2360,
+          "senior": 2360
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A17",
+        "direction": "Sham Wan",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4710,
+          "child": 2360,
+          "senior": 2360
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A20",
+        "direction": "Hung Hom Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 3460,
+          "child": 1730,
+          "senior": 1730
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A21",
+        "direction": "Hung Hom Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 3460,
+          "child": 1730,
+          "senior": 1730
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A22",
+        "direction": "Lam Tin Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4080,
+          "child": 2040,
+          "senior": 2040
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A23",
+        "direction": "Tsz Wan Shan (North)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4080,
+          "child": 2040,
+          "senior": 2040
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A25",
+        "direction": "Kai Tak",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4080,
+          "child": 2040,
+          "senior": 2040
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A26",
+        "direction": "Yau Tong",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4400,
+          "child": 2200,
+          "senior": 2200
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A28",
+        "direction": "LOHAS Park",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4400,
+          "child": 2200,
+          "senior": 2200
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A29",
+        "direction": "Tseung Kwan O (Po Lam)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4400,
+          "child": 2200,
+          "senior": 2200
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B13",
+        "direction": "Siu Sai Wan (Island Resort)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E11S",
+        "direction": "Tin Hau Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E21B",
+        "direction": "Ho Man Tin (Oi Man Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E21D",
+        "direction": "Tai Kok Tsui (Island Harbourview)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22",
+        "direction": "Lam Tin (North)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22A",
+        "direction": "Tseung Kwan O (Hong Sing Garden)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 2480,
+          "child": 1240,
+          "senior": 1240
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22S",
+        "direction": "Tseung Kwan O (Po Lam)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 2480,
+          "child": 1240,
+          "senior": 1240
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E23A",
+        "direction": "Tsz Wan Shan (South)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "R8",
+        "direction": "Disneyland",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "587",
+        "direction": "Tsim Sha Tsui (Mody Road)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "930",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "930A",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "930B",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "930X",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "933",
+        "direction": "Sai Wan Ho (Tai On Street)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "950",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Admiralty Station, Queensway",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "950",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "952",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "952C",
+        "direction": "Tai Koo (Kornhill Plaza)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "952P",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "955",
+        "direction": "Sai Wan Ho (Tai On Street)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "962",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "962A",
+        "direction": "Admiralty (Lippo Centre)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "962P",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "962X",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "967",
+        "direction": "Admiralty (West)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "967X",
+        "direction": "Causeway Bay (Leighton Centre)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "969",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "969B",
+        "direction": "Wan Chai",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "969P",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "969X",
+        "direction": "Causeway Bay (Leighton Centre)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "970",
+        "direction": "Cyberport",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "970X",
+        "direction": "Aberdeen",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "971",
+        "direction": "Shek Pai Wan",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "973",
+        "direction": "Stanley Village",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "979",
+        "direction": "Central (Hong Kong Station)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Central Market, Des Voeux Road Central",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "979",
+        "direction": "Central (Hong Kong Station)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "982C",
+        "direction": "Sai Wan Ho (Tai Hong Street)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "986",
+        "direction": "Sai Wan Ho (Tai On Street)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "989",
+        "direction": "Sai Wan Ho (Tai On Street)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A10",
+        "direction": "Ap Lei Chau (Lee Lok Street)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A11",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A12",
+        "direction": "Siu Sai Wan (Island Resort)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A17",
+        "direction": "Sham Wan",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A20",
+        "direction": "Hung Hom Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4190,
+          "child": 2100,
+          "senior": 2100
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A21",
+        "direction": "Hung Hom Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4190,
+          "child": 2100,
+          "senior": 2100
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A22",
+        "direction": "Lam Tin Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4190,
+          "child": 2100,
+          "senior": 2100
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A23",
+        "direction": "Tsz Wan Shan (North)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4190,
+          "child": 2100,
+          "senior": 2100
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A25",
+        "direction": "Kai Tak",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4190,
+          "child": 2100,
+          "senior": 2100
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A26",
+        "direction": "Yau Tong",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A28",
+        "direction": "LOHAS Park",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A29",
+        "direction": "Tseung Kwan O (Po Lam)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B13",
+        "direction": "Siu Sai Wan (Island Resort)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to first trip passengers boarding at Huanggang Port and Yuen Long only"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E11S",
+        "direction": "Tin Hau Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Western Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E21B",
+        "direction": "Ho Man Tin (Oi Man Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 2380,
+          "child": 1190,
+          "senior": 1190
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E21D",
+        "direction": "Tai Kok Tsui (Island Harbourview)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 2380,
+          "child": 1190,
+          "senior": 1190
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22",
+        "direction": "Lam Tin (North)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 2380,
+          "child": 1190,
+          "senior": 1190
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22A",
+        "direction": "Tseung Kwan O (Hong Sing Garden)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22S",
+        "direction": "Tseung Kwan O (Po Lam)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E23A",
+        "direction": "Tsz Wan Shan (South)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 2380,
+          "child": 1190,
+          "senior": 1190
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "R8",
+        "direction": "Lantau Link Bus-Bus Interchange",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S56",
+        "direction": "Airport (Passenger Terminal Building)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Yu Nga Court, Yi Tung Road",
+      "timeLimitMinutes": 30,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "1",
+        "direction": "跑馬地(上)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "金鐘站, 金鐘道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "5B",
+        "direction": "銅鑼灣(東院道)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "金鐘站, 金鐘道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "5B",
+        "direction": "摩星嶺",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "中環街市, 德輔道中",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "金鐘站, 金鐘道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "堅尼地城",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "中環街市, 域多利皇后街",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "629",
+        "direction": "海洋公園",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "金鐘 (西)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "930",
+        "direction": "會展站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "930A",
+        "direction": "會展站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "930B",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "930X",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "933",
+        "direction": "西灣河(太安街)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "950",
+        "direction": "會展站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "952",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "952C",
+        "direction": "太古(康怡廣場)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "952P",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "955",
+        "direction": "西灣河(太安街)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "962",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "962A",
+        "direction": "金鐘(力寶中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "962P",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "962X",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "967",
+        "direction": "金鐘(西)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "967X",
+        "direction": "銅鑼灣禮頓中心",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "969",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "969B",
+        "direction": "灣仔",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "969P",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "969X",
+        "direction": "銅鑼灣禮頓中心",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "970",
+        "direction": "數碼港",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "970X",
+        "direction": "香港仔",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "971",
+        "direction": "石排灣",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "973",
+        "direction": "赤柱村",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "979",
+        "direction": "中環(香港站)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "982C",
+        "direction": "西灣河(太康街)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "986",
+        "direction": "西灣河(太安街)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "989",
+        "direction": "西灣河(太安街)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A10",
+        "direction": "鴨脷洲(利樂街)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4970,
+          "child": 2490,
+          "senior": 2490
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A11",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4190,
+          "child": 2100,
+          "senior": 2100
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A12",
+        "direction": "小西灣藍灣半島",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4710,
+          "child": 2360,
+          "senior": 2360
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A17",
+        "direction": "深灣",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4710,
+          "child": 2360,
+          "senior": 2360
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A20",
+        "direction": "紅磡站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 3460,
+          "child": 1730,
+          "senior": 1730
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A21",
+        "direction": "紅磡站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 3460,
+          "child": 1730,
+          "senior": 1730
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A22",
+        "direction": "藍田站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4080,
+          "child": 2040,
+          "senior": 2040
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A23",
+        "direction": "慈雲山(北)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4080,
+          "child": 2040,
+          "senior": 2040
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A25",
+        "direction": "啟德",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4080,
+          "child": 2040,
+          "senior": 2040
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A26",
+        "direction": "油塘",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4400,
+          "child": 2200,
+          "senior": 2200
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A28",
+        "direction": "日出康城",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4400,
+          "child": 2200,
+          "senior": 2200
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A29",
+        "direction": "將軍澳(寶琳)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4400,
+          "child": 2200,
+          "senior": 2200
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B13",
+        "direction": "小西灣藍灣半島",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E11S",
+        "direction": "天后站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E21B",
+        "direction": "何文田(愛民邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E21D",
+        "direction": "大角咀(維港灣)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22",
+        "direction": "藍田(北)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22A",
+        "direction": "將軍澳康盛花園",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 2480,
+          "child": 1240,
+          "senior": 1240
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22S",
+        "direction": "將軍澳(寶琳)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 2480,
+          "child": 1240,
+          "senior": 1240
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E23A",
+        "direction": "慈雲山 (南)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "R8",
+        "direction": "迪士尼樂園",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "587",
+        "direction": "尖沙咀(麼地道)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "930",
+        "direction": "會展站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "930A",
+        "direction": "會展站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "930B",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "930X",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "933",
+        "direction": "西灣河(太安街)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "950",
+        "direction": "會展站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "950",
+        "direction": "會展站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "金鐘站, 金鐘道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "952",
+        "direction": "銅鑼灣 (摩頓台)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "952C",
+        "direction": "太古(康怡廣場)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "952P",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "955",
+        "direction": "西灣河(太安街)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "962",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "962A",
+        "direction": "金鐘(力寶中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "962P",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "962X",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "967",
+        "direction": "金鐘(西)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "967X",
+        "direction": "銅鑼灣禮頓中心",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "969",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "969B",
+        "direction": "灣仔",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "969P",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "969X",
+        "direction": "銅鑼灣禮頓中心",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "970",
+        "direction": "數碼港",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "970X",
+        "direction": "香港仔",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "971",
+        "direction": "石排灣",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "973",
+        "direction": "赤柱村",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "979",
+        "direction": "中環(香港站)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "中環街市, 德輔道中",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "979",
+        "direction": "中環(香港站)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "982C",
+        "direction": "西灣河(太康街)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "986",
+        "direction": "西灣河(太安街)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "989",
+        "direction": "西灣河(太安街)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A10",
+        "direction": "鴨脷洲(利樂街)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A11",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A12",
+        "direction": "小西灣藍灣半島",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A17",
+        "direction": "深灣",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A20",
+        "direction": "紅磡站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4190,
+          "child": 2100,
+          "senior": 2100
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A21",
+        "direction": "紅磡站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4190,
+          "child": 2100,
+          "senior": 2100
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A22",
+        "direction": "藍田站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4190,
+          "child": 2100,
+          "senior": 2100
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A23",
+        "direction": "慈雲山(北)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4190,
+          "child": 2100,
+          "senior": 2100
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A25",
+        "direction": "啟德",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4190,
+          "child": 2100,
+          "senior": 2100
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A26",
+        "direction": "油塘",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A28",
+        "direction": "日出康城",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A29",
+        "direction": "將軍澳(寶琳)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B13",
+        "direction": "小西灣藍灣半島",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在皇崗口岸及元朗登車之乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E11S",
+        "direction": "天后站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "西區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E21B",
+        "direction": "何文田(愛民邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 2380,
+          "child": 1190,
+          "senior": 1190
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E21D",
+        "direction": "大角咀(維港灣)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 2380,
+          "child": 1190,
+          "senior": 1190
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22",
+        "direction": "藍田(北)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 2380,
+          "child": 1190,
+          "senior": 1190
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22A",
+        "direction": "將軍澳康盛花園",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22S",
+        "direction": "將軍澳(寶琳)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E23A",
+        "direction": "慈雲山 (南)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 2380,
+          "child": 1190,
+          "senior": 1190
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "R8",
+        "direction": "青嶼幹線轉乘站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S56",
+        "direction": "機場(客運大樓)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "裕雅苑, 怡東路",
+      "timeLimitMinutes": 30,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    }
+  ],
   "sources": [
     {
       "language": "en",
@@ -16,21 +6585,6 @@
     {
       "language": "zh",
       "sourceUrl": "https://www.citybus.com.hk/concession/tc/route/E18"
-    },
-    {
-      "language": null,
-      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/E18.json",
-      "status": "unavailable"
-    },
-    {
-      "language": "en",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E18",
-      "status": "unavailable"
-    },
-    {
-      "language": "zh",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E18",
-      "status": "unavailable"
     }
   ]
 }

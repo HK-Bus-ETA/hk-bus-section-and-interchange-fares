@@ -1,13 +1,2592 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-18T08:16:41+00:00",
+  "retrievedAt": "2026-12-18T11:38:53+00:00",
   "route": {
     "operator": "ctb",
     "id": "722",
     "number": "722"
   },
   "sectionFares": [],
-  "interchanges": [],
+  "interchanges": [
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "Central (Ferry Piers)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4",
+        "direction": "Wong Chuk Hang / Wah Fu (South)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Hang Seng Bank Head Office, Connaught Road Central",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "Central (Ferry Piers)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Wah Fu (South)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Pottinger Street, Connaught Road Central",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "Central (Ferry Piers)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "15",
+        "direction": "The Peak",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Central (Exchange Square)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "Discount only applicable to passengers boarding at bus stops before Old Wan Chai Police Station on first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "Central (Ferry Piers)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "18",
+        "direction": "Kennedy Town / Sheung Wan",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Pottinger Street, Connaught Road Central",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "Central (Ferry Piers)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "30X",
+        "direction": "Cyberport",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Pottinger Street, Connaught Road Central",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "Central (Ferry Piers)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "608",
+        "direction": "Kowloon City (Shing Tak Street)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Healthy Village, King's Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "Central (Ferry Piers)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "933",
+        "direction": "Tsuen Wan West Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Healthy Village, King's Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "Central (Ferry Piers)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "950",
+        "direction": "Tuen Mun (Ching Tin Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Li Yuen Street East, Des Voeux Road Central",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "Central (Ferry Piers)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "955",
+        "direction": "Tuen Mun (Ching Tin Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Healthy Village, King's Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "Central (Ferry Piers)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "987",
+        "direction": "Fo Tan (Chun Yeung Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Healthy Village, King's Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "Central (Ferry Piers)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A11",
+        "direction": "Airport",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Statue Square, Connaught Road Central",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 350,
+          "child": 180,
+          "senior": 180
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "Central (Ferry Piers)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A12",
+        "direction": "Airport",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Statue Square, Connaught Road Central",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 350,
+          "child": 180,
+          "senior": 180
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "Yiu Tung Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "608",
+        "direction": "Kowloon City (Shing Tak Street)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Mansion Street, King's Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 720,
+          "child": 360,
+          "senior": 360
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "Yiu Tung Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "694S",
+        "direction": "Tiu Keng Leng Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Healthy Village, King's Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "Yiu Tung Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "950",
+        "direction": "Tuen Mun (Ching Tin Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Li Yuen Street East, Des Voeux Road Central",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "Central (Ferry Piers)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B13",
+        "direction": "Huanggang Port",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "King's Road/ Central",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "2X",
+        "direction": "Sai Wan Ho (Grand Promenade)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "Yiu Tung Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Sai Wan Ho Station, Tai On Street",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding before Island Eastern Corridor."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4",
+        "direction": "Central",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "Yiu Tung Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Central (Exchange Square)",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or before Second Street."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4",
+        "direction": "Central",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "Yiu Tung Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Central (Exchange Square)",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or between Tin Wan and Wah Kwai."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "Yiu Tung Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Central (Exchange Square)",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or between Wah Fu and Hill Road."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "15",
+        "direction": "Central (Ferry Piers)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "Yiu Tung Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Central (Exchange Square)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Discount only applicable to passengers boarding at bus stops before hiu Fai Terrace, Stubbs Road stop on first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "18",
+        "direction": "North Point (Healthy Street Central)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "Yiu Tung Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Immigration Tower, Gloucester Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "18P",
+        "direction": "North Point (Healthy Street Central)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "Yiu Tung Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Immigration Tower, Gloucester Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "30X",
+        "direction": "Admiralty (East)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "Yiu Tung Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Central (Exchange Square)",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "608",
+        "direction": "Shau Kei Wan",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "Yiu Tung Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "North Point Government Primary School, King's Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at Kowloon."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "679",
+        "direction": "Central (Hong Kong Station)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "Yiu Tung Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "North Point Fire Station, Java Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at bus stops on Kowloon / N.T. on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "720",
+        "direction": "Sai Wan Ho (Grand Promenade)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "Yiu Tung Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Sai Wan Ho Station, Tai On Street",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Discount only applicable to passengers boarding at bus stops on or before Wan Chai Ferry Pier on first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "933",
+        "direction": "Sai Wan Ho (Tai On Street)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "Yiu Tung Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "North Point Government Primary School, King's Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "950",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "Yiu Tung Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Douglas Street, Des Voeux Road Central",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "955",
+        "direction": "Sai Wan Ho (Tai On Street)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "Yiu Tung Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "North Point Government Primary School, King's Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "955",
+        "direction": "Sai Wan Ho (Tai On Street)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "Yiu Tung Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "North Point Government Primary School, King's Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at bus stops on N.T. on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "979",
+        "direction": "Central (Hong Kong Station)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "Yiu Tung Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Douglas Street, Des Voeux Road Central",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at bus stops on Kowloon / N.T. on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "986",
+        "direction": "Sai Wan Ho (Tai On Street)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "Yiu Tung Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "North Point Government Primary School, King's Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "989",
+        "direction": "Sai Wan Ho (Tai On Street)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "Yiu Tung Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "North Point Government Primary School, King's Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A11",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "Yiu Tung Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Jardine House, Connaught Road Central",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 350,
+          "child": 180,
+          "senior": 180
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to first journey passengers boarding at Airport or Hong Kong Port of Hong Kong-Zhuhai-Macao Bridge."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A11",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "Yiu Tung Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Jardine House, Connaught Road Central",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at Lantau Link Bus-Bus Interchange."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B13",
+        "direction": "Siu Sai Wan (Island Resort)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "Yiu Tung Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Central/ King's Road",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first trip passengers boarding at Huanggang Port and Yuen Long only"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "SP11",
+        "direction": "Siu Sai Wan (Island Resort)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "Yiu Tung Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "North Point Government Primary School, King's Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "608",
+        "direction": "Shau Kei Wan",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "Central (Ferry Piers)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Healthy Village, King's Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 720,
+          "child": 360,
+          "senior": 360
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to first journey passengers boarding at Kowloon."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "679",
+        "direction": "Central (Hong Kong Station)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "Central (Ferry Piers)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Fenwick Street, Gloucester Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at bus stops on Kowloon / N.T. on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "694S",
+        "direction": "Siu Sai Wan Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "Central (Ferry Piers)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Healthy Village, King's Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "979",
+        "direction": "Central (Hong Kong Station)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "Central (Ferry Piers)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "The Landmark, Des Voeux Road Central",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at bus stops on Kowloon / N.T. on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "SP11",
+        "direction": "Siu Sai Wan (Island Resort)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "Central (Ferry Piers)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Healthy Village, King's Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "中環碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4",
+        "direction": "黃竹坑 / 華富(南)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "恒生銀行總行, 干諾道中",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "中環碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "華富(南)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "砵典乍街, 干諾道中",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "中環碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "15",
+        "direction": "山頂",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "中環 (交易廣場)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "只適用於首程在舊灣仔警署前各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "中環碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "18",
+        "direction": "堅尼地城 / 上環",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "砵典乍街, 干諾道中",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "中環碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "30X",
+        "direction": "數碼港",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "砵典乍街, 干諾道中",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "中環碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "608",
+        "direction": "九龍城(盛德街)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "健康村, 英皇道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "中環碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "933",
+        "direction": "荃灣西站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "健康村, 英皇道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "中環碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "950",
+        "direction": "屯門(菁田邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "利源東街, 德輔道中",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "中環碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "955",
+        "direction": "屯門(菁田邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "健康村, 英皇道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "中環碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "987",
+        "direction": "火炭(駿洋邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "健康村, 英皇道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "中環碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A11",
+        "direction": "機場",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "皇后像廣場, 干諾道中",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 350,
+          "child": 180,
+          "senior": 180
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "中環碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A12",
+        "direction": "機場",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "皇后像廣場, 干諾道中",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 350,
+          "child": 180,
+          "senior": 180
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "耀東邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "608",
+        "direction": "九龍城(盛德街)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "民新街, 英皇道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 720,
+          "child": 360,
+          "senior": 360
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "耀東邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "694S",
+        "direction": "調景嶺站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "健康村, 英皇道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "耀東邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "950",
+        "direction": "屯門(菁田邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "利源東街, 德輔道中",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "中環碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B13",
+        "direction": "皇崗口岸",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "英皇道／中環",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "2X",
+        "direction": "西灣河(嘉亨灣)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "耀東邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "西灣河站, 太安街",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於東區走廊之前沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4",
+        "direction": "中環",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "耀東邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "中環 (交易廣場)",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在田灣至華貴之間沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4",
+        "direction": "中環",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "耀東邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "中環 (交易廣場)",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在第二街或之前沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "耀東邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "中環 (交易廣場)",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在華富至山道之間沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "15",
+        "direction": "中環碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "耀東邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "中環 (交易廣場)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在肇輝臺, 司徒拔道站前各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "18",
+        "direction": "北角(健康中街)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "耀東邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "入境事務大樓, 告士打道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "18P",
+        "direction": "北角(健康中街)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "耀東邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "入境事務大樓, 告士打道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "30X",
+        "direction": "金鐘(東)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "耀東邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "中環 (交易廣場)",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "608",
+        "direction": "筲箕灣",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "耀東邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "北角官立小學, 英皇道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在九龍沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "679",
+        "direction": "中環(香港站)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "耀東邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "北角消防局, 渣華道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在 九龍 / 新界各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "720",
+        "direction": "西灣河(嘉亨灣)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "耀東邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "西灣河站, 太安街",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在灣仔碼頭或之前各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "933",
+        "direction": "西灣河(太安街)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "耀東邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "北角官立小學, 英皇道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "950",
+        "direction": "會展站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "耀東邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "德忌利士街, 德輔道中",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "955",
+        "direction": "西灣河(太安街)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "耀東邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "北角官立小學, 英皇道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "955",
+        "direction": "西灣河(太安街)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "耀東邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "北角官立小學, 英皇道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在 新界各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "979",
+        "direction": "中環(香港站)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "耀東邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "德忌利士街, 德輔道中",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在 九龍 / 新界各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "986",
+        "direction": "西灣河(太安街)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "耀東邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "北角官立小學, 英皇道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "989",
+        "direction": "西灣河(太安街)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "耀東邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "北角官立小學, 英皇道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A11",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "耀東邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "怡和大廈, 干諾道中",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 350,
+          "child": 180,
+          "senior": 180
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在機場或港珠澳大橋香港口岸登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A11",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "耀東邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "怡和大廈, 干諾道中",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在青嶼幹線巴士轉乘站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B13",
+        "direction": "小西灣藍灣半島",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "耀東邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "中環／英皇道",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在皇崗口岸及元朗登車之乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "SP11",
+        "direction": "小西灣藍灣半島",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "耀東邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "北角官立小學, 英皇道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "608",
+        "direction": "筲箕灣",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "中環碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "健康村, 英皇道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 720,
+          "child": 360,
+          "senior": 360
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在九龍沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "679",
+        "direction": "中環(香港站)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "中環碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "分域街, 告士打道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在 九龍 / 新界各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "694S",
+        "direction": "小西灣邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "中環碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "健康村, 英皇道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "979",
+        "direction": "中環(香港站)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "中環碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "置地廣場, 德輔道中",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在 九龍 / 新界各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/722",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "SP11",
+        "direction": "小西灣藍灣半島",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "中環碼頭",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "健康村, 英皇道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    }
+  ],
   "sources": [
     {
       "language": "en",
@@ -16,21 +2595,6 @@
     {
       "language": "zh",
       "sourceUrl": "https://www.citybus.com.hk/concession/tc/route/722"
-    },
-    {
-      "language": null,
-      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/722.json",
-      "status": "unavailable"
-    },
-    {
-      "language": "en",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/722",
-      "status": "unavailable"
-    },
-    {
-      "language": "zh",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/722",
-      "status": "unavailable"
     }
   ]
 }

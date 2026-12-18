@@ -1,13 +1,648 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-18T08:16:41+00:00",
+  "retrievedAt": "2026-12-18T11:38:53+00:00",
   "route": {
     "operator": "ctb",
     "id": "22D",
     "number": "22D"
   },
   "sectionFares": [],
-  "interchanges": [],
+  "interchanges": [
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/22D",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "22D",
+        "direction": "Kai Tak",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "20",
+        "direction": "Hoi Tat Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Kai Tak - Victoria Skye, Muk On Street",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1280,
+          "child": 640,
+          "senior": 640
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/22D",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "22D",
+        "direction": "Kai Tak",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "608",
+        "direction": "Ma Tau Wai Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "EMSD Headquarters, Shing Kai Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/22D",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "22D",
+        "direction": "Kai Tak",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "608",
+        "direction": "Shau Kei Wan",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "EMSD Headquarters, Shing Kai Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1610,
+          "child": 810,
+          "senior": 810
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/22D",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "22D",
+        "direction": "Kai Tak",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A25",
+        "direction": "Airport",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Kai Tak - MTR Exit A, Muk On Street",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/22D",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "22D",
+        "direction": "Kai Tak",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B14",
+        "direction": "Huanggang Port",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Shing Kai Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/22D",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "20",
+        "direction": "Kai Tak (Muk On Street)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "22D",
+        "direction": "Kai Tak Runway Area",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Kai Tak - MTR Exit A, Muk On Street",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1280,
+          "child": 640,
+          "senior": 640
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to passengers boarding before Inland Revenue Centre, Concorde Road on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/22D",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "22M",
+        "direction": "Kai Tak Cruise Terminal",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "22D",
+        "direction": "Kai Tak Runway Area",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Kai Tak - MTR Exit A, Muk On Street",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "Applicable to passengers boarding at or before Merit Industrial Centre, To Kwa Wan Road on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/22D",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "608",
+        "direction": "Ma Tau Wai Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "22D",
+        "direction": "Kai Tak Runway Area",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Kai Tak - MTR Exit A, Muk On Street",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1610,
+          "child": 810,
+          "senior": 810
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to passengers boarding before Eastern Harbour Crossing Bus-Bus Interchange on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/22D",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A25",
+        "direction": "Kai Tak",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "22D",
+        "direction": "Kai Tak Runway Area",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Kai Tak - Victoria Skye, Muk On Street",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to passengers boarding at or before Lantau Link Bus-Bus Interchange on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/22D",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A25",
+        "direction": "Kai Tak",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "22D",
+        "direction": "Kai Tak Runway Area",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Kai Tak - Victoria Skye, Muk On Street",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1030,
+          "child": 520,
+          "senior": 520
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to passengers boarding after Lantau Link Bus-Bus Interchange on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/22D",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B14",
+        "direction": "Kai Tak (Olympic Avenue)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "22D",
+        "direction": "Kai Tak Runway Area",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Shing Kai Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first trip passengers boarding at Huanggang Port only"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/22D",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "22D",
+        "direction": "啟德",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "20",
+        "direction": "海達邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "啟德 - 天寰, 沐安街",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1280,
+          "child": 640,
+          "senior": 640
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/22D",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "22D",
+        "direction": "啟德",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "608",
+        "direction": "馬頭圍邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "機電工程署總部, 承啟道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/22D",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "22D",
+        "direction": "啟德",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "608",
+        "direction": "筲箕灣",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "機電工程署總部, 承啟道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1610,
+          "child": 810,
+          "senior": 810
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/22D",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "22D",
+        "direction": "啟德",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A25",
+        "direction": "機場",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "啟德 - 港鐵 A 出口, 沐安街",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/22D",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "22D",
+        "direction": "啟德",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B14",
+        "direction": "皇崗口岸",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "承啟道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/22D",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "20",
+        "direction": "啟德(沐安街)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "22D",
+        "direction": "啟德跑道區",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "啟德 - 港鐵 A 出口, 沐安街",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1280,
+          "child": 640,
+          "senior": 640
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於首程在稅務中心, 協調道之前登車之乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/22D",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "22M",
+        "direction": "啟德郵輪碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "22D",
+        "direction": "啟德跑道區",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "啟德 - 港鐵 A 出口, 沐安街",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "只適用於首程在美華工業中心, 土瓜灣道或之前登車之乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/22D",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "608",
+        "direction": "馬頭圍邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "22D",
+        "direction": "啟德跑道區",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "啟德 - 港鐵 A 出口, 沐安街",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1610,
+          "child": 810,
+          "senior": 810
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於首程在東區海底隧道巴士轉乘站之前登車之乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/22D",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A25",
+        "direction": "啟德",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "22D",
+        "direction": "啟德跑道區",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "啟德 - 天寰, 沐安街",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在青嶼幹線巴士轉乘站或之前登車之乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/22D",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A25",
+        "direction": "啟德",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "22D",
+        "direction": "啟德跑道區",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "啟德 - 天寰, 沐安街",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1030,
+          "child": 520,
+          "senior": 520
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於首程在青嶼幹線巴士轉乘站之後登車之乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/22D",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B14",
+        "direction": "啟德(世運道)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "22D",
+        "direction": "啟德跑道區",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "承啟道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在皇崗口岸登車之乘客"
+    }
+  ],
   "sources": [
     {
       "language": "en",
@@ -16,21 +651,6 @@
     {
       "language": "zh",
       "sourceUrl": "https://www.citybus.com.hk/concession/tc/route/22D"
-    },
-    {
-      "language": null,
-      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/22D.json",
-      "status": "unavailable"
-    },
-    {
-      "language": "en",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/22D",
-      "status": "unavailable"
-    },
-    {
-      "language": "zh",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/22D",
-      "status": "unavailable"
     }
   ]
 }

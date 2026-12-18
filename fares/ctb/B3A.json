@@ -1,13 +1,907 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-18T08:16:41+00:00",
+  "retrievedAt": "2026-12-18T11:38:53+00:00",
   "route": {
     "operator": "ctb",
     "id": "B3A",
     "number": "B3A"
   },
-  "sectionFares": [],
-  "interchanges": [],
+  "sectionFares": [
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/B3A.json",
+      "kind": "twoWaySectionFare",
+      "fareCents": 1360,
+      "description": "Shenzhen Bay > Yan Tin Estate#",
+      "from": null,
+      "to": null,
+      "dayDescription": null,
+      "conditions": null,
+      "sourceFareText": "13.6"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/B3A.json",
+      "kind": "twoWaySectionFare",
+      "fareCents": 1360,
+      "description": "深圳灣口岸 > 欣田邨#",
+      "from": null,
+      "to": null,
+      "dayDescription": null,
+      "conditions": null,
+      "sourceFareText": "13.6"
+    }
+  ],
+  "interchanges": [
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B3A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3A",
+        "direction": "Shan King Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "50",
+        "direction": "Tuen Mun (Ching Tin Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Yan Tin Estate, Tsing Lun Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at Shenzhen Bay Port on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B3A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3A",
+        "direction": "Shan King Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "50M",
+        "direction": "Tuen Mun (Ching Tin Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Po Tin Estate, Ming Kum Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at Shenzhen Bay Port on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B3A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3A",
+        "direction": "Shan King Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "55",
+        "direction": "Tuen Mun (Ching Tin Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Yan Tin Estate, Tsing Lun Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at Shenzhen Bay Port on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B3A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3A",
+        "direction": "Shan King Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "950",
+        "direction": "Tuen Mun (Ching Tin Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Yan Tin Estate, Tsing Lun Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at Shenzhen Bay Port on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B3A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3A",
+        "direction": "Shan King Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "955",
+        "direction": "Tuen Mun (Ching Tin Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Yan Tin Estate, Tsing Lun Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at Shenzhen Bay Port on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B3A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3A",
+        "direction": "Shan King Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "56",
+        "direction": "Sheung Shui (Tin Ping Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Yan Tin Estate, Tsing Lun Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1650,
+          "child": 830,
+          "senior": 830
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to passengers boarding at Shenzhen Bay Port on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B3A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3A",
+        "direction": "Shan King Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "56",
+        "direction": "Tuen Mun (Ching Tin Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Yan Tin Estate, Tsing Lun Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1650,
+          "child": 830,
+          "senior": 830
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to passengers boarding at Shenzhen Bay Port on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B3A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3A",
+        "direction": "Shan King Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "56A",
+        "direction": "Queen's Hill Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Yan Tin Estate, Tsing Lun Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1650,
+          "child": 830,
+          "senior": 830
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to passengers boarding at Shenzhen Bay Port on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B3A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3A",
+        "direction": "Shan King Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "56A",
+        "direction": "Tuen Mun (Ching Tin Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Yan Tin Estate, Tsing Lun Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1650,
+          "child": 830,
+          "senior": 830
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to passengers boarding at Shenzhen Bay Port on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B3A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "50M",
+        "direction": "Tuen Mun Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3A",
+        "direction": "Shenzhen Bay Port",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Po Tin Estate, Ming Kum Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B3A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "56",
+        "direction": "Tuen Mun (Ching Tin Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3A",
+        "direction": "Shenzhen Bay Port",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Tsing Lun Road or Yan Po Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1650,
+          "child": 830,
+          "senior": 830
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to passengers boarding at bus stops on or before San Wan Road on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B3A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "56",
+        "direction": "Sheung Shui (Tin Ping Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3A",
+        "direction": "Shenzhen Bay Port",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Yan Tin Estate, Tsing Lun Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1650,
+          "child": 830,
+          "senior": 830
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B3A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "56A",
+        "direction": "Queen's Hill Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3A",
+        "direction": "Shenzhen Bay Port",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Yan Tin Estate, Tsing Lun Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1650,
+          "child": 830,
+          "senior": 830
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B3A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "56A",
+        "direction": "Tuen Mun (Ching Tin Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3A",
+        "direction": "Shenzhen Bay Port",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Tsing Lun Road or Yan Po Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1650,
+          "child": 830,
+          "senior": 830
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to passengers boarding at bus stops on or before San Wan Road on first journey."
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B3A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3A",
+        "direction": "山景邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "50",
+        "direction": "屯門(菁田邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "欣田邨, 青麟路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在 深圳灣口岸登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B3A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3A",
+        "direction": "山景邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "50M",
+        "direction": "屯門(菁田邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "寶田邨, 鳴琴路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在 深圳灣口岸登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B3A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3A",
+        "direction": "山景邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "55",
+        "direction": "屯門(菁田邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "欣田邨, 青麟路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在深圳灣口岸登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B3A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3A",
+        "direction": "山景邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "950",
+        "direction": "屯門(菁田邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "欣田邨, 青麟路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在 深圳灣口岸登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B3A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3A",
+        "direction": "山景邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "955",
+        "direction": "屯門(菁田邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "欣田邨, 青麟路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在 深圳灣口岸登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B3A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3A",
+        "direction": "山景邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "56",
+        "direction": "上水(天平邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "欣田邨, 青麟路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1650,
+          "child": 830,
+          "senior": 830
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於首程在深圳灣口岸登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B3A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3A",
+        "direction": "山景邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "56",
+        "direction": "屯門(菁田邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "欣田邨, 青麟路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1650,
+          "child": 830,
+          "senior": 830
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於首程在 深圳灣口岸登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B3A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3A",
+        "direction": "山景邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "56A",
+        "direction": "屯門(菁田邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "欣田邨, 青麟路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1650,
+          "child": 830,
+          "senior": 830
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於首程在 深圳灣口岸登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B3A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3A",
+        "direction": "山景邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "56A",
+        "direction": "皇后山邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "欣田邨, 青麟路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1650,
+          "child": 830,
+          "senior": 830
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於首程在深圳灣口岸登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B3A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "50M",
+        "direction": "屯門站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3A",
+        "direction": "深圳灣口岸",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "寶田邨, 鳴琴路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B3A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "56",
+        "direction": "上水(天平邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3A",
+        "direction": "深圳灣口岸",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "欣田邨, 青麟路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1650,
+          "child": 830,
+          "senior": 830
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B3A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "56",
+        "direction": "屯門(菁田邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3A",
+        "direction": "深圳灣口岸",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "青麟路或欣寶路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1650,
+          "child": 830,
+          "senior": 830
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於首程在新運路或以前登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B3A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "56A",
+        "direction": "屯門(菁田邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3A",
+        "direction": "深圳灣口岸",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "青麟路或欣寶路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1650,
+          "child": 830,
+          "senior": 830
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於首程在新運路或以前登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B3A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "56A",
+        "direction": "皇后山邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3A",
+        "direction": "深圳灣口岸",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "欣田邨, 青麟路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1650,
+          "child": 830,
+          "senior": 830
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    }
+  ],
   "sources": [
     {
       "language": "en",
@@ -16,21 +910,6 @@
     {
       "language": "zh",
       "sourceUrl": "https://www.citybus.com.hk/concession/tc/route/B3A"
-    },
-    {
-      "language": null,
-      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/B3A.json",
-      "status": "unavailable"
-    },
-    {
-      "language": "en",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B3A",
-      "status": "unavailable"
-    },
-    {
-      "language": "zh",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B3A",
-      "status": "unavailable"
     }
   ]
 }

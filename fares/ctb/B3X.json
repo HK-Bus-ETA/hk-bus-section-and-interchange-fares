@@ -1,13 +1,834 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-18T08:16:41+00:00",
+  "retrievedAt": "2026-12-18T11:38:53+00:00",
   "route": {
     "operator": "ctb",
     "id": "B3X",
     "number": "B3X"
   },
   "sectionFares": [],
-  "interchanges": [],
+  "interchanges": [
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B3X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3X",
+        "direction": "Tuen Mun Town Centre",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "50",
+        "direction": "Kowloon Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Hung Kiu, Tuen Mun Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "Applicable to passengers boarding at Shenzhen Bay Port on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B3X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3X",
+        "direction": "Tuen Mun Town Centre",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "50M",
+        "direction": "Tuen Mun (Ching Tin Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tuen Mun Station",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at Shenzhen Bay Port on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B3X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3X",
+        "direction": "Tuen Mun Town Centre",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "55",
+        "direction": "Kwun Tong Ferry Pier",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Hung Kiu, Tuen Mun Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "Applicable to passengers boarding at Shenzhen Bay Port on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B3X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3X",
+        "direction": "Tuen Mun Town Centre",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "950",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Hung Kiu, Tuen Mun Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at Shenzhen Bay Port on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B3X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3X",
+        "direction": "Tuen Mun Town Centre",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "955",
+        "direction": "Sai Wan Ho (Tai On Street)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Hung Kiu, Tuen Mun Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at Shenzhen Bay Port on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B3X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3X",
+        "direction": "Tuen Mun Town Centre",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "962X",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tuen Mun Government Secondary School, Tuen Hing Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "Applicable to passengers boarding at Shenzhen Bay Port on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B3X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "50",
+        "direction": "Tuen Mun (Ching Tin Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3X",
+        "direction": "Shenzhen Bay Port",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Hung Kiu, Tuen Mun Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at bus stops on Tuen Mun Road Bus-Bus Interchange on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B3X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "50",
+        "direction": "Tuen Mun (Ching Tin Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3X",
+        "direction": "Shenzhen Bay Port",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Hung Kiu, Tuen Mun Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to passengers boarding at bus stops before Tuen Mun Road Bus-Bus Interchange on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B3X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "50M",
+        "direction": "Tuen Mun Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3X",
+        "direction": "Shenzhen Bay Port",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Tuen Mun Town Centre, Tuen Mun Heung Sze Wui Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B3X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "55",
+        "direction": "Tuen Mun (Ching Tin Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3X",
+        "direction": "Shenzhen Bay Port",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Tuen Mun Road Bus-Bus Interchange, Castle Peak Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to first journey passengers:\n- Boarding at Tuen Mun Road Bus-Bus Interchange (Upper Level), Tuen Mun Road."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B3X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "55",
+        "direction": "Tuen Mun (Ching Tin Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3X",
+        "direction": "Shenzhen Bay Port",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Tuen Mun Road Bus-Bus Interchange, Castle Peak Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers: \nBoarding at or before Beacon Heights, Lung Cheung Road"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B3X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "950",
+        "direction": "Tuen Mun (Ching Tin Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3X",
+        "direction": "Shenzhen Bay Port",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Hung Kiu, Tuen Mun Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B3X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "955",
+        "direction": "Tuen Mun (Ching Tin Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3X",
+        "direction": "Shenzhen Bay Port",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Hung Kiu, Tuen Mun Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B3X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "962X",
+        "direction": "Tuen Mun (Lung Mun Oasis)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3X",
+        "direction": "Shenzhen Bay Port",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Tuen Mun Town Centre, Tuen Mun Heung Sze Wui Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to passengers boarding at bus stops on or before Western Harbour Crossing Bus-Bus Interchange on first journey."
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B3X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3X",
+        "direction": "屯門市中心",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "50",
+        "direction": "九龍站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "紅橋, 屯門公路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "只適用於首程在深圳灣口岸登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B3X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3X",
+        "direction": "屯門市中心",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "50M",
+        "direction": "屯門(菁田邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在 深圳灣口岸登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B3X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3X",
+        "direction": "屯門市中心",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "55",
+        "direction": "觀塘碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "紅橋, 屯門公路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "只適用於首程在深圳灣口岸登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B3X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3X",
+        "direction": "屯門市中心",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "950",
+        "direction": "會展站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "紅橋, 屯門公路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在 深圳灣口岸登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B3X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3X",
+        "direction": "屯門市中心",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "955",
+        "direction": "西灣河(太安街)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "紅橋, 屯門公路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在 深圳灣口岸登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B3X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3X",
+        "direction": "屯門市中心",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "962X",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門官立中學, 屯興路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "只適用於首程在 深圳灣口岸登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B3X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "50",
+        "direction": "屯門(菁田邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3X",
+        "direction": "深圳灣口岸",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "紅橋, 屯門公路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在屯門公路轉車站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B3X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "50",
+        "direction": "屯門(菁田邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3X",
+        "direction": "深圳灣口岸",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "紅橋, 屯門公路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在屯門公路轉車站以前登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B3X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "50M",
+        "direction": "屯門站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3X",
+        "direction": "深圳灣口岸",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "屯門市中心, 屯門鄉事會路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B3X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "55",
+        "direction": "屯門(菁田邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3X",
+        "direction": "深圳灣口岸",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "紅橋, 屯門公路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於：\n-屯門公路巴士轉乘站(上層), 屯門公路站登上首程路線"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B3X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "55",
+        "direction": "屯門(菁田邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3X",
+        "direction": "深圳灣口岸",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "紅橋, 屯門公路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於：\n畢架山花園, 龍翔道或之前登上首程路線"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B3X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "950",
+        "direction": "屯門(菁田邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3X",
+        "direction": "深圳灣口岸",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "紅橋, 屯門公路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B3X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "955",
+        "direction": "屯門(菁田邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3X",
+        "direction": "深圳灣口岸",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "紅橋, 屯門公路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B3X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "962X",
+        "direction": "屯門(龍門居)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B3X",
+        "direction": "深圳灣口岸",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "屯門市中心, 屯門鄉事會路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在西區海底隧道巴士轉乘站或以前登車的乘客"
+    }
+  ],
   "sources": [
     {
       "language": "en",
@@ -16,21 +837,6 @@
     {
       "language": "zh",
       "sourceUrl": "https://www.citybus.com.hk/concession/tc/route/B3X"
-    },
-    {
-      "language": null,
-      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/B3X.json",
-      "status": "unavailable"
-    },
-    {
-      "language": "en",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B3X",
-      "status": "unavailable"
-    },
-    {
-      "language": "zh",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B3X",
-      "status": "unavailable"
     }
   ]
 }

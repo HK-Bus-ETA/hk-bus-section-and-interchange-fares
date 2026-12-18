@@ -1,13 +1,1585 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-18T08:16:41+00:00",
+  "retrievedAt": "2026-12-18T11:38:53+00:00",
   "route": {
     "operator": "ctb",
     "id": "N969",
     "number": "N969"
   },
-  "sectionFares": [],
-  "interchanges": [],
+  "sectionFares": [
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/N969.json",
+      "kind": "twoWaySectionFare",
+      "fareCents": 900,
+      "description": "Tin Shui Wai Town Centre <> Waldorf Garden #",
+      "from": null,
+      "to": null,
+      "dayDescription": null,
+      "conditions": null,
+      "sourceFareText": "9"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/N969.json",
+      "kind": "twoWaySectionFare",
+      "fareCents": 900,
+      "description": "天水圍市中心 <> 華都花園#",
+      "from": null,
+      "to": null,
+      "dayDescription": null,
+      "conditions": null,
+      "sourceFareText": "9"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/N969.json",
+      "kind": "twoWaySectionFare",
+      "fareCents": 1760,
+      "description": "Tin Shui Wai Town Centre <> Tuen Mun Road Bus-Bus Interchange #",
+      "from": null,
+      "to": null,
+      "dayDescription": null,
+      "conditions": null,
+      "sourceFareText": "17.6"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/N969.json",
+      "kind": "twoWaySectionFare",
+      "fareCents": 1760,
+      "description": "天水圍市中心 <> 屯門公路巴士轉乘站 #",
+      "from": null,
+      "to": null,
+      "dayDescription": null,
+      "conditions": null,
+      "sourceFareText": "17.6"
+    }
+  ],
+  "interchanges": [
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "Tin Shui Wai Town Centre",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B15",
+        "direction": "Huanggang Port",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Fu Tei, Tuen Mun Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 2420,
+          "child": 1210,
+          "senior": 1210
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to first trip passengers boarding between Tuen Mun Road BBI and Hung Kiu only"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "Tin Shui Wai Town Centre",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B15",
+        "direction": "Huanggang Port",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Fu Tei, Tuen Mun Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 2960,
+          "child": 1480,
+          "senior": 1480
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to first trip passengers boarding at Western Harbour Crossing BBI only"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "Tin Shui Wai Town Centre",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B15",
+        "direction": "Huanggang Port",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Fu Tei, Tuen Mun Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4410,
+          "child": 2210,
+          "senior": 2210
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to first trip passengers boarding at Hong Kong Island only"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "Tin Shui Wai Town Centre",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N50",
+        "direction": "Tuen Mun (Ching Tin Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tuen Mun Road Bus-Bus Interchange (Upper Level), Tuen Mun Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Discount only applicable to passengers boarding at bus stops on Hong Kong Island on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "Tin Shui Wai Town Centre",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N50",
+        "direction": "Tuen Mun (Ching Tin Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tuen Mun Road Bus-Bus Interchange (Upper Level), Tuen Mun Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 3240,
+          "child": 1620,
+          "senior": 1620
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Discount only applicable to passengers boarding at bus stops on Kowloon  on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N50",
+        "direction": "Kowloon Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tuen Mun Road Bus-Bus Interchange (Upper Level), Tuen Mun Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Not available for passengers alighting at or before Tuen Mun at the first journey and present the same Octopus / E-payment again when alighting."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N50",
+        "direction": "Kowloon Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tuen Mun Road Bus-Bus Interchange (Upper Level), Tuen Mun Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Not available for passengers alighting at or before Tuen Mun at the first journey and present the same Octopus / E-payment again when alighting.\r\nApplicable to second journey passengers:\n- Boarding at or between Ching Tin Estat and Tuen Mun Road Bus-Bus Interchange, Tuen Mun Road.\n- Present the same Octopus / E-payment again when alighting."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N50",
+        "direction": "Kowloon Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tuen Mun Road Bus-Bus Interchange (Upper Level), Tuen Mun Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4150,
+          "child": 2080,
+          "senior": 2080
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Only available for passengers alighting at Tuen Mun Road Bus-Bus Interchange at the first journey and present the same Octopus / E-payment again when alighting."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "Quarry Bay (Hoi Chak Street)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Sogo Department Store, Hennessy Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at Tin Shui Wai."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "Wah Kwai Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Hysan Place, Hennessy Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at Tin Shui Wai."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N8X",
+        "direction": "Siu Sai Wan (Island Resort)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Admiralty Station, Queensway",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at Tin Shui Wai."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N8X",
+        "direction": "Siu Sai Wan (Island Resort)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Central Market, Des Voeux Road Central",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at Tin Shui Wai."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N8X",
+        "direction": "Siu Sai Wan (Island Resort)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Macao Ferry, Connaught Road Central",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at Tin Shui Wai."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N8X",
+        "direction": "Siu Sai Wan (Island Resort)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Sogo Department Store, Hennessy Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at Tin Shui Wai."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N90",
+        "direction": "Ap Lei Chau Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Admiralty Station, Queensway",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at Western Harbour Crossing Bus-Bus Interchange."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N90",
+        "direction": "Ap Lei Chau Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Admiralty Station, Queensway",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at Tin Shui Wai."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N90",
+        "direction": "Ap Lei Chau Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Asian House, Hennessy Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at Western Harbour Crossing Bus-Bus Interchange."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B15",
+        "direction": "Tune Mun (Castle Peak Bay)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "Tin Shui Wai Town Centre",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "LR Hung Shui Kiu Stop, Castle Peak Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 2420,
+          "child": 1210,
+          "senior": 1210
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to first trip passengers boarding at Huanggang Port only"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N50",
+        "direction": "Tuen Mun (Ching Tin Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "Tin Shui Wai Town Centre",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Tuen Mun Road Bus-Bus Interchange (Upper Level), Tuen Mun Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4150,
+          "child": 2080,
+          "senior": 2080
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "Quarry Bay (Hoi Chak Street)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "Tin Shui Wai Town Centre",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Yee Wo Street",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "Wah Kwai Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "Tin Shui Wai Town Centre",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Yee Wo Street",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N8X",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "Tin Shui Wai Town Centre",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Canal Road East, Hennessy Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N8X",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "Tin Shui Wai Town Centre",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Pacific Place, Queensway",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N90",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "Tin Shui Wai Town Centre",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Pacific Place, Queensway",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B15",
+        "direction": "Tune Mun (Castle Peak Bay)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Between Hung Shui Kiu and Lam Tei/Fu Tei",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4410,
+          "child": 2210,
+          "senior": 2210
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to first trip passengers boarding at Huanggang Port only"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N50",
+        "direction": "Kowloon Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Tuen Mun Road Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N50",
+        "direction": "Kowloon Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Tuen Mun Road Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or before Tuen Mun Road Bus-Bus Interchange, Tuen Mun Road bus stop."
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "天水圍市中心",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B15",
+        "direction": "皇崗口岸",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "虎地, 屯門公路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 2420,
+          "child": 1210,
+          "senior": 1210
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於首程在屯門公路巴士轉乘站至紅橋登車之乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "天水圍市中心",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B15",
+        "direction": "皇崗口岸",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "虎地, 屯門公路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 2960,
+          "child": 1480,
+          "senior": 1480
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於首程在西區海底隧道巴士轉乘站登車之乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "天水圍市中心",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B15",
+        "direction": "皇崗口岸",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "虎地, 屯門公路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4410,
+          "child": 2210,
+          "senior": 2210
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於首程在港島登車之乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "天水圍市中心",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N50",
+        "direction": "屯門(菁田邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路巴士轉乘站(上層), 屯門公路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在香港島各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "天水圍市中心",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N50",
+        "direction": "屯門(菁田邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路巴士轉乘站(上層), 屯門公路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 3240,
+          "child": 1620,
+          "senior": 1620
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於首程在九龍各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N50",
+        "direction": "九龍站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路巴士轉乘站(上層), 屯門公路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "不適用於首程在屯門區或之前下車時再以同一八達通或同一個電子支付工具於收費器確認的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N50",
+        "direction": "九龍站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路巴士轉乘站(上層), 屯門公路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "不適用於首程在屯門區或之前下車時再以同一八達通或同一個電子支付工具於收費器確認的乘客。\r\n只適用於：\n- 在菁田邨至屯門公路巴士轉乘站, 屯門公路沿途各站登上次程路線\n- 下車時須再以同一八達通或同一個電子支付工具於收費器確認。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N50",
+        "direction": "九龍站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路巴士轉乘站(上層), 屯門公路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4150,
+          "child": 2080,
+          "senior": 2080
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於首程在屯門公路巴士轉乘站下車時再以同一八達通或同一個電子支付工具於收費器確認的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "華貴邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "希慎廣場, 軒尼詩道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在天水圍沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "鰂魚涌(海澤街)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "崇光百貨, 軒尼詩道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在天水圍沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N8X",
+        "direction": "小西灣藍灣半島",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "中環街市, 德輔道中",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在天水圍沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N8X",
+        "direction": "小西灣藍灣半島",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "金鐘站, 金鐘道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在天水圍沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N8X",
+        "direction": "小西灣藍灣半島",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "崇光百貨, 軒尼詩道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在天水圍沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N8X",
+        "direction": "小西灣藍灣半島",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "港澳碼頭, 干諾道中",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在天水圍沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N90",
+        "direction": "鴨脷洲邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "金鐘站, 金鐘道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在天水圍沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N90",
+        "direction": "鴨脷洲邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "金鐘站, 金鐘道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在西區海底隧道巴士轉乘站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N90",
+        "direction": "鴨脷洲邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "熙信大廈, 軒尼詩道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在西區海底隧道巴士轉乘站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B15",
+        "direction": "屯門(青山灣)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "天水圍市中心",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "輕鐵洪水橋站, 青山公路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 2420,
+          "child": 1210,
+          "senior": 1210
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於首程在皇崗口岸登車之乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N50",
+        "direction": "屯門(菁田邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "天水圍市中心",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "屯門公路巴士轉乘站(上層), 屯門公路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4150,
+          "child": 2080,
+          "senior": 2080
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "華貴邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "天水圍市中心",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "怡和街",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "鰂魚涌(海澤街)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "天水圍市中心",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "怡和街",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N8X",
+        "direction": "堅尼地城",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "天水圍市中心",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "太古廣場, 金鐘道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N8X",
+        "direction": "堅尼地城",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "天水圍市中心",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "堅拿道東, 軒尼詩道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N90",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "天水圍市中心",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "太古廣場, 金鐘道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B15",
+        "direction": "屯門(青山灣)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "洪水橋及藍地/虎地",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4410,
+          "child": 2210,
+          "senior": 2210
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於首程在皇崗口岸登車之乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N50",
+        "direction": "九龍站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "屯門公路巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N969",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N50",
+        "direction": "九龍站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "屯門公路巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "只適用於在屯門公路巴士轉乘站, 屯門公路站或之前登上首程路線的乘客。"
+    }
+  ],
   "sources": [
     {
       "language": "en",
@@ -16,21 +1588,6 @@
     {
       "language": "zh",
       "sourceUrl": "https://www.citybus.com.hk/concession/tc/route/N969"
-    },
-    {
-      "language": null,
-      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/N969.json",
-      "status": "unavailable"
-    },
-    {
-      "language": "en",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N969",
-      "status": "unavailable"
-    },
-    {
-      "language": "zh",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N969",
-      "status": "unavailable"
     }
   ]
 }

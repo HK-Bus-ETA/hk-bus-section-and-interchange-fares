@@ -1,13 +1,1088 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-18T08:16:41+00:00",
+  "retrievedAt": "2026-12-18T11:38:53+00:00",
   "route": {
     "operator": "ctb",
     "id": "76",
     "number": "76"
   },
   "sectionFares": [],
-  "interchanges": [],
+  "interchanges": [
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/76",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "76",
+        "direction": "Shek Pai Wan",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "7",
+        "direction": "Central (Ferry Piers)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Shek Pai Wan",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "Applicable to first journey passengers boarding on or after Pak Sha Lau Yue Kwong Chuen to Shek Pai Wan Bus Terminus"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/76",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "76",
+        "direction": "Shek Pai Wan",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "70P",
+        "direction": "Shek Pai Wan",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Wong Chuk Hang Recreation Ground",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/76",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "76",
+        "direction": "Shek Pai Wan",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "70P",
+        "direction": "Central (Exchange Square)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Shek Pai Wan",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "Applicable to first journey passengers boarding on or after Pak Sha Lau Yue Kwong Chuen to Shek Pai Wan Bus Terminus"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/76",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "76",
+        "direction": "Shek Pai Wan",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "76",
+        "direction": "Causeway Bay (Pennington Street)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Shek Pai Wan",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "Applicable to first journey passengers boarding on or after Pak Sha Lau Yue Kwong Chuen to Shek Pai Wan Bus Terminus"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/76",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "76",
+        "direction": "Shek Pai Wan",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "99",
+        "direction": "South Horizons",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Yip Hing Street, Wong Chuk Hang Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/76",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "76",
+        "direction": "Shek Pai Wan",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "971",
+        "direction": "Hoi Lai Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Shek Pai Wan",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "Applicable to first journey passengers boarding on or after Pak Sha Lau Yue Kwong Chuen to Shek Pai Wan Bus Terminus"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/76",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "76",
+        "direction": "Causeway Bay (Pennington Street)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "Braemar Hill",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Paterson Street, Yee Wo Street",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/76",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "76",
+        "direction": "Causeway Bay (Pennington Street)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "72",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Lap Tak Lane, Morrison Hill Road",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/76",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "76",
+        "direction": "Causeway Bay (Pennington Street)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "679",
+        "direction": "Queen's Hill Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Paterson Street, Yee Wo Street",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/76",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "76",
+        "direction": "Causeway Bay (Pennington Street)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "979",
+        "direction": "Queen's Hill Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Paterson Street, Yee Wo Street",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/76",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "7",
+        "direction": "Shek Pai Wan",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "76",
+        "direction": "Causeway Bay (Pennington Street)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Shek Pai Wan",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "Applicable to first journey passengers boarding on or after Pak Sha Lau Yue Kwong Chuen to Shek Pai Wan Bus Terminus"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/76",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "70P",
+        "direction": "Central (Exchange Square)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "76",
+        "direction": "Causeway Bay (Pennington Street)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Wong Chuk Hang Recreation Ground",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 700,
+          "child": 350,
+          "senior": 350
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/76",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "76",
+        "direction": "Shek Pai Wan",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "76",
+        "direction": "Causeway Bay (Pennington Street)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Shek Pai Wan",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "Applicable to first journey passengers boarding on or after Pak Sha Lau Yue Kwong Chuen to Shek Pai Wan Bus Terminus"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/76",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "99",
+        "direction": "Shau Kei Wan",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "76",
+        "direction": "Causeway Bay (Pennington Street)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Yip Hing Street, Wong Chuk Hang Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "Applicable to first journey passengers:\n- Boarding between South Horizons and  Aberdeen Tunnel Bus-Bus Interchange on first journey\n- Present the same Octopus / E-payment again when alighting."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/76",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "595",
+        "direction": "South Horizons",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "76",
+        "direction": "Causeway Bay (Pennington Street)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Shek Pai Wan",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "Applicable to first journey passengers boarding on or after Pak Sha Lau Yue Kwong Chuen to Shek Pai Wan Bus Terminus"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/76",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "971",
+        "direction": "Shek Pai Wan",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "76",
+        "direction": "Causeway Bay (Pennington Street)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Shek Pai Wan",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "Applicable to first journey passengers boarding on or after Pak Sha Lau Yue Kwong Chuen to Shek Pai Wan Bus Terminus"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/76",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "76",
+        "direction": "Shek Pai Wan",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Pennington Street",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/76",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "72",
+        "direction": "Wah Kwai Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "76",
+        "direction": "Shek Pai Wan",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Happy Valley Racecourse, Morrison Hill Road",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/76",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "679",
+        "direction": "Central (Hong Kong Station)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "76",
+        "direction": "Shek Pai Wan",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Caroline Hill Road, Leighton Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at bus stops on Kowloon / N.T. on first journey."
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/76",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "76",
+        "direction": "石排灣",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "7",
+        "direction": "中環碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "石排灣",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "只適用於首程在漁光村白沙樓或之後登車前往石排灣巴士總站的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/76",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "76",
+        "direction": "石排灣",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "70P",
+        "direction": "石排灣",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "黃竹坑遊樂場, 黃竹坑道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/76",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "76",
+        "direction": "石排灣",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "70P",
+        "direction": "中環 (交易廣場)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "石排灣",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "只適用於首程在漁光村白沙樓或之後登車前往石排灣巴士總站的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/76",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "76",
+        "direction": "石排灣",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "76",
+        "direction": "銅鑼灣邊寧頓街",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "石排灣",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "只適用於首程在漁光村白沙樓或之後登車前往石排灣巴士總站的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/76",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "76",
+        "direction": "石排灣",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "99",
+        "direction": "海怡半島",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "業興街, 黃竹坑道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/76",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "76",
+        "direction": "石排灣",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "971",
+        "direction": "海麗邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "石排灣",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "只適用於首程在漁光村白沙樓或之後登車前往石排灣巴士總站的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/76",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "76",
+        "direction": "銅鑼灣邊寧頓街",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "寶馬山",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "百德新街, 怡和街",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/76",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "76",
+        "direction": "銅鑼灣邊寧頓街",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "72",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "立德里, 摩理臣山道",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/76",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "76",
+        "direction": "銅鑼灣邊寧頓街",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "679",
+        "direction": "皇后山邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "百德新街, 怡和街",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/76",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "76",
+        "direction": "銅鑼灣邊寧頓街",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "979",
+        "direction": "皇后山邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "百德新街, 怡和街",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/76",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "7",
+        "direction": "石排灣",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "76",
+        "direction": "銅鑼灣邊寧頓街",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "石排灣",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "只適用於首程在漁光村白沙樓或之後登車前往石排灣巴士總站的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/76",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "70P",
+        "direction": "中環(交易廣場)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "76",
+        "direction": "銅鑼灣邊寧頓街",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "黃竹坑遊樂場, 黃竹坑道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 700,
+          "child": 350,
+          "senior": 350
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/76",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "76",
+        "direction": "石排灣",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "76",
+        "direction": "銅鑼灣邊寧頓街",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "石排灣",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "只適用於首程在漁光村白沙樓或之後登車前往石排灣巴士總站的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/76",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "99",
+        "direction": "筲箕灣",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "76",
+        "direction": "銅鑼灣邊寧頓街",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "業興街, 黃竹坑道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "只適用於：\n- 海怡半島與香港仔隧道巴士轉乘站之間登上首程路線\n- 下車時須再以同一八達通或同一個電子支付工具於收費器確認。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/76",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "595",
+        "direction": "海怡半島",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "76",
+        "direction": "銅鑼灣邊寧頓街",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "石排灣",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "只適用於首程在漁光村白沙樓或之後登車前往石排灣巴士總站的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/76",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "971",
+        "direction": "石排灣",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "76",
+        "direction": "銅鑼灣邊寧頓街",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "石排灣",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "只適用於首程在漁光村白沙樓或之後登車前往石排灣巴士總站的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/76",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "會展站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "76",
+        "direction": "石排灣",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "邊寧頓街",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/76",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "72",
+        "direction": "華貴邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "76",
+        "direction": "石排灣",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "跑馬地馬場, 摩理臣山道",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/76",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "679",
+        "direction": "中環(香港站)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "76",
+        "direction": "石排灣",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "加路連山道, 禮頓道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在 九龍 / 新界各站登車的乘客"
+    }
+  ],
   "sources": [
     {
       "language": "en",
@@ -16,21 +1091,6 @@
     {
       "language": "zh",
       "sourceUrl": "https://www.citybus.com.hk/concession/tc/route/76"
-    },
-    {
-      "language": null,
-      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/76.json",
-      "status": "unavailable"
-    },
-    {
-      "language": "en",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/76",
-      "status": "unavailable"
-    },
-    {
-      "language": "zh",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/76",
-      "status": "unavailable"
     }
   ]
 }

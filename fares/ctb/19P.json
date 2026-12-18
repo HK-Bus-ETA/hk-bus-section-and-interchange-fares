@@ -1,13 +1,68 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-18T08:16:41+00:00",
+  "retrievedAt": "2026-12-18T11:38:53+00:00",
   "route": {
     "operator": "ctb",
     "id": "19P",
     "number": "19P"
   },
   "sectionFares": [],
-  "interchanges": [],
+  "interchanges": [
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/19P",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "19P",
+        "direction": "Happy Valley (Upper)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B13",
+        "direction": "Huanggang Port",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "King's Road",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/19P",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "19P",
+        "direction": "跑馬地(上)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B13",
+        "direction": "皇崗口岸",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "英皇道",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    }
+  ],
   "sources": [
     {
       "language": "en",
@@ -16,21 +71,6 @@
     {
       "language": "zh",
       "sourceUrl": "https://www.citybus.com.hk/concession/tc/route/19P"
-    },
-    {
-      "language": null,
-      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/19P.json",
-      "status": "unavailable"
-    },
-    {
-      "language": "en",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/19P",
-      "status": "unavailable"
-    },
-    {
-      "language": "zh",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/19P",
-      "status": "unavailable"
     }
   ]
 }

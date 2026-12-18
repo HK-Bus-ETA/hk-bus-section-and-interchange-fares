@@ -1,13 +1,230 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-18T08:16:41+00:00",
+  "retrievedAt": "2026-12-18T11:38:53+00:00",
   "route": {
     "operator": "ctb",
     "id": "85P",
     "number": "85P"
   },
   "sectionFares": [],
-  "interchanges": [],
+  "interchanges": [
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/85P",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "85P",
+        "direction": "Siu Sai Wan (Island Resort)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B13",
+        "direction": "Huanggang Port",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "King's Road/ Chai Wan Road",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/85P",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "85P",
+        "direction": "Braemar Hill",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B13",
+        "direction": "Huanggang Port",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "King's Road",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/85P",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B13",
+        "direction": "Siu Sai Wan (Island Resort)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "85P",
+        "direction": "Siu Sai Wan (Island Resort)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "King's Road",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first trip passengers boarding at Huanggang Port and Yuen Long only"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/85P",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B13",
+        "direction": "Siu Sai Wan (Island Resort)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "85P",
+        "direction": "Braemar Hill",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "King's Road",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first trip passengers boarding at Huanggang Port and Yuen Long only"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/85P",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "85P",
+        "direction": "小西灣藍灣半島",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B13",
+        "direction": "皇崗口岸",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "英皇道／柴灣道",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/85P",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "85P",
+        "direction": "寶馬山",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B13",
+        "direction": "皇崗口岸",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "英皇道",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/85P",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B13",
+        "direction": "小西灣藍灣半島",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "85P",
+        "direction": "小西灣藍灣半島",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "英皇道",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在皇崗口岸及元朗登車之乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/85P",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B13",
+        "direction": "小西灣藍灣半島",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "85P",
+        "direction": "寶馬山",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "英皇道",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在皇崗口岸及元朗登車之乘客"
+    }
+  ],
   "sources": [
     {
       "language": "en",
@@ -16,21 +233,6 @@
     {
       "language": "zh",
       "sourceUrl": "https://www.citybus.com.hk/concession/tc/route/85P"
-    },
-    {
-      "language": null,
-      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/85P.json",
-      "status": "unavailable"
-    },
-    {
-      "language": "en",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/85P",
-      "status": "unavailable"
-    },
-    {
-      "language": "zh",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/85P",
-      "status": "unavailable"
     }
   ]
 }

@@ -1,13 +1,3427 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-18T08:16:41+00:00",
+  "retrievedAt": "2026-12-18T11:38:53+00:00",
   "route": {
     "operator": "ctb",
     "id": "B8",
     "number": "B8"
   },
-  "sectionFares": [],
-  "interchanges": [],
+  "sectionFares": [
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/B8.json",
+      "kind": "twoWaySectionFare",
+      "fareCents": 1200,
+      "description": "Heung Yuen Wai Port > Kwong Fuk Estate #",
+      "from": null,
+      "to": null,
+      "dayDescription": null,
+      "conditions": null,
+      "sourceFareText": "12"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/B8.json",
+      "kind": "twoWaySectionFare",
+      "fareCents": 1200,
+      "description": "香園圍口岸>廣福邨 #",
+      "from": null,
+      "to": null,
+      "dayDescription": null,
+      "conditions": null,
+      "sourceFareText": "12"
+    }
+  ],
+  "interchanges": [
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Tai Wai Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "79",
+        "direction": "Queens Hill Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Jat Min Chuen, Tai Chung Kiu Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Discount only applicable to passengers boarding at Heung Yuen Wai Port on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Tai Wai Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "79",
+        "direction": "Queens Hill Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Lam Tsuen River Side, Tai Po Tai Wo Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Discount only applicable to passengers boarding at Heung Yuen Wai Port on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Tai Wai Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "79",
+        "direction": "Tai Wai Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Kwong Fuk Estate, Tai Po Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1460,
+          "child": 730,
+          "senior": 730
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Discount only applicable to passengers boarding at Tai Po on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Tai Wai Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "79",
+        "direction": "Tai Wai Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Kwong Fuk Estate, Tai Po Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1810,
+          "child": 910,
+          "senior": 910
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Discount only applicable to passengers boarding at Heung Yuen Wai Port on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Tai Wai Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "580",
+        "direction": "Sai Sha Residences",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Greenfield Court, Sha Tin Wai Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Tai Wai Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "586",
+        "direction": "Sai Sha Residences",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Cheung Sha Wan Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Tai Wai Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "587",
+        "direction": "Sai Sha Residences",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Hung Mui Kuk Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Tai Wai Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "682",
+        "direction": "Chai Wan (East)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Heung Yee Kuk New Territories Building, Tai Chung Kiu Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Discount only applicable to passengers boarding in Tai Po on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Tai Wai Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "682",
+        "direction": "Chai Wan (East)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Heung Yee Kuk New Territories Building, Tai Chung Kiu Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 700,
+          "child": 350,
+          "senior": 350
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Discount only applicable to passengers boarding at Heung Yuen Wai Port on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Tai Wai Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "682",
+        "direction": "Wu Kai Sha Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Ravana Garden, Tai Chung Kiu Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Discount only applicable to passengers boarding at Heung Yuen Wai Port on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Tai Wai Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "682",
+        "direction": "Wu Kai Sha Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Ravana Garden, Tai Chung Kiu Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 350,
+          "child": 180,
+          "senior": 180
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Discount only applicable to passengers boarding in Tai Po on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Tai Wai Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "682B",
+        "direction": "Chai Wan (East)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Block 11 City One Shatin, Ngan Shing Street",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Discount only applicable to passengers boarding in Tai Po on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Tai Wai Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "682B",
+        "direction": "Chai Wan (East)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Block 11 City One Shatin, Ngan Shing Street",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 700,
+          "child": 350,
+          "senior": 350
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Discount only applicable to passengers boarding at Heung Yuen Wai Port on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Tai Wai Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "682B",
+        "direction": "Shui Chuen O Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Block 13 City One Shatin, Tai Chung Kiu Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Discount only applicable to passengers boarding at Heung Yuen Wai Port on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Tai Wai Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "682B",
+        "direction": "Shui Chuen O Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Block 13 City One Shatin, Tai Chung Kiu Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 350,
+          "child": 180,
+          "senior": 180
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Discount only applicable to passengers boarding in Tai Po on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Tai Wai Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798",
+        "direction": "Fo Tan (Chun Yeung Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Greenfield Court, Sha Tin Wai Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Discount only applicable to passengers boarding at Heung Yuen Wai Port on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Tai Wai Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798",
+        "direction": "Fo Tan (Chun Yeung Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Greenfield Court, Sha Tin Wai Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Discount only applicable to passengers boarding in Tai Po on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Tai Wai Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798",
+        "direction": "Tiu Keng Leng Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Greenfield Court, Sha Tin Wai Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Discount only applicable to passengers boarding at Heung Yuen Wai Port on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Tai Wai Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798",
+        "direction": "Tiu Keng Leng Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Greenfield Court, Sha Tin Wai Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Discount only applicable to passengers boarding in Tai Po on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Tai Wai Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798A",
+        "direction": "Sha Tin Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Greenfield Court, Sha Tin Wai Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Discount only applicable to passengers boarding at Heung Yuen Wai Port on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Tai Wai Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798A",
+        "direction": "Sha Tin Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Greenfield Court, Sha Tin Wai Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Discount only applicable to passengers boarding in Tai Po on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Tai Wai Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798A",
+        "direction": "Tseung Kwan O (Hong Sing Garden)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Greenfield Court, Sha Tin Wai Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Discount only applicable to passengers boarding at Heung Yuen Wai Port on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Tai Wai Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798A",
+        "direction": "Tseung Kwan O (Hong Sing Garden)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Greenfield Court, Sha Tin Wai Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Discount only applicable to passengers boarding in Tai Po on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Tai Wai Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798P",
+        "direction": "Tai Wai Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Greenfield Court, Sha Tin Wai Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Discount only applicable to passengers boarding at Heung Yuen Wai Port on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Tai Wai Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798P",
+        "direction": "Tai Wai Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Greenfield Court, Sha Tin Wai Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Discount only applicable to passengers boarding in Tai Po on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Tai Wai Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798P",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Greenfield Court, Sha Tin Wai Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Discount only applicable to passengers boarding at Heung Yuen Wai Port on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Tai Wai Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798P",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Greenfield Court, Sha Tin Wai Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Discount only applicable to passengers boarding in Tai Po on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Tai Wai Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798X",
+        "direction": "Fo Tan (Chun Yeung Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Greenfield Court, Sha Tin Wai Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Discount only applicable to passengers boarding at Heung Yuen Wai Port on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Tai Wai Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798X",
+        "direction": "Fo Tan (Chun Yeung Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Greenfield Court, Sha Tin Wai Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Discount only applicable to passengers boarding in Tai Po on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Tai Wai Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798X",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Greenfield Court, Sha Tin Wai Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Discount only applicable to passengers boarding at Heung Yuen Wai Port on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Tai Wai Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798X",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Greenfield Court, Sha Tin Wai Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Discount only applicable to passengers boarding in Tai Po on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Heung Yuen Wai Port",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "79",
+        "direction": "Queens Hill Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Kwong Fuk Estate, Tai Po Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to passengers boarding at bus stops on Sha Tin District on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "79",
+        "direction": "Tai Wai Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Tai Wai Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Kwong Fuk Estate, Tai Po Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to passengers boarding at bus stops on North District and Tai Po on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "580",
+        "direction": "Sha Tin Central",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Tai Wai Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Regal Riverside Hotel, Tai Chung Kiu Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to first journey passengers :\nBoarding at or between Shap Sze Heung and Cheung Muk Tau."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "79",
+        "direction": "Queens Hill Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Heung Yuen Wai Port",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Kwong Fuk Estate, Tai Po Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1810,
+          "child": 910,
+          "senior": 910
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to passengers boarding at bus stops on Sha Tin District on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "79",
+        "direction": "Tai Wai Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Heung Yuen Wai Port",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Jat Min Chuen, Tai Chung Kiu Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "Applicable to passengers boarding at bus stops on Sha Tin District on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "79",
+        "direction": "Tai Wai Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Heung Yuen Wai Port",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Lam Tsuen River Side, Tai Po Tai Wo Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to passengers boarding at bus stops on North District on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "580",
+        "direction": "Sha Tin Central",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Heung Yuen Wai Port",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Regal Riverside Hotel, Tai Chung Kiu Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to first journey passengers :\nBoarding at or between Shap Sze Heung and Cheung Muk Tau."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "586",
+        "direction": "Tsuen Wan Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Heung Yuen Wai Port",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Tai Wai Station",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "587",
+        "direction": "Tsim Sha Tsui (Mody Road)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Heung Yuen Wai Port",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Tai Wai Station",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "682",
+        "direction": "Chai Wan (East)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Heung Yuen Wai Port",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Ravana Garden, Tai Chung Kiu Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "682",
+        "direction": "Wu Kai Sha Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Heung Yuen Wai Port",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Ravana Garden, Tai Chung Kiu Road",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 700,
+          "child": 350,
+          "senior": 350
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Discount only applicable to passengers boarding in Hong Kong Island / Kowloonon first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "682",
+        "direction": "Wu Kai Sha Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Heung Yuen Wai Port",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Ravana Garden, Tai Chung Kiu Road",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "Discount only applicable to passengers boardingon or after Tate's Cairn Tunnel Bus-Bus Interchange on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "682B",
+        "direction": "Chai Wan (East)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Heung Yuen Wai Port",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "City One Shatin, Tai Chung Kiu Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "682B",
+        "direction": "Shui Chuen O Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Heung Yuen Wai Port",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "City One Shatin, Tai Chung Kiu Road",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 700,
+          "child": 350,
+          "senior": 350
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Discount only applicable to passengers boarding in Hong Kong Island / Kowloonon first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "682B",
+        "direction": "Shui Chuen O Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Heung Yuen Wai Port",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "City One Shatin, Tai Chung Kiu Road",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "Discount only applicable to passengers boardingon or after Tate's Cairn Tunnel Bus-Bus Interchange on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "798",
+        "direction": "Fo Tan (Chun Yeung Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Heung Yuen Wai Port",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Regal Riverside Hotel, Tai Chung Kiu Road",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Discount only applicable to passengers boarding in Kowloon / Tseung Kwan O on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "798",
+        "direction": "Fo Tan (Chun Yeung Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Heung Yuen Wai Port",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Regal Riverside Hotel, Tai Chung Kiu Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "Discount only applicable to passengers boardingon or after Tate's Cairn Tunnel Bus-Bus Interchange on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "798",
+        "direction": "Tiu Keng Leng Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Heung Yuen Wai Port",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Regal Riverside Hotel, Tai Chung Kiu Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "798A",
+        "direction": "Sha Tin Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Heung Yuen Wai Port",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Regal Riverside Hotel, Tai Chung Kiu Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Discount only applicable to passengers boarding in Kowloon / Tseung Kwan O on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "798A",
+        "direction": "Sha Tin Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Heung Yuen Wai Port",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Regal Riverside Hotel, Tai Chung Kiu Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "Discount only applicable to passengers boardingon or after Tate's Cairn Tunnel Bus-Bus Interchange on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "798A",
+        "direction": "Tseung Kwan O (Hong Sing Garden)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Heung Yuen Wai Port",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Regal Riverside Hotel, Tai Chung Kiu Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "798P",
+        "direction": "Tai Wai Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Heung Yuen Wai Port",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Regal Riverside Hotel, Tai Chung Kiu Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Discount only applicable to passengers boarding in Kowloon / Tseung Kwan O on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "798P",
+        "direction": "Tai Wai Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Heung Yuen Wai Port",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Regal Riverside Hotel, Tai Chung Kiu Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "Discount only applicable to passengers boardingon or after Tate's Cairn Tunnel Bus-Bus Interchange on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "798P",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Heung Yuen Wai Port",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Regal Riverside Hotel, Tai Chung Kiu Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "798X",
+        "direction": "Fo Tan (Chun Yeung Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Heung Yuen Wai Port",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Regal Riverside Hotel, Tai Chung Kiu Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Discount only applicable to passengers boarding in Kowloon / Tseung Kwan O on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "798X",
+        "direction": "Fo Tan (Chun Yeung Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Heung Yuen Wai Port",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Regal Riverside Hotel, Tai Chung Kiu Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "Discount only applicable to passengers boardingon or after Tate's Cairn Tunnel Bus-Bus Interchange on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "798X",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "Heung Yuen Wai Port",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Regal Riverside Hotel, Tai Chung Kiu Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "大圍站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "79",
+        "direction": "大圍站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "廣福邨, 大埔公路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1460,
+          "child": 730,
+          "senior": 730
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於首程在大埔各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "大圍站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "79",
+        "direction": "大圍站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "廣福邨, 大埔公路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1810,
+          "child": 910,
+          "senior": 910
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於首程在香園圍口岸登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "大圍站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "79",
+        "direction": "皇后山邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "乙明邨, 大涌橋路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在香園圍口岸登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "大圍站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "79",
+        "direction": "皇后山邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "林村河畔, 大埔太和路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在香園圍口岸登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "大圍站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "580",
+        "direction": "西沙灣",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "田園閣, 沙田圍路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "大圍站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "586",
+        "direction": "西沙灣",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "長沙灣道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "大圍站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "587",
+        "direction": "西沙灣",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "紅梅谷路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "大圍站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "682",
+        "direction": "柴灣(東)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "新界鄉議局大樓, 大涌橋路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在大埔登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "大圍站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "682",
+        "direction": "柴灣(東)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "新界鄉議局大樓, 大涌橋路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 700,
+          "child": 350,
+          "senior": 350
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在香園圍口岸登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "大圍站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "682",
+        "direction": "烏溪沙站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "濱景花園, 大涌橋路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在香園圍口岸登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "大圍站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "682",
+        "direction": "烏溪沙站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "濱景花園, 大涌橋路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 350,
+          "child": 180,
+          "senior": 180
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在大埔登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "大圍站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "682B",
+        "direction": "水泉澳邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "沙田第一城第 13 座, 大涌橋路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在香園圍口岸登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "大圍站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "682B",
+        "direction": "水泉澳邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "沙田第一城第 13 座, 大涌橋路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 350,
+          "child": 180,
+          "senior": 180
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在大埔登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "大圍站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "682B",
+        "direction": "柴灣(東)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "沙田第一城第11座, 銀城街",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在大埔登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "大圍站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "682B",
+        "direction": "柴灣(東)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "沙田第一城第11座, 銀城街",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 700,
+          "child": 350,
+          "senior": 350
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在香園圍口岸登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "大圍站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798",
+        "direction": "火炭(駿洋邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "田園閣, 沙田圍路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在大埔登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "大圍站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798",
+        "direction": "火炭(駿洋邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "田園閣, 沙田圍路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在香園圍口岸登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "大圍站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798",
+        "direction": "調景嶺站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "田園閣, 沙田圍路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在大埔登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "大圍站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798",
+        "direction": "調景嶺站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "田園閣, 沙田圍路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在香園圍口岸登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "大圍站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798A",
+        "direction": "沙田站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "田園閣, 沙田圍路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在大埔登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "大圍站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798A",
+        "direction": "沙田站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "田園閣, 沙田圍路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在香園圍口岸登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "大圍站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798A",
+        "direction": "將軍澳 (康盛花園)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "田園閣, 沙田圍路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在大埔登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "大圍站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798A",
+        "direction": "將軍澳 (康盛花園)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "田園閣, 沙田圍路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在香園圍口岸登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "大圍站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798P",
+        "direction": "大圍站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "田園閣, 沙田圍路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在大埔登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "大圍站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798P",
+        "direction": "大圍站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "田園閣, 沙田圍路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在香園圍口岸登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "大圍站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798P",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "田園閣, 沙田圍路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在大埔登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "大圍站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798P",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "田園閣, 沙田圍路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在香園圍口岸登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "大圍站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798X",
+        "direction": "火炭(駿洋邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "田園閣, 沙田圍路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在大埔登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "大圍站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798X",
+        "direction": "火炭(駿洋邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "田園閣, 沙田圍路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在香園圍口岸登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "大圍站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798X",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "田園閣, 沙田圍路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在大埔登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "大圍站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798X",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "田園閣, 沙田圍路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在香園圍口岸登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "香園圍口岸",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "79",
+        "direction": "皇后山邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "廣福邨, 大埔公路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在沙田區各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "79",
+        "direction": "大圍站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "大圍站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "廣福邨, 大埔公路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在北區及大埔各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "580",
+        "direction": "沙田巿中心",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "大圍站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "麗豪酒店, 大涌橋路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在十四鄉至樟木頭之間沿途各站登上首程路線"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "79",
+        "direction": "大圍站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "香園圍口岸",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "乙明邨, 大涌橋路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "只適用於首程在沙田區各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "79",
+        "direction": "大圍站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "香園圍口岸",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "林村河畔, 大埔太和路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在北區各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "79",
+        "direction": "皇后山邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "香園圍口岸",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "廣福邨, 大埔公路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1810,
+          "child": 910,
+          "senior": 910
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於首程在沙田區各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "580",
+        "direction": "沙田巿中心",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "香園圍口岸",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "麗豪酒店, 大涌橋路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在十四鄉至樟木頭之間沿途各站登上首程路線"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "586",
+        "direction": "荃灣站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "香園圍口岸",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "大圍站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "587",
+        "direction": "尖沙咀(麼地道)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "香園圍口岸",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "大圍站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "682",
+        "direction": "柴灣(東)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "香園圍口岸",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "濱景花園, 大涌橋路",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "682",
+        "direction": "烏溪沙站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "香園圍口岸",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "濱景花園, 大涌橋路",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 700,
+          "child": 350,
+          "senior": 350
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在香港島 / 九龍登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "682",
+        "direction": "烏溪沙站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "香園圍口岸",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "濱景花園, 大涌橋路",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "只適用於首程在大老山隧道巴士轉乘站或之後登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "682B",
+        "direction": "水泉澳邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "香園圍口岸",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "沙田第一城, 大涌橋路",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 700,
+          "child": 350,
+          "senior": 350
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在香港島 / 九龍登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "682B",
+        "direction": "水泉澳邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "香園圍口岸",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "沙田第一城, 大涌橋路",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "只適用於首程在大老山隧道巴士轉乘站或之後登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "682B",
+        "direction": "柴灣(東)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "香園圍口岸",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "沙田第一城, 大涌橋路",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "798",
+        "direction": "火炭(駿洋邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "香園圍口岸",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "麗豪酒店, 大涌橋路",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在九龍 / 將軍澳登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "798",
+        "direction": "火炭(駿洋邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "香園圍口岸",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "麗豪酒店, 大涌橋路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "只適用於首程在大老山隧道巴士轉乘站或之後登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "798",
+        "direction": "調景嶺站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "香園圍口岸",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "麗豪酒店, 大涌橋路",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "798A",
+        "direction": "沙田站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "香園圍口岸",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "麗豪酒店, 大涌橋路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在九龍 / 將軍澳登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "798A",
+        "direction": "沙田站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "香園圍口岸",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "麗豪酒店, 大涌橋路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "只適用於首程在大老山隧道巴士轉乘站或之後登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "798A",
+        "direction": "將軍澳 (康盛花園)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "香園圍口岸",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "麗豪酒店, 大涌橋路",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "798P",
+        "direction": "大圍站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "香園圍口岸",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "麗豪酒店, 大涌橋路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在九龍 / 將軍澳登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "798P",
+        "direction": "大圍站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "香園圍口岸",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "麗豪酒店, 大涌橋路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "只適用於首程在大老山隧道巴士轉乘站或之後登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "798P",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "香園圍口岸",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "麗豪酒店, 大涌橋路",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "798X",
+        "direction": "火炭(駿洋邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "香園圍口岸",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "麗豪酒店, 大涌橋路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在九龍 / 將軍澳登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "798X",
+        "direction": "火炭(駿洋邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "香園圍口岸",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "麗豪酒店, 大涌橋路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "只適用於首程在大老山隧道巴士轉乘站或之後登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "798X",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B8",
+        "direction": "香園圍口岸",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "麗豪酒店, 大涌橋路",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    }
+  ],
   "sources": [
     {
       "language": "en",
@@ -16,21 +3430,6 @@
     {
       "language": "zh",
       "sourceUrl": "https://www.citybus.com.hk/concession/tc/route/B8"
-    },
-    {
-      "language": null,
-      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/B8.json",
-      "status": "unavailable"
-    },
-    {
-      "language": "en",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/B8",
-      "status": "unavailable"
-    },
-    {
-      "language": "zh",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/B8",
-      "status": "unavailable"
     }
   ]
 }

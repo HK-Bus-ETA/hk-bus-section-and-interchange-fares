@@ -1,13 +1,1344 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-18T08:16:41+00:00",
+  "retrievedAt": "2026-12-18T11:38:53+00:00",
   "route": {
     "operator": "ctb",
     "id": "22S",
     "number": "22S"
   },
   "sectionFares": [],
-  "interchanges": [],
+  "interchanges": [
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/22S",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "22S",
+        "direction": "Kai Tak",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "20",
+        "direction": "Hoi Tat Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Kowloon City –Sung Wong Toi Playground, Prince Edward Road East",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1280,
+          "child": 640,
+          "senior": 640
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to passengers boarding at or after Kai Tak Hospital on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/22S",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "22S",
+        "direction": "Kai Tak",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "608",
+        "direction": "Ma Tau Wai Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "CLP Headquarters, Shing Kai Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to passengers boarding at or after Kai Tak Hospital on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/22S",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "22S",
+        "direction": "Kai Tak",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "608",
+        "direction": "Shau Kei Wan",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "The HK Society for the Blind, Mok Cheong Street",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1610,
+          "child": 810,
+          "senior": 810
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to passengers boarding at or after Kai Tak Hospital on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/22S",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "22S",
+        "direction": "Kai Tak",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "793",
+        "direction": "So Uk Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Kowloon City –Sung Wong Toi Playground, Prince Edward Road East",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1280,
+          "child": 640,
+          "senior": 640
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to passengers boarding at or after Kai Tak Hospital on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/22S",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "22S",
+        "direction": "Kai Tak",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A22",
+        "direction": "Airport",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Kowloon City –Sung Wong Toi Playground, Prince Edward Road East",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "Applicable to passengers boarding at or after Kai Tak Hospital on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/22S",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "22S",
+        "direction": "Kai Tak",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A25",
+        "direction": "Airport",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "CLP Headquarters, Shing Kai Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "Applicable to passengers boarding at or after Kai Tak Hospital on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/22S",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "22S",
+        "direction": "Kai Tak",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B14",
+        "direction": "Huanggang Port",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Kai Tak Light Public Housing, Olympic Avenue",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/22S",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "22S",
+        "direction": "Kai Tak",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E23",
+        "direction": "Tsz Wan Shan (South)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Kowloon City – Nga Tsin Wai Road, Prince Edward Road East",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to passengers boarding at or after Kai Tak Hospital on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/22S",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "22S",
+        "direction": "Kai Tak",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E23A",
+        "direction": "Tsz Wan Shan (South)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Kowloon City – Nga Tsin Wai Road, Prince Edward Road East",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to passengers boarding at or after Kai Tak Hospital on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/22S",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "22S",
+        "direction": "Kai Tak Cruise Terminal",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B14",
+        "direction": "Huanggang Port",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Kai Tak Light Public Housing, Olympic Avenue",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/22S",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "20",
+        "direction": "Kai Tak (Muk On Street)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "22S",
+        "direction": "Kai Tak Cruise Terminal",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Sung Wong Toi Station - Exit D, Olympic Avenue",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1280,
+          "child": 640,
+          "senior": 640
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to passengers boarding before Inland Revenue Centre, Concorde Road on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/22S",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "22M",
+        "direction": "Kai Tak Cruise Terminal",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "22S",
+        "direction": "Kai Tak Cruise Terminal",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Kai Tak - AIRSIDE",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "Applicable to passengers boarding at or before Merit Industrial Centre, To Kwa Wan Road on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/22S",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "608",
+        "direction": "Ma Tau Wai Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "22S",
+        "direction": "Kai Tak Cruise Terminal",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Kai Tak - AIRSIDE",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1610,
+          "child": 810,
+          "senior": 810
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to passengers boarding before Eastern Harbour Crossing Bus-Bus Interchange on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/22S",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "793",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "22S",
+        "direction": "Kai Tak Cruise Terminal",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Sung Wong Toi Station - Exit D, Olympic Avenue",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1280,
+          "child": 640,
+          "senior": 640
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to passengers boarding before Kowloon City – Nga Tsin Wai Road, Prince Edward Road East on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/22S",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "796X",
+        "direction": "LOHAS Park",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "22S",
+        "direction": "Kai Tak Cruise Terminal",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Sung Wong Toi Station - Exit D, Olympic Avenue",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1030,
+          "child": 520,
+          "senior": 520
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/22S",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A22",
+        "direction": "Lam Tin Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "22S",
+        "direction": "Kai Tak Cruise Terminal",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Sung Wong Toi Station - Exit D, Olympic Avenue",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to passengers boarding at or before Lantau Link Bus-Bus Interchange on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/22S",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A22",
+        "direction": "Lam Tin Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "22S",
+        "direction": "Kai Tak Cruise Terminal",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Sung Wong Toi Station - Exit D, Olympic Avenue",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1030,
+          "child": 520,
+          "senior": 520
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to passengers boarding after Lantau Link Bus-Bus Interchange on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/22S",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A25",
+        "direction": "Kai Tak",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "22S",
+        "direction": "Kai Tak Cruise Terminal",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Kai Tak - AIRSIDE",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to passengers boarding at or before Lantau Link Bus-Bus Interchange on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/22S",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A25",
+        "direction": "Kai Tak",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "22S",
+        "direction": "Kai Tak Cruise Terminal",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Kai Tak - AIRSIDE",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1030,
+          "child": 520,
+          "senior": 520
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to passengers boarding after Lantau Link Bus-Bus Interchange on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/22S",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E23",
+        "direction": "Tsz Wan Shan (South)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "22S",
+        "direction": "Kai Tak Cruise Terminal",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Sung Wong Toi Station - Exit D, Olympic Avenue",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1030,
+          "child": 520,
+          "senior": 520
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to passengers boarding after Lantau Link Bus-Bus Interchange on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/22S",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E23A",
+        "direction": "Tsz Wan Shan (South)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "22S",
+        "direction": "Kai Tak Cruise Terminal",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Sung Wong Toi Station - Exit D, Olympic Avenue",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1030,
+          "child": 520,
+          "senior": 520
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to passengers boarding after Lantau Link Bus-Bus Interchange on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/22S",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B14",
+        "direction": "Kai Tak (Olympic Avenue)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "22S",
+        "direction": "Kai Tak Cruise Terminal",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Kai Tak Light Public Housing, Olympic Avenue",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/22S",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B14",
+        "direction": "Kai Tak (Olympic Avenue)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "22S",
+        "direction": "Kai Tak",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Kai Tak Light Public Housing, Olympic Avenue",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/22S",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "22S",
+        "direction": "啟德",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "20",
+        "direction": "海達邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "九龍城-宋皇臺遊樂場, 太子道東",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1280,
+          "child": 640,
+          "senior": 640
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於首程在啟德醫院或之後登車之乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/22S",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "22S",
+        "direction": "啟德",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "608",
+        "direction": "馬頭圍邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "中電總部, 承啟道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在啟德醫院或之後登車之乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/22S",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "22S",
+        "direction": "啟德",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "608",
+        "direction": "筲箕灣",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "香港盲人輔導會, 木廠街",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1610,
+          "child": 810,
+          "senior": 810
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於首程在啟德醫院或之後登車之乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/22S",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "22S",
+        "direction": "啟德",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "793",
+        "direction": "蘇屋邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "九龍城-宋皇臺遊樂場, 太子道東",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1280,
+          "child": 640,
+          "senior": 640
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於首程在啟德醫院或之後登車之乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/22S",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "22S",
+        "direction": "啟德",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A22",
+        "direction": "機場",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "九龍城-宋皇臺遊樂場, 太子道東",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "只適用於首程在啟德醫院或之後登車之乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/22S",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "22S",
+        "direction": "啟德",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A25",
+        "direction": "機場",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "中電總部, 承啟道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "只適用於首程在啟德醫院或之後登車之乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/22S",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "22S",
+        "direction": "啟德",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B14",
+        "direction": "皇崗口岸",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "啟德簡約公屋, 世運道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/22S",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "22S",
+        "direction": "啟德",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E23",
+        "direction": "慈雲山 (南)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "九龍城-衙前圍道, 太子道東",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在啟德醫院或之後登車之乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/22S",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "22S",
+        "direction": "啟德",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E23A",
+        "direction": "慈雲山 (南)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "九龍城-衙前圍道, 太子道東",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在啟德醫院或之後登車之乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/22S",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "22S",
+        "direction": "啟德郵輪碼頭",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B14",
+        "direction": "皇崗口岸",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "啟德簡約公屋, 世運道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/22S",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "20",
+        "direction": "啟德(沐安街)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "22S",
+        "direction": "啟德郵輪碼頭",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "宋皇臺站-D出口，世運道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1280,
+          "child": 640,
+          "senior": 640
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於首程在稅務中心, 協調道之前登車之乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/22S",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "22M",
+        "direction": "啟德郵輪碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "22S",
+        "direction": "啟德郵輪碼頭",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "啟德-AIRSIDE",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "只適用於首程在美華工業中心, 土瓜灣道或之前登車之乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/22S",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "608",
+        "direction": "馬頭圍邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "22S",
+        "direction": "啟德郵輪碼頭",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "啟德-AIRSIDE",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1610,
+          "child": 810,
+          "senior": 810
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於首程在東區海底隧道巴士轉乘站之前登車之乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/22S",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "793",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "22S",
+        "direction": "啟德郵輪碼頭",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "宋皇臺站-D出口，世運道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1280,
+          "child": 640,
+          "senior": 640
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於首程在九龍城-衙前圍道, 太子道東之前登車之乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/22S",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "796X",
+        "direction": "日出康城",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "22S",
+        "direction": "啟德郵輪碼頭",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "宋皇臺站-D出口，世運道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1030,
+          "child": 520,
+          "senior": 520
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/22S",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A22",
+        "direction": "藍田站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "22S",
+        "direction": "啟德郵輪碼頭",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "宋皇臺站-D出口，世運道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在青嶼幹線巴士轉乘站或之前登車之乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/22S",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A22",
+        "direction": "藍田站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "22S",
+        "direction": "啟德郵輪碼頭",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "宋皇臺站-D出口，世運道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1030,
+          "child": 520,
+          "senior": 520
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於首程在青嶼幹線巴士轉乘站之後登車之乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/22S",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A25",
+        "direction": "啟德",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "22S",
+        "direction": "啟德郵輪碼頭",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "啟德-AIRSIDE",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在青嶼幹線巴士轉乘站或之前登車之乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/22S",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A25",
+        "direction": "啟德",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "22S",
+        "direction": "啟德郵輪碼頭",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "啟德-AIRSIDE",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1030,
+          "child": 520,
+          "senior": 520
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於首程在青嶼幹線巴士轉乘站之後登車之乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/22S",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E23",
+        "direction": "慈雲山 (南)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "22S",
+        "direction": "啟德郵輪碼頭",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "宋皇臺站-D出口，世運道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1030,
+          "child": 520,
+          "senior": 520
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於首程在青嶼幹線巴士轉乘站之後登車之乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/22S",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E23A",
+        "direction": "慈雲山 (南)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "22S",
+        "direction": "啟德郵輪碼頭",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "宋皇臺站-D出口，世運道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1030,
+          "child": 520,
+          "senior": 520
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於首程在青嶼幹線巴士轉乘站之後登車之乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/22S",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B14",
+        "direction": "啟德(世運道)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "22S",
+        "direction": "啟德郵輪碼頭",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "啟德簡約公屋, 世運道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/22S",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B14",
+        "direction": "啟德(世運道)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "22S",
+        "direction": "啟德",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "啟德簡約公屋, 世運道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    }
+  ],
   "sources": [
     {
       "language": "en",
@@ -16,21 +1347,6 @@
     {
       "language": "zh",
       "sourceUrl": "https://www.citybus.com.hk/concession/tc/route/22S"
-    },
-    {
-      "language": null,
-      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/22S.json",
-      "status": "unavailable"
-    },
-    {
-      "language": "en",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/22S",
-      "status": "unavailable"
-    },
-    {
-      "language": "zh",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/22S",
-      "status": "unavailable"
     }
   ]
 }

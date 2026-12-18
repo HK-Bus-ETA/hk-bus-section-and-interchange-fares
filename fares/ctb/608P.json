@@ -1,13 +1,842 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-18T08:16:41+00:00",
+  "retrievedAt": "2026-12-18T11:38:53+00:00",
   "route": {
     "operator": "ctb",
     "id": "608P",
     "number": "608P"
   },
   "sectionFares": [],
-  "interchanges": [],
+  "interchanges": [
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/608P",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "608P",
+        "direction": "Siu Sai Wan (Island Resort)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "608",
+        "direction": "Shau Kei Wan",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Eastern Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/608P",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "608P",
+        "direction": "Siu Sai Wan (Island Resort)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "682",
+        "direction": "Chai Wan (East)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Eastern Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/608P",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "608P",
+        "direction": "Siu Sai Wan (Island Resort)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "694",
+        "direction": "Siu Sai Wan Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Eastern Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/608P",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "608P",
+        "direction": "Kowloon City (Shing Tak Street)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "608",
+        "direction": "Kowloon City (Shing Tak Street)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Eastern Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Discount only applicable to passengers boarding at bus stops on Hong Kong Island on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/608P",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "608P",
+        "direction": "Kowloon City (Shing Tak Street)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "790",
+        "direction": "Tsim Sha Tsui (Mody Road)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Lam Tin Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Discount only applicable to passengers boarding at bus stops on Hong Kong Island on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/608P",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "608P",
+        "direction": "Kowloon City (Shing Tak Street)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B13",
+        "direction": "Huanggang Port",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Shau Kei Wan Road",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "Applicable to first trip passengers boarding at Hong Kong Island only"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/608P",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "608P",
+        "direction": "Kowloon City (Shing Tak Street)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B14",
+        "direction": "Huanggang Port",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Olympic Avenue",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "Applicable to first trip passengers boarding at Kowloon only"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/608P",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "608P",
+        "direction": "Kowloon City (Shing Tak Street)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B14",
+        "direction": "Huanggang Port",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Olympic Avenue",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 2760,
+          "child": 1380,
+          "senior": 1380
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to first trip passengers boarding at Hong Kong Island only"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/608P",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "55",
+        "direction": "Kwun Tong Ferry Pier",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "608P",
+        "direction": "Kowloon City (Shing Tak Street)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Lam Wah Street, Wang Chiu Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/608P",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "589",
+        "direction": "Kowloon Bay",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "608P",
+        "direction": "Kowloon City (Shing Tak Street)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Lam Wah Street, Wang Chiu Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/608P",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "608",
+        "direction": "Shau Kei Wan",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "608P",
+        "direction": "Siu Sai Wan (Island Resort)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Eastern Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/608P",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "682",
+        "direction": "Chai Wan (East)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "608P",
+        "direction": "Siu Sai Wan (Island Resort)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Eastern Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/608P",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "694",
+        "direction": "Chai Wan (East)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "608P",
+        "direction": "Siu Sai Wan (Island Resort)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Eastern Harbour Crossing Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/608P",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B13",
+        "direction": "Siu Sai Wan (Island Resort)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "608P",
+        "direction": "Siu Sai Wan (Island Resort)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Shau Kei Wan Road",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first trip passengers boarding at Huanggang Port and Yuen Long only"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/608P",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "608P",
+        "direction": "小西灣藍灣半島",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "608",
+        "direction": "筲箕灣",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "東區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/608P",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "608P",
+        "direction": "小西灣藍灣半島",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "682",
+        "direction": "柴灣(東)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "東區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/608P",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "608P",
+        "direction": "小西灣藍灣半島",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "694",
+        "direction": "小西灣邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "東區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/608P",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "608P",
+        "direction": "九龍城(盛德街)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "608",
+        "direction": "九龍城(盛德街)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "東區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在香港島各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/608P",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "608P",
+        "direction": "九龍城(盛德街)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "790",
+        "direction": "尖沙咀(麼地道)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "藍田交匯處",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在香港島各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/608P",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "608P",
+        "direction": "九龍城(盛德街)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B13",
+        "direction": "皇崗口岸",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "筲箕灣道",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "只適用於首程在港島登車之乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/608P",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "608P",
+        "direction": "九龍城(盛德街)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B14",
+        "direction": "皇崗口岸",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "世運道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "只適用於首程在九龍登車之乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/608P",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "608P",
+        "direction": "九龍城(盛德街)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B14",
+        "direction": "皇崗口岸",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "世運道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 2760,
+          "child": 1380,
+          "senior": 1380
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於首程在港島登車之乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/608P",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "55",
+        "direction": "觀塘碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "608P",
+        "direction": "九龍城(盛德街)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "臨華街, 宏照道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/608P",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "589",
+        "direction": "九龍灣",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "608P",
+        "direction": "九龍城(盛德街)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "臨華街, 宏照道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/608P",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "608",
+        "direction": "筲箕灣",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "608P",
+        "direction": "小西灣藍灣半島",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "東區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/608P",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "682",
+        "direction": "柴灣(東)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "608P",
+        "direction": "小西灣藍灣半島",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "東區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/608P",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "694",
+        "direction": "柴灣(東)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "608P",
+        "direction": "小西灣藍灣半島",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "東區海底隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 500,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/608P",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B13",
+        "direction": "小西灣藍灣半島",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "608P",
+        "direction": "小西灣藍灣半島",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "筲箕灣道",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在皇崗口岸及元朗登車之乘客"
+    }
+  ],
   "sources": [
     {
       "language": "en",
@@ -16,21 +845,6 @@
     {
       "language": "zh",
       "sourceUrl": "https://www.citybus.com.hk/concession/tc/route/608P"
-    },
-    {
-      "language": null,
-      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/608P.json",
-      "status": "unavailable"
-    },
-    {
-      "language": "en",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/608P",
-      "status": "unavailable"
-    },
-    {
-      "language": "zh",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/608P",
-      "status": "unavailable"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-18T07:23:00+00:00",
+  "retrievedAt": "2026-12-18T11:38:53+00:00",
   "route": {
     "operator": "joint",
     "id": "111",
@@ -219,6 +219,59 @@
               "conditions": null
             }
           }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "101",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "101",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
         }
       ]
     },
@@ -258,6 +311,59 @@
                 "description": null
               },
               "location": "紅隧轉車站 (HH502)",
+              "conditions": null
+            }
+          }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "102",
+                "direction": "Shau Kei Wan",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "102",
+                "direction": "筲箕灣",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
               "conditions": null
             }
           }
@@ -303,6 +409,59 @@
               "conditions": null
             }
           }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "102P",
+                "direction": "Shau Kei Wan",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "102P",
+                "direction": "筲箕灣",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
         }
       ]
     },
@@ -342,6 +501,59 @@
                 "description": null
               },
               "location": "紅隧轉車站 (HH510)",
+              "conditions": null
+            }
+          }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "103",
+                "direction": "Pokfield Road",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "103",
+                "direction": "蒲飛路",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
               "conditions": null
             }
           }
@@ -387,6 +599,59 @@
               "conditions": null
             }
           }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
         }
       ]
     },
@@ -426,6 +691,59 @@
                 "description": null
               },
               "location": "紅隧轉車站 (HH502)",
+              "conditions": null
+            }
+          }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "106",
+                "direction": "Siu Sai Wan (Island Resort)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "106",
+                "direction": "小西灣藍灣半島",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
               "conditions": null
             }
           }
@@ -471,6 +789,59 @@
               "conditions": null
             }
           }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "106A",
+                "direction": "Tai Koo (Kornhill Plaza)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "106A",
+                "direction": "太古(康怡廣場)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
         }
       ]
     },
@@ -510,6 +881,59 @@
                 "description": null
               },
               "location": "紅隧轉車站 (HH502)",
+              "conditions": null
+            }
+          }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "106P",
+                "direction": "Siu Sai Wan (Island Resort)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "106P",
+                "direction": "小西灣藍灣半島",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
               "conditions": null
             }
           }
@@ -555,6 +979,59 @@
               "conditions": null
             }
           }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "107",
+                "direction": "Wah Kwai Estate",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "107",
+                "direction": "華貴邨",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
         }
       ]
     },
@@ -594,6 +1071,59 @@
                 "description": null
               },
               "location": "紅隧轉車站 (HH511)",
+              "conditions": null
+            }
+          }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "107P",
+                "direction": "Cyberport",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "107P",
+                "direction": "數碼港",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
               "conditions": null
             }
           }
@@ -639,6 +1169,59 @@
               "conditions": null
             }
           }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "kmb",
+                "routeNumber": "108",
+                "direction": "Braemar Hill",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "kmb",
+                "routeNumber": "108",
+                "direction": "寶馬山",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
         }
       ]
     },
@@ -678,6 +1261,59 @@
                 "description": null
               },
               "location": "紅隧轉車站 (HH510)",
+              "conditions": null
+            }
+          }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "109",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "109",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
               "conditions": null
             }
           }
@@ -723,6 +1359,59 @@
               "conditions": null
             }
           }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "110",
+                "direction": "Shau Kei Wan",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "110",
+                "direction": "筲箕灣",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
         }
       ]
     },
@@ -762,6 +1451,59 @@
                 "description": null
               },
               "location": "紅隧轉車站 (HH504)",
+              "conditions": null
+            }
+          }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "112",
+                "direction": "North Point (Pak Fuk Road)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "112",
+                "direction": "北角(百褔道)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
               "conditions": null
             }
           }
@@ -807,6 +1549,59 @@
               "conditions": null
             }
           }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "113",
+                "direction": "Kennedy Town (Belcher Bay)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "113",
+                "direction": "堅尼地城卑路乍灣",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
         }
       ]
     },
@@ -846,6 +1641,59 @@
                 "description": null
               },
               "location": "紅隧轉車站 (HH508)",
+              "conditions": null
+            }
+          }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "115",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "115",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
               "conditions": null
             }
           }
@@ -891,6 +1739,59 @@
               "conditions": null
             }
           }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "115P",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "115P",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
         }
       ]
     },
@@ -930,6 +1831,59 @@
                 "description": null
               },
               "location": "紅隧轉車站 (HH504)",
+              "conditions": null
+            }
+          }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "116",
+                "direction": "Quarry Bay",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "116",
+                "direction": "鰂魚涌",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
               "conditions": null
             }
           }
@@ -975,6 +1929,59 @@
               "conditions": null
             }
           }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "117",
+                "direction": "Happy Valley (Lower)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "117",
+                "direction": "跑馬地(下)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
         }
       ]
     },
@@ -1014,6 +2021,59 @@
                 "description": null
               },
               "location": "紅隧轉車站 (HH503)",
+              "conditions": null
+            }
+          }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "118",
+                "direction": "Siu Sai Wan (Island Resort)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "118",
+                "direction": "小西灣藍灣半島",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
               "conditions": null
             }
           }
@@ -1059,6 +2119,59 @@
               "conditions": null
             }
           }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "118P",
+                "direction": "Siu Sai Wan (Island Resort)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "118P",
+                "direction": "小西灣藍灣半島",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
         }
       ]
     },
@@ -1098,6 +2211,59 @@
                 "description": null
               },
               "location": "紅隧轉車站 (HH511)",
+              "conditions": null
+            }
+          }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "170",
+                "direction": "Wah Fu (Central)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "170",
+                "direction": "華富(中)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
               "conditions": null
             }
           }
@@ -1143,6 +2309,59 @@
               "conditions": null
             }
           }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "171",
+                "direction": "South Horizons",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "171",
+                "direction": "海怡半島",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
         }
       ]
     },
@@ -1182,6 +2401,59 @@
                 "description": null
               },
               "location": "紅隧轉車站 (HH508)",
+              "conditions": null
+            }
+          }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "182",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "182",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
               "conditions": null
             }
           }
@@ -1397,6 +2669,2947 @@
           }
         }
       ]
+    },
+    {
+      "firstRouteNumber": "111",
+      "secondRouteNumber": "101X",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "101X",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "101X",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "111",
+      "secondRouteNumber": "680",
+      "timeLimitMinutes": 60,
+      "discountKind": "reduction",
+      "adultAmountCents": 1220,
+      "interchangeHub": null,
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 1220,
+              "child": 610,
+              "senior": 610
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Ping Shek Estate",
+                "sourceDirectionCode": "F",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "680",
+                "direction": "Ma On Shan (Lee On Estate)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Admiralty Station",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "坪石邨",
+                "sourceDirectionCode": "F",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "680",
+                "direction": "馬鞍山(利安邨)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "金鐘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "101",
+      "secondRouteNumber": "111",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "101",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "101",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "kmb",
+                "routeNumber": "101",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "kmb",
+                "routeNumber": "101",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "101X",
+      "secondRouteNumber": "111",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "101X",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "101X",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "kmb",
+                "routeNumber": "101X",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "kmb",
+                "routeNumber": "101X",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "102",
+      "secondRouteNumber": "111",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "102",
+                "direction": "Shau Kei Wan",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "102",
+                "direction": "筲箕灣",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "102P",
+      "secondRouteNumber": "111",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "102P",
+                "direction": "Shau Kei Wan",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "102P",
+                "direction": "筲箕灣",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "103",
+      "secondRouteNumber": "111",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "103",
+                "direction": "Pokfield Road",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "103",
+                "direction": "蒲飛路",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "kmb",
+                "routeNumber": "103",
+                "direction": "Pokfield Road",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "kmb",
+                "routeNumber": "103",
+                "direction": "蒲飛路",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "104",
+      "secondRouteNumber": "111",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "kmb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "kmb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "106",
+      "secondRouteNumber": "111",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "106",
+                "direction": "Siu Sai Wan (Island Resort)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "106",
+                "direction": "小西灣藍灣半島",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "106A",
+      "secondRouteNumber": "111",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "106A",
+                "direction": "Tai Koo (Kornhill Plaza)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "106A",
+                "direction": "太古(康怡廣場)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "106P",
+      "secondRouteNumber": "111",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "106P",
+                "direction": "Siu Sai Wan (Island Resort)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "106P",
+                "direction": "小西灣藍灣半島",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "107",
+      "secondRouteNumber": "111",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "107",
+                "direction": "Wah Kwai Estate",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "107",
+                "direction": "華貴邨",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "107P",
+      "secondRouteNumber": "111",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "107P",
+                "direction": "Cyberport",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "107P",
+                "direction": "數碼港",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "109",
+      "secondRouteNumber": "111",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "109",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "109",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "kmb",
+                "routeNumber": "109",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "kmb",
+                "routeNumber": "109",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "110",
+      "secondRouteNumber": "111",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "110",
+                "direction": "Shau Kei Wan",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "110",
+                "direction": "筲箕灣",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "kmb",
+                "routeNumber": "110",
+                "direction": "Shau Kei Wan",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "kmb",
+                "routeNumber": "110",
+                "direction": "筲箕灣",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "112",
+      "secondRouteNumber": "111",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "112",
+                "direction": "North Point (Pak Fuk Road)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "112",
+                "direction": "北角(百褔道)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "kmb",
+                "routeNumber": "112",
+                "direction": "North Point (Pak Fuk Road)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "kmb",
+                "routeNumber": "112",
+                "direction": "北角(百褔道)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "113",
+      "secondRouteNumber": "111",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "113",
+                "direction": "Kennedy Town (Belcher Bay)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "113",
+                "direction": "堅尼地城卑路乍灣",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "kmb",
+                "routeNumber": "113",
+                "direction": "Kennedy Town (Belcher Bay)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "kmb",
+                "routeNumber": "113",
+                "direction": "堅尼地城卑路乍灣",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "115",
+      "secondRouteNumber": "111",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "115",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "115",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "115P",
+      "secondRouteNumber": "111",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "115P",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "115P",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "116",
+      "secondRouteNumber": "111",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "116",
+                "direction": "Quarry Bay",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "116",
+                "direction": "鰂魚涌",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "kmb",
+                "routeNumber": "116",
+                "direction": "Quarry Bay",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "kmb",
+                "routeNumber": "116",
+                "direction": "鰂魚涌",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "117",
+      "secondRouteNumber": "111",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "117",
+                "direction": "Happy Valley (Lower)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "117",
+                "direction": "跑馬地(下)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "kmb",
+                "routeNumber": "117",
+                "direction": "Happy Valley (Lower)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "kmb",
+                "routeNumber": "117",
+                "direction": "跑馬地(下)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "118",
+      "secondRouteNumber": "111",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "118",
+                "direction": "Siu Sai Wan (Island Resort)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "118",
+                "direction": "小西灣藍灣半島",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "118P",
+      "secondRouteNumber": "111",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "118P",
+                "direction": "Siu Sai Wan (Island Resort)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "118P",
+                "direction": "小西灣藍灣半島",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "170",
+      "secondRouteNumber": "111",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "170",
+                "direction": "Wah Fu (Central)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "170",
+                "direction": "華富(中)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "kmb",
+                "routeNumber": "170",
+                "direction": "Wah Fu (Central)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "kmb",
+                "routeNumber": "170",
+                "direction": "華富(中)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "171",
+      "secondRouteNumber": "111",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "171",
+                "direction": "South Horizons",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "171",
+                "direction": "海怡半島",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "kmb",
+                "routeNumber": "171",
+                "direction": "South Horizons",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "kmb",
+                "routeNumber": "171",
+                "direction": "海怡半島",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "182",
+      "secondRouteNumber": "111",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "182",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "182",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "kmb",
+                "routeNumber": "182",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "kmb",
+                "routeNumber": "182",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "680",
+      "secondRouteNumber": "111",
+      "timeLimitMinutes": 180,
+      "discountKind": "freeSecondLeg",
+      "adultAmountCents": null,
+      "interchangeHub": null,
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "freeSecondLeg",
+            "amountsCents": {},
+            "sourceText": "L2"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "680",
+                "direction": "Admiralty (East)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Fleming Road, Hennessy Road",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "680",
+                "direction": "金鐘(東)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "菲林明道, 軒尼詩道",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "680B",
+      "secondRouteNumber": "111",
+      "timeLimitMinutes": 180,
+      "discountKind": "freeSecondLeg",
+      "adultAmountCents": null,
+      "interchangeHub": null,
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "freeSecondLeg",
+            "amountsCents": {},
+            "sourceText": "L2"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "680B",
+                "direction": "Admiralty (East)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Fleming Road, Hennessy Road",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "680B",
+                "direction": "金鐘(東)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "菲林明道, 軒尼詩道",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "680P",
+      "secondRouteNumber": "111",
+      "timeLimitMinutes": 180,
+      "discountKind": "freeSecondLeg",
+      "adultAmountCents": null,
+      "interchangeHub": null,
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "freeSecondLeg",
+            "amountsCents": {},
+            "sourceText": "L2"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "680P",
+                "direction": "Admiralty (East)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Fleming Road, Hennessy Road",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "680P",
+                "direction": "金鐘(東)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "菲林明道, 軒尼詩道",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "102/P",
+      "secondRouteNumber": "111",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "kmb",
+                "routeNumber": "102/P",
+                "direction": "Shau Kei Wan",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "kmb",
+                "routeNumber": "102/P",
+                "direction": "筲箕灣",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "106/P",
+      "secondRouteNumber": "111",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "kmb",
+                "routeNumber": "106/P",
+                "direction": "Siu Sai Wan (Island Resort)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "kmb",
+                "routeNumber": "106/P",
+                "direction": "小西灣藍灣半島",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "107/P",
+      "secondRouteNumber": "111",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "kmb",
+                "routeNumber": "107/P",
+                "direction": "Wah Kwai Estate",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "kmb",
+                "routeNumber": "107/P",
+                "direction": "華貴邨",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "108",
+      "secondRouteNumber": "111",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "kmb",
+                "routeNumber": "108",
+                "direction": "Braemar Hill",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "kmb",
+                "routeNumber": "108",
+                "direction": "寶馬山",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "115/P",
+      "secondRouteNumber": "111",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "kmb",
+                "routeNumber": "115/P",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "kmb",
+                "routeNumber": "115/P",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "118/P",
+      "secondRouteNumber": "111",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "kmb",
+                "routeNumber": "118/P",
+                "direction": "Siu Sai Wan (Island Resort)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "kmb",
+                "routeNumber": "118/P",
+                "direction": "小西灣藍灣半島",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "680/A/B/P",
+      "secondRouteNumber": "111",
+      "timeLimitMinutes": 180,
+      "discountKind": "freeSecondLeg",
+      "adultAmountCents": null,
+      "interchangeHub": null,
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "freeSecondLeg",
+            "amountsCents": {},
+            "sourceText": "L2"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
+              "firstLeg": {
+                "operator": "kmb",
+                "routeNumber": "680/A/B/P",
+                "direction": "Admiralty (East)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Fleming Road, Hennessy Road",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
+              "firstLeg": {
+                "operator": "kmb",
+                "routeNumber": "680/A/B/P",
+                "direction": "金鐘(東)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "菲林明道, 軒尼詩道",
+              "conditions": null
+            }
+          }
+        }
+      ]
     }
   ],
   "sources": [
@@ -1409,48 +5622,6 @@
       "language": "zh",
       "sourceUrl": "https://www.citybus.com.hk/concession/tc/route/111",
       "sourceOperator": "ctb"
-    },
-    {
-      "language": null,
-      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/111.json",
-      "status": "unavailable",
-      "sourceOperator": "ctb"
-    },
-    {
-      "language": "en",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
-      "status": "unavailable",
-      "sourceOperator": "ctb"
-    },
-    {
-      "language": "zh",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
-      "status": "unavailable",
-      "sourceOperator": "ctb"
     }
-  ],
-  "refresh": {
-    "status": "stale",
-    "attemptedAt": "2026-12-18T08:16:41+00:00",
-    "unavailableSources": [
-      {
-        "language": null,
-        "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/111.json",
-        "status": "unavailable",
-        "sourceOperator": "ctb"
-      },
-      {
-        "language": "en",
-        "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/111",
-        "status": "unavailable",
-        "sourceOperator": "ctb"
-      },
-      {
-        "language": "zh",
-        "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/111",
-        "status": "unavailable",
-        "sourceOperator": "ctb"
-      }
-    ]
-  }
+  ]
 }

@@ -1,13 +1,1904 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-18T08:16:41+00:00",
+  "retrievedAt": "2026-12-18T11:38:53+00:00",
   "route": {
     "operator": "ctb",
     "id": "N72",
     "number": "N72"
   },
   "sectionFares": [],
-  "interchanges": [],
+  "interchanges": [
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "Quarry Bay (Hoi Chak Street)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B13",
+        "direction": "Huanggang Port",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "King's Road",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "Quarry Bay (Hoi Chak Street)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N11",
+        "direction": "Airport",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Paterson Street, Yee Wo Street",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "Quarry Bay (Hoi Chak Street)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N90",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Aberdeen Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "Quarry Bay (Hoi Chak Street)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N952",
+        "direction": "Tuen Mun (Chi Lok Fa Yuen)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Yee Wo Street",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "Quarry Bay (Hoi Chak Street)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N962",
+        "direction": "Tuen Mun (Lung Mun Oasis)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Yee Wo Street",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "Quarry Bay (Hoi Chak Street)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "Tin Shui Wai Town Centre",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Yee Wo Street",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "Wah Kwai Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N11",
+        "direction": "Airport",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Paterson Street, Yee Wo Street",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "Wah Kwai Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N90",
+        "direction": "Ap Lei Chau Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Aberdeen Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "Wah Kwai Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N90",
+        "direction": "Ap Lei Chau Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Happy Valley Racecourse, Morrison Hill Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "Wah Kwai Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N952",
+        "direction": "Tuen Mun (Chi Lok Fa Yuen)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Yee Wo Street",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "Wah Kwai Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N962",
+        "direction": "Tuen Mun (Lung Mun Oasis)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Yee Wo Street",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "Wah Kwai Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "Tin Shui Wai Town Centre",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Yee Wo Street",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "969N",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "Quarry Bay (Hoi Chak Street)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Sogo Department Store, Hennessy Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at Western Harbour Crossing Bus-Bus Interchange."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "969N",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "Quarry Bay (Hoi Chak Street)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Sogo Department Store, Hennessy Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at Tin Shui Wai."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N11",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "Quarry Bay (Hoi Chak Street)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Sogo Department Store, Hennessy Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or between Airport and Tung Chung."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N11",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "Quarry Bay (Hoi Chak Street)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Sogo Department Store, Hennessy Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at Kowloon."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N11",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "Quarry Bay (Hoi Chak Street)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Sogo Department Store, Hennessy Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at Lantau Link Bus-Bus Interchange."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N90",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "Quarry Bay (Hoi Chak Street)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Aberdeen Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N952",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "Quarry Bay (Hoi Chak Street)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Sogo Department Store, Hennessy Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N962",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "Quarry Bay (Hoi Chak Street)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Sogo Department Store, Hennessy Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at Tuen Mun."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N962",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "Quarry Bay (Hoi Chak Street)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Sogo Department Store, Hennessy Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at Western Harbour Crossing Bus-Bus Interchange."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "Quarry Bay (Hoi Chak Street)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Sogo Department Store, Hennessy Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at Tin Shui Wai."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "969N",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "Wah Kwai Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Hysan Place, Hennessy Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at Western Harbour Crossing Bus-Bus Interchange."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "969N",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "Wah Kwai Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Hysan Place, Hennessy Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at Tin Shui Wai."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B13",
+        "direction": "Siu Sai Wan (Island Resort)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "Wah Kwai Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "King's Road",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first trip passengers boarding at Huanggang Port and Yuen Long only"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N11",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "Wah Kwai Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Hysan Place, Hennessy Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or between Airport and Tung Chung."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N11",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "Wah Kwai Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Hysan Place, Hennessy Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at Kowloon."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N11",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "Wah Kwai Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Hysan Place, Hennessy Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at Lantau Link Bus-Bus Interchange."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N90",
+        "direction": "Ap Lei Chau Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "Wah Kwai Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Aberdeen Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N952",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "Wah Kwai Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Hong Kong Central Library, Causeway Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N952",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "Wah Kwai Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Hysan Place, Hennessy Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N962",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "Wah Kwai Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Hong Kong Central Library, Causeway Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at Tuen Mun."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N962",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "Wah Kwai Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Hysan Place, Hennessy Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at Tuen Mun."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N962",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "Wah Kwai Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Hysan Place, Hennessy Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at Western Harbour Crossing Bus-Bus Interchange."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "Wah Kwai Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Hysan Place, Hennessy Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at Tin Shui Wai."
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "鰂魚涌(海澤街)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B13",
+        "direction": "皇崗口岸",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "英皇道",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "鰂魚涌(海澤街)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N11",
+        "direction": "機場",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "百德新街, 怡和街",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "鰂魚涌(海澤街)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N90",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "香港仔隧道巴士轉乘站",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "鰂魚涌(海澤街)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N952",
+        "direction": "屯門(置樂花園)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "怡和街",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "鰂魚涌(海澤街)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N962",
+        "direction": "屯門(龍門居)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "怡和街",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "鰂魚涌(海澤街)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "天水圍市中心",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "怡和街",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "華貴邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N11",
+        "direction": "機場",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "百德新街, 怡和街",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "華貴邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N90",
+        "direction": "鴨脷洲邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "香港仔隧道巴士轉乘站",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "華貴邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N90",
+        "direction": "鴨脷洲邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "跑馬地馬場, 摩理臣山道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "華貴邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N952",
+        "direction": "屯門(置樂花園)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "怡和街",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "華貴邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N962",
+        "direction": "屯門(龍門居)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "怡和街",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "華貴邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "天水圍市中心",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "怡和街",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "969N",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "鰂魚涌(海澤街)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "崇光百貨, 軒尼詩道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在天水圍沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "969N",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "鰂魚涌(海澤街)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "崇光百貨, 軒尼詩道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在西區海底隧道巴士轉乘站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N11",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "鰂魚涌(海澤街)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "崇光百貨, 軒尼詩道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在九龍沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N11",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "鰂魚涌(海澤街)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "崇光百貨, 軒尼詩道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在青嶼幹線巴士轉乘站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N11",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "鰂魚涌(海澤街)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "崇光百貨, 軒尼詩道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在機場至東涌之間沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N90",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "鰂魚涌(海澤街)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "香港仔隧道巴士轉乘站",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N952",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "鰂魚涌(海澤街)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "崇光百貨, 軒尼詩道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N962",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "鰂魚涌(海澤街)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "崇光百貨, 軒尼詩道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在屯門沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N962",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "鰂魚涌(海澤街)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "崇光百貨, 軒尼詩道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在西區海底隧道巴士轉乘站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "鰂魚涌(海澤街)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "崇光百貨, 軒尼詩道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在天水圍沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "969N",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "華貴邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "希慎廣場, 軒尼詩道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在天水圍沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "969N",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "華貴邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "希慎廣場, 軒尼詩道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在西區海底隧道巴士轉乘站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B13",
+        "direction": "小西灣藍灣半島",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "華貴邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "英皇道",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在皇崗口岸及元朗登車之乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N11",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "華貴邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "希慎廣場, 軒尼詩道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在九龍沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N11",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "華貴邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "希慎廣場, 軒尼詩道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在青嶼幹線巴士轉乘站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N11",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "華貴邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "希慎廣場, 軒尼詩道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在機場至東涌之間沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N90",
+        "direction": "鴨脷洲邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "華貴邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "香港仔隧道巴士轉乘站",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N952",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "華貴邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "希慎廣場, 軒尼詩道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N952",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "華貴邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "香港中央圖書館, 高士威道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N962",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "華貴邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "希慎廣場, 軒尼詩道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在屯門沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N962",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "華貴邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "希慎廣場, 軒尼詩道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在西區海底隧道巴士轉乘站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N962",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "華貴邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "香港中央圖書館, 高士威道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在屯門沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N72",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N969",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N72",
+        "direction": "華貴邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "希慎廣場, 軒尼詩道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在天水圍沿途各站登上首程路線的乘客。"
+    }
+  ],
   "sources": [
     {
       "language": "en",
@@ -16,21 +1907,6 @@
     {
       "language": "zh",
       "sourceUrl": "https://www.citybus.com.hk/concession/tc/route/N72"
-    },
-    {
-      "language": null,
-      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/N72.json",
-      "status": "unavailable"
-    },
-    {
-      "language": "en",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N72",
-      "status": "unavailable"
-    },
-    {
-      "language": "zh",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N72",
-      "status": "unavailable"
     }
   ]
 }

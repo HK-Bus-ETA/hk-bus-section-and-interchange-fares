@@ -1,13 +1,2242 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-18T08:16:41+00:00",
+  "retrievedAt": "2026-12-18T11:38:53+00:00",
   "route": {
     "operator": "ctb",
     "id": "8",
     "number": "8"
   },
   "sectionFares": [],
-  "interchanges": [],
+  "interchanges": [
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "5B",
+        "direction": "Causeway Bay (Eastern Hospital Road)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "St. Paul's Hospital, Tung Lo Wan Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "8H",
+        "direction": "Causeway Bay (Eastern Hospital Road)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Hong Kong Central Library, Causeway Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "8X",
+        "direction": "Happy Valley (Upper)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "A Kung Ngam Road, Chai Wan Road",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "15B",
+        "direction": "The Peak",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Hong Kong Central Library, Causeway Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "38",
+        "direction": "Chi Fu Fa Yuen",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Hong Kong Central Library, Causeway Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "42",
+        "direction": "Wah Fu (South)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Hong Kong Central Library, Causeway Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "42C",
+        "direction": "Cyberport",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Hong Kong Central Library, Causeway Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "72",
+        "direction": "Wah Kwai Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Hysan Place, Hennessy Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 280,
+          "child": 140,
+          "senior": 140
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "72A",
+        "direction": "Sham Wan",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Hysan Place, Hennessy Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 250,
+          "child": 130,
+          "senior": 130
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "77",
+        "direction": "Tin Wan Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Hong Kong Central Library, Causeway Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "99",
+        "direction": "South Horizons",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Cannon Street, Gloucester Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 280,
+          "child": 140,
+          "senior": 140
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "99",
+        "direction": "South Horizons",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tsing Fung Street flyover",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 370,
+          "child": 190,
+          "senior": 190
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "592",
+        "direction": "South Horizons",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Hysan Place, Hennessy Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 280,
+          "child": 140,
+          "senior": 140
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A12",
+        "direction": "Airport",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Hing Man Estate, Chai Wan Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "Heng Fa Chuen",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "679",
+        "direction": "Queen's Hill Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Stewart Road, Hennessy Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "Heng Fa Chuen",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "979",
+        "direction": "Queen's Hill Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Stewart Road, Hennessy Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "Heng Fa Chuen",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B13",
+        "direction": "Huanggang Port",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Chai Wan Road",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B13",
+        "direction": "Huanggang Port",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Chai Wan Road",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "5B",
+        "direction": "Felix Villas",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "Heng Fa Chuen",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Sogo Department Store, Hennessy Road",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "8H",
+        "direction": "Siu Sai Wan (Island Resort)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "Heng Fa Chuen",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Victoria Park, Causeway Road",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "8X",
+        "direction": "Siu Sai Wan (Island Resort)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "Heng Fa Chuen",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "A Kung Ngam Road, Chai Wan Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to passengers boarding at bus stops between Leighton Road, Morrison Road and interchange stop on first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "8X",
+        "direction": "Siu Sai Wan (Island Resort)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "Heng Fa Chuen",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "A Kung Ngam Road, Chai Wan Road",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to passengers boarding at bus stops on or before Happy Valley Race Course on first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "15B",
+        "direction": "Wan Chai (HKCEC)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "Heng Fa Chuen",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Victoria Park, Causeway Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "38",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "Heng Fa Chuen",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Victoria Park, Causeway Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "42",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "Heng Fa Chuen",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Victoria Park, Causeway Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "42C",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "Heng Fa Chuen",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Victoria Park, Causeway Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "72",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "Heng Fa Chuen",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Sogo Department Store, Hennessy Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 280,
+          "child": 140,
+          "senior": 140
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "72A",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "Heng Fa Chuen",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Sogo Department Store, Hennessy Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 250,
+          "child": 130,
+          "senior": 130
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "77",
+        "direction": "Shau Kei Wan",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "Heng Fa Chuen",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Sogo Department Store, Hennessy Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at bus stops on or before  Aberdeen Tunnel Bus-Bus Interchange on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "99",
+        "direction": "Shau Kei Wan",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "Heng Fa Chuen",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Victoria Park, Causeway Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 280,
+          "child": 140,
+          "senior": 140
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to first journey passengers:\n- Boarding at or between South Horizons and  Aberdeen Tunnel Bus-Bus Interchange.\n- Present the same Octopus / E-payment again when alighting."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "592",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "Heng Fa Chuen",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Sogo Department Store, Hennessy Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 280,
+          "child": 140,
+          "senior": 140
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A12",
+        "direction": "Siu Sai Wan (Island Resort)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "Heng Fa Chuen",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Koway Court, Chai Wan Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at Lantau Link Bus-Bus Interchange."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A12",
+        "direction": "Siu Sai Wan (Island Resort)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "Heng Fa Chuen",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Koway Court, Chai Wan Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to passengers boarding at Airport to Hong Kong."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B13",
+        "direction": "Siu Sai Wan (Island Resort)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "Heng Fa Chuen",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Chai Wan Road",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first trip passengers boarding at Huanggang Port and Yuen Long only"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "SP11",
+        "direction": "Siu Sai Wan (Island Resort)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "Heng Fa Chuen",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Yue Wan Estate, Chai Wan Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "X8",
+        "direction": "Siu Sai Wan (Island Resort)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "Heng Fa Chuen",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Yue Wan Estate, Chai Wan Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to passengers boarding at or before Canel Road on first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "679",
+        "direction": "Central (Hong Kong Station)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Hong Kong Central Library, Causeway Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at bus stops on Kowloon / N.T. on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B13",
+        "direction": "Siu Sai Wan (Island Resort)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Chai Wan Road",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first trip passengers boarding at Huanggang Port and Yuen Long only"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "會展站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "5B",
+        "direction": "銅鑼灣(東院道)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "聖保祿醫院, 銅鑼灣道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "會展站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "8H",
+        "direction": "銅鑼灣(東院道)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "香港中央圖書館, 高士威道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "會展站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "8X",
+        "direction": "跑馬地(上)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "阿公岩道, 柴灣道",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "會展站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "15B",
+        "direction": "山頂",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "香港中央圖書館, 高士威道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "會展站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "38",
+        "direction": "置富花園",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "香港中央圖書館, 高士威道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "會展站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "42",
+        "direction": "華富(南)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "香港中央圖書館, 高士威道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "會展站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "42C",
+        "direction": "數碼港",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "香港中央圖書館, 高士威道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "會展站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "72",
+        "direction": "華貴邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "希慎廣場, 軒尼詩道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 280,
+          "child": 140,
+          "senior": 140
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "會展站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "72A",
+        "direction": "深灣",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "希慎廣場, 軒尼詩道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 250,
+          "child": 130,
+          "senior": 130
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "會展站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "77",
+        "direction": "田灣邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "香港中央圖書館, 高士威道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "會展站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "99",
+        "direction": "海怡半島",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "清風街天橋, 英皇道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 370,
+          "child": 190,
+          "senior": 190
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "會展站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "99",
+        "direction": "海怡半島",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "景隆街, 告士打道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 280,
+          "child": 140,
+          "senior": 140
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "會展站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "592",
+        "direction": "海怡半島",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "希慎廣場, 軒尼詩道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 280,
+          "child": 140,
+          "senior": 140
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "會展站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A12",
+        "direction": "機場",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "興民邨, 柴灣道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "杏花邨",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "679",
+        "direction": "皇后山邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "史釗域道, 軒尼詩道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "杏花邨",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "979",
+        "direction": "皇后山邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "史釗域道, 軒尼詩道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "杏花邨",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B13",
+        "direction": "皇崗口岸",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "柴灣道",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "會展站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B13",
+        "direction": "皇崗口岸",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "柴灣道",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "5B",
+        "direction": "摩星嶺",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "杏花邨",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "崇光百貨, 軒尼詩道",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "8H",
+        "direction": "小西灣藍灣半島",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "杏花邨",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "維多利亞公園, 高士威道",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "8X",
+        "direction": "小西灣藍灣半島",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "杏花邨",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "阿公岩道, 柴灣道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在禮頓道, 摩理臣山道至轉車站間各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "8X",
+        "direction": "小西灣藍灣半島",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "杏花邨",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "阿公岩道, 柴灣道",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在跑馬地馬場或前各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "15B",
+        "direction": "灣仔會議展覽中心",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "杏花邨",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "維多利亞公園, 高士威道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "38",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "杏花邨",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "維多利亞公園, 高士威道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "42",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "杏花邨",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "維多利亞公園, 高士威道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "42C",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "杏花邨",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "維多利亞公園, 高士威道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "72",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "杏花邨",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "崇光百貨, 軒尼詩道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 280,
+          "child": 140,
+          "senior": 140
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "72A",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "杏花邨",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "崇光百貨, 軒尼詩道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 250,
+          "child": 130,
+          "senior": 130
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "77",
+        "direction": "筲箕灣",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "杏花邨",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "崇光百貨, 軒尼詩道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在 香港仔隧道巴士轉乘站或之前各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "99",
+        "direction": "筲箕灣",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "杏花邨",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "維多利亞公園, 高士威道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 280,
+          "child": 140,
+          "senior": 140
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於：\n- 在海怡半島與香港仔隧道巴士轉乘站之間登上首程路線\n- 下車時須再以同一八達通或同一個電子支付工具於收費器確認。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "592",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "杏花邨",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "崇光百貨, 軒尼詩道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 280,
+          "child": 140,
+          "senior": 140
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A12",
+        "direction": "小西灣藍灣半島",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "杏花邨",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "高威閣, 柴灣道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在青嶼幹線巴士轉乘站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A12",
+        "direction": "小西灣藍灣半島",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "杏花邨",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "高威閣, 柴灣道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在機場登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B13",
+        "direction": "小西灣藍灣半島",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "杏花邨",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "柴灣道",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在皇崗口岸及元朗登車之乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "SP11",
+        "direction": "小西灣藍灣半島",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "杏花邨",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "漁灣邨, 柴灣道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "X8",
+        "direction": "小西灣藍灣半島",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "杏花邨",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "漁灣邨, 柴灣道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在堅拿道西或之前各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "679",
+        "direction": "中環(香港站)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "會展站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "香港中央圖書館, 高士威道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在 九龍 / 新界各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/8",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B13",
+        "direction": "小西灣藍灣半島",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "8",
+        "direction": "會展站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "柴灣道",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在皇崗口岸及元朗登車之乘客"
+    }
+  ],
   "sources": [
     {
       "language": "en",
@@ -16,21 +2245,6 @@
     {
       "language": "zh",
       "sourceUrl": "https://www.citybus.com.hk/concession/tc/route/8"
-    },
-    {
-      "language": null,
-      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/8.json",
-      "status": "unavailable"
-    },
-    {
-      "language": "en",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/8",
-      "status": "unavailable"
-    },
-    {
-      "language": "zh",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/8",
-      "status": "unavailable"
     }
   ]
 }

@@ -1,13 +1,1678 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-18T08:16:41+00:00",
+  "retrievedAt": "2026-12-18T11:38:53+00:00",
   "route": {
     "operator": "ctb",
     "id": "25A",
     "number": "25A"
   },
   "sectionFares": [],
-  "interchanges": [],
+  "interchanges": [
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "5B",
+        "direction": "Causeway Bay (Eastern Hospital Road)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "St. Paul's Hospital, Tung Lo Wan Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Discount only applicable to passengers boarding between Concordia Lutheran School - North Point, Cloud View Road and Fontana Gardens, Tai Hang Road on first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Victoria Park, Causeway Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "41A",
+        "direction": "Wah Fu (Central)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Yee King Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "72",
+        "direction": "Wah Kwai Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Hysan Place, Hennessy Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "72A",
+        "direction": "Sham Wan",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Hysan Place, Hennessy Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "76",
+        "direction": "Shek Pai Wan",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Pennington Street",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "77",
+        "direction": "Tin Wan Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Hysan Place, Hennessy Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "99",
+        "direction": "South Horizons",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Cannon Street, Gloucester Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "592",
+        "direction": "South Horizons",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Hysan Place, Hennessy Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "5B",
+        "direction": "Felix Villas",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "Braemar Hill",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Paterson Street, Yee Wo Street",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 440,
+          "child": 220,
+          "senior": 220
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "23",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "Braemar Hill",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Stewart Road, Hennessy Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Discount only applicable to passengers boarding at bus stops on or before St. John's Cathedral on first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "40",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "Braemar Hill",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Stewart Road, Hennessy Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 820,
+          "child": 410,
+          "senior": 410
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to passengers boarding at bus stops between Raimondi College & St. John's Cathedral on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "40",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "Braemar Hill",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Stewart Road, Hennessy Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 940,
+          "child": 470,
+          "senior": 470
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to passengers boarding at bus stops between St. Stephen's Girls' College & Seymour Road on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "40M",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "Braemar Hill",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Stewart Road, Hennessy Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 820,
+          "child": 410,
+          "senior": 410
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to passengers boarding at bus stops between Caritas Centre & St. John's Cathedral on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "40M",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "Braemar Hill",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Stewart Road, Hennessy Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 940,
+          "child": 470,
+          "senior": 470
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to passengers boarding at bus stops between Eastern Street & Aberdeen Street on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "72",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "Braemar Hill",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Paterson Street, Yee Wo Street",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "72A",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "Braemar Hill",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Paterson Street, Yee Wo Street",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "76",
+        "direction": "Causeway Bay (Pennington Street)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "Braemar Hill",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Paterson Street, Yee Wo Street",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "77",
+        "direction": "Shau Kei Wan",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "Braemar Hill",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Paterson Street, Yee Wo Street",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "99",
+        "direction": "Shau Kei Wan",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "Braemar Hill",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Wan Chai Fire Station, Hennessy Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to first journey passengers:\n- Boarding at or between South Horizons and  Aberdeen Tunnel Bus-Bus Interchange.\n- Present the same Octopus / E-payment again when alighting."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "592",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "Braemar Hill",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Paterson Street, Yee Wo Street",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "679",
+        "direction": "Central (Hong Kong Station)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "Braemar Hill",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "St. Paul's Hospital, Tung Lo Wan Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at bus stops on Kowloon / N.T. on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A11",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "Braemar Hill",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Paterson Street, Yee Wo Street",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at Lantau Link Bus-Bus Interchange."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A11",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "Braemar Hill",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Paterson Street, Yee Wo Street",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or before Lantau Link Bus-Bus Interchange."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Hong Kong Central Library, Moreton Terrace",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "25",
+        "direction": "Central (Ferry Piers)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Braemar Hill",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to passengers boarding at bus stops on Braemar Hill (Tin Hau Temple Road to Fortress Hill Road) on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "41A",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Yee King Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "679",
+        "direction": "Central (Hong Kong Station)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "CNT Tower, Hennessy Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at bus stops on Kowloon / N.T. on first journey."
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "會展站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "5B",
+        "direction": "銅鑼灣(東院道)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "聖保祿醫院, 銅鑼灣道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在北角協同中學, 雲景道 至 豪園, 大坑道站之間沿途各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "會展站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "維多利亞公園, 高士威道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "會展站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "41A",
+        "direction": "華富(中)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "怡景道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "會展站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "72",
+        "direction": "華貴邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "希慎廣場, 軒尼詩道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "會展站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "72A",
+        "direction": "深灣",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "希慎廣場, 軒尼詩道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "會展站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "76",
+        "direction": "石排灣",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "邊寧頓街",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "會展站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "77",
+        "direction": "田灣邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "希慎廣場, 軒尼詩道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "會展站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "99",
+        "direction": "海怡半島",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "景隆街, 告士打道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "會展站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "592",
+        "direction": "海怡半島",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "希慎廣場, 軒尼詩道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "5B",
+        "direction": "摩星嶺",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "寶馬山",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "百德新街, 怡和街",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 440,
+          "child": 220,
+          "senior": 220
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "23",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "寶馬山",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "史釗域道, 軒尼詩道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在聖約翰座堂或之前各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "40",
+        "direction": "會展站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "寶馬山",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "史釗域道, 軒尼詩道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 820,
+          "child": 410,
+          "senior": 410
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於高主教書院至聖約翰座堂各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "40",
+        "direction": "會展站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "寶馬山",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "史釗域道, 軒尼詩道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 940,
+          "child": 470,
+          "senior": 470
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於聖士提反女子中學至西摩道各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "40M",
+        "direction": "會展站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "寶馬山",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "史釗域道, 軒尼詩道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 820,
+          "child": 410,
+          "senior": 410
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於明愛中心至聖約翰座堂各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "40M",
+        "direction": "會展站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "寶馬山",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "史釗域道, 軒尼詩道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 940,
+          "child": 470,
+          "senior": 470
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於東邊街至鴨巴甸街各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "72",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "寶馬山",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "百德新街, 怡和街",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "72A",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "寶馬山",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "百德新街, 怡和街",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "76",
+        "direction": "銅鑼灣邊寧頓街",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "寶馬山",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "百德新街, 怡和街",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "77",
+        "direction": "筲箕灣",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "寶馬山",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "百德新街, 怡和街",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "99",
+        "direction": "筲箕灣",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "寶馬山",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "灣仔消防局, 軒尼詩道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於：\n- 在海怡半島與香港仔隧道巴士轉乘站之間登上首程路線\n- 下車時須再以同一八達通或同一個電子支付工具於收費器確認。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "592",
+        "direction": "銅鑼灣(摩頓台)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "寶馬山",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "百德新街, 怡和街",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "679",
+        "direction": "中環(香港站)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "寶馬山",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "聖保祿醫院, 銅鑼灣道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在 九龍 / 新界各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A11",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "寶馬山",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "百德新街, 怡和街",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在青嶼幹線巴士轉乘站或之前登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A11",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "寶馬山",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "百德新街, 怡和街",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在青嶼幹線巴士轉乘站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "堅尼地城",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "會展站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "香港中央圖書館, 摩頓台",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "25",
+        "direction": "中環碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "會展站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "寶馬山",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在寶馬山(天后廟道至炮台山道)各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "41A",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "會展站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "怡景道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/25A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "679",
+        "direction": "中環(香港站)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "會展站",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "北海中心, 軒尼詩道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在 九龍 / 新界各站登車的乘客"
+    }
+  ],
   "sources": [
     {
       "language": "en",
@@ -16,21 +1681,6 @@
     {
       "language": "zh",
       "sourceUrl": "https://www.citybus.com.hk/concession/tc/route/25A"
-    },
-    {
-      "language": null,
-      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/25A.json",
-      "status": "unavailable"
-    },
-    {
-      "language": "en",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/25A",
-      "status": "unavailable"
-    },
-    {
-      "language": "zh",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/25A",
-      "status": "unavailable"
     }
   ]
 }

@@ -1,13 +1,4756 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-18T08:16:41+00:00",
+  "retrievedAt": "2026-12-18T11:38:53+00:00",
   "route": {
     "operator": "ctb",
     "id": "S52",
     "number": "S52"
   },
   "sectionFares": [],
-  "interchanges": [],
+  "interchanges": [
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Aircraft Maintenance Area",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E11",
+        "direction": "Tin Hau Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tung Chung Cable Car Terminal, Tat Tung Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at South Perimeter Road or Scenic Road on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Aircraft Maintenance Area",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E11A",
+        "direction": "Tin Hau Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tung Chung Cable Car Terminal, Tat Tung Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at South Perimeter Road or Scenic Road on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Aircraft Maintenance Area",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E11B",
+        "direction": "Tin Hau Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tung Chung Cable Car Terminal, Tat Tung Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at South Perimeter Road or Scenic Road on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Aircraft Maintenance Area",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E21",
+        "direction": "SKYCITY",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tung Chung Fire Station, Shun Tung Road",
+      "timeLimitMinutes": 45,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to passengers paying full fare on the first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Aircraft Maintenance Area",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E21",
+        "direction": "Tai Kok Tsui (Island Harbourview)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tung Chung Cable Car Terminal, Tat Tung Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at South Perimeter Road or Scenic Road on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Aircraft Maintenance Area",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E21D",
+        "direction": "SKYCITY",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tung Chung Fire Station, Shun Tung Road",
+      "timeLimitMinutes": 45,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to passengers paying full fare on the first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Aircraft Maintenance Area",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E21D",
+        "direction": "Tai Kok Tsui (Island Harbourview)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tung Chung Cable Car Terminal, Tat Tung Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at South Perimeter Road or Scenic Road on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Aircraft Maintenance Area",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22",
+        "direction": "Lam Tin (North)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tung Chung Cable Car Terminal, Tat Tung Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at South Perimeter Road or Scenic Road on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Aircraft Maintenance Area",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22A",
+        "direction": "Tseung Kwan O (Hong Sing Garden)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tung Chung Cable Car Terminal, Tat Tung Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at South Perimeter Road or Scenic Road on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Aircraft Maintenance Area",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E23",
+        "direction": "Tsz Wan Shan (South)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tung Chung Cable Car Terminal, Tat Tung Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at South Perimeter Road or Scenic Road on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Aircraft Maintenance Area",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E23A",
+        "direction": "Tsz Wan Shan (South)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tung Chung Cable Car Terminal, Tat Tung Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at South Perimeter Road or Scenic Road on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Tung Chung (Yat Tung Estate)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E11",
+        "direction": "Tin Hau Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tung Chung Cable Car Terminal, Tat Tung Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at South Perimeter Road or Scenic Road on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Tung Chung (Yat Tung Estate)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E11A",
+        "direction": "Tin Hau Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tung Chung Cable Car Terminal, Tat Tung Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at South Perimeter Road or Scenic Road on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Tung Chung (Yat Tung Estate)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E11B",
+        "direction": "Tin Hau Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tung Chung Cable Car Terminal, Tat Tung Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at South Perimeter Road or Scenic Road on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Tung Chung (Yat Tung Estate)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E11S",
+        "direction": "Tin Hau Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "North Lantau Hospital, Chung Yan Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Tung Chung (Yat Tung Estate)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E21",
+        "direction": "SKYCITY",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Air Freight Forwarding Centre, Chun Wan Road",
+      "timeLimitMinutes": 45,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers paying full fare on the first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Tung Chung (Yat Tung Estate)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E21",
+        "direction": "Tai Kok Tsui (Island Harbourview)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tung Chung Cable Car Terminal, Tat Tung Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at South Perimeter Road or Scenic Road on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Tung Chung (Yat Tung Estate)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E21A",
+        "direction": "Ho Man Tin (Oi Man Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tung Chung Fire Station, Shun Tung Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at South Perimeter Road or Scenic Road on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Tung Chung (Yat Tung Estate)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E21B",
+        "direction": "Ho Man Tin (Oi Man Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tung Chung Fire Station, Shun Tung Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at South Perimeter Road or Scenic Road on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Tung Chung (Yat Tung Estate)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E21D",
+        "direction": "SKYCITY",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Air Freight Forwarding Centre, Chun Wan Road",
+      "timeLimitMinutes": 45,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers paying full fare on the first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Tung Chung (Yat Tung Estate)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E21D",
+        "direction": "Tai Kok Tsui (Island Harbourview)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tung Chung Cable Car Terminal, Tat Tung Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at South Perimeter Road or Scenic Road on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Tung Chung (Yat Tung Estate)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22",
+        "direction": "Lam Tin (North)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tung Chung Cable Car Terminal, Tat Tung Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at South Perimeter Road or Scenic Road on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Tung Chung (Yat Tung Estate)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22A",
+        "direction": "Tseung Kwan O (Hong Sing Garden)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tung Chung Cable Car Terminal, Tat Tung Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at South Perimeter Road or Scenic Road on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Tung Chung (Yat Tung Estate)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22P",
+        "direction": "Yau Tong",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Cathay City, Chun Ming Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Discount Applicable to passengers boarding at bus stops before Chun Wan Road on the first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Tung Chung (Yat Tung Estate)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22X",
+        "direction": "Yau Tong",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Cathay City, Chun Ming Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Discount Applicable to passengers boarding at bus stops before Chun Wan Road on the first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Tung Chung (Yat Tung Estate)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E23",
+        "direction": "Tsz Wan Shan (South)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tung Chung Cable Car Terminal, Tat Tung Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at South Perimeter Road or Scenic Road on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Tung Chung (Yat Tung Estate)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E23A",
+        "direction": "Tsz Wan Shan (South)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tung Chung Cable Car Terminal, Tat Tung Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at South Perimeter Road or Scenic Road on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Tung Chung (Yat Tung Estate)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S56",
+        "direction": "Tung Chung Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Aviation Fuel Tank Farm, Scenic Road",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 260,
+          "child": 130,
+          "senior": 130
+        },
+        "sourceText": "FF"
+      },
+      "conditions": "Applicable to passengers boarding at bus stops between Asia Airfreight Terminal & Aviation Fuel Tank Farm on the first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Tung Chung (Yat Tung Estate)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S56",
+        "direction": "Tung Chung Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Aviation Fuel Tank Farm, Scenic Road",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 370,
+          "child": 190,
+          "senior": 190
+        },
+        "sourceText": "FF"
+      },
+      "conditions": "Applicable to passengers boarding at bus stops before Asia Airfreight Terminal on the first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Tung Chung (Yat Tung Estate)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "lwb",
+        "routeNumber": "E31",
+        "direction": "Tsuen Wan (Discovery Park)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tung Chung Cable Car Terminal, Tat Tung Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at South Perimeter Road or Scenic Road on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Tung Chung (Yat Tung Estate)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "lwb",
+        "routeNumber": "E32",
+        "direction": "Kwai Fong",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Asia Airfreight Terminal, Chun Ping Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at South Perimeter Road or Scenic Road on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Tung Chung (Yat Tung Estate)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "lwb",
+        "routeNumber": "E33",
+        "direction": "Tuen Mun Town Centre",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Asia Airfreight Terminal, Chun Ping Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at South Perimeter Road or Scenic Road on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Tung Chung (Yat Tung Estate)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "lwb",
+        "routeNumber": "E33P",
+        "direction": "Siu Hong",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Asia Airfreight Terminal, Chun Ping Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at South Perimeter Road or Scenic Road on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Tung Chung (Yat Tung Estate)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "lwb",
+        "routeNumber": "E36",
+        "direction": "Yuen Long (Pat Heung Road)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Asia Airfreight Terminal, Chun Ping Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at South Perimeter Road or Scenic Road on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Tung Chung (Yat Tung Estate)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "lwb",
+        "routeNumber": "E36P",
+        "direction": "Yuen Long (Sheung Tsuen)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Asia Airfreight Terminal, Chun Ping Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at South Perimeter Road or Scenic Road on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Tung Chung (Yat Tung Estate)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "lwb",
+        "routeNumber": "E36S",
+        "direction": "Yuen Long (Ma Wang Road)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Asia Airfreight Terminal, Chun Ping Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at South Perimeter Road or Scenic Road on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Tung Chung (Yat Tung Estate)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "lwb",
+        "routeNumber": "E37",
+        "direction": "Tin Shui Wai Town Centre",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Asia Airfreight Terminal, Chun Ping Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at South Perimeter Road or Scenic Road on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Tung Chung (Yat Tung Estate)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "lwb",
+        "routeNumber": "E41",
+        "direction": "Tai Po Tau",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Asia Airfreight Terminal, Chun Ping Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at South Perimeter Road or Scenic Road on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Tung Chung (Yat Tung Estate)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "lwb",
+        "routeNumber": "E42",
+        "direction": "Pok Hong",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Asia Airfreight Terminal, Chun Ping Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at South Perimeter Road or Scenic Road on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E11",
+        "direction": "SKYCITY",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Tung Chung (Yat Tung Estate)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Yu Tung Court, Shun Tung Road",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E11A",
+        "direction": "SKYCITY",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Tung Chung (Yat Tung Estate)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Yu Tung Court, Shun Tung Road",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E11B",
+        "direction": "Tung Chung (Mun Tung Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Tung Chung (Yat Tung Estate)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Yu Tung Court, Shun Tung Road",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E21",
+        "direction": "SKYCITY",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Tung Chung (Yat Tung Estate)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Yu Tung Court, Shun Tung Road",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E21",
+        "direction": "Tai Kok Tsui (Island Harbourview)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Tung Chung (Yat Tung Estate)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Yu Tung Court, Shun Tung Road",
+      "timeLimitMinutes": 45,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers:\r\n- Boarding at SKYCITY or Airport (Ground Transportation Centre).\r\n- Alighting at Air Freight Forwarding Centre.\r\n- Present the same Octopus / E-payment again when alighting."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E21D",
+        "direction": "SKYCITY",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Tung Chung (Yat Tung Estate)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Yu Tung Court, Shun Tung Road",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E21D",
+        "direction": "Tai Kok Tsui (Island Harbourview)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Tung Chung (Yat Tung Estate)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Yu Tung Court, Shun Tung Road",
+      "timeLimitMinutes": 45,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers:\r\n- Boarding at SKYCITY or Airport (Ground Transportation Centre).\r\n- Alighting at Air Freight Forwarding Centre.\r\n- Present the same Octopus / E-payment again when alighting."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22",
+        "direction": "SKYCITY",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Tung Chung (Yat Tung Estate)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Yu Tung Court, Shun Tung Road",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22A",
+        "direction": "SKYCITY",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Tung Chung (Yat Tung Estate)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Yu Tung Court, Shun Tung Road",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E23",
+        "direction": "Airport",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Tung Chung (Yat Tung Estate)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Yu Tung Court, Shun Tung Road",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E23A",
+        "direction": "Airport",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Tung Chung (Yat Tung Estate)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Yu Tung Court, Shun Tung Road",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E11",
+        "direction": "SKYCITY",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Aircraft Maintenance Area",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Tung Chung Fire Station, Shun Tung Road",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or before Lantau Link Bus-Bus Interchange."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E11A",
+        "direction": "SKYCITY",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Aircraft Maintenance Area",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Tung Chung Fire Station, Shun Tung Road",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or before Lantau Link Bus-Bus Interchange."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E11B",
+        "direction": "Tung Chung (Mun Tung Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Aircraft Maintenance Area",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Tung Chung Fire Station, Shun Tung Road",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E21",
+        "direction": "SKYCITY",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Aircraft Maintenance Area",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Tung Chung Fire Station, Shun Tung Road",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or before Lantau Link Bus-Bus Interchange."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E21",
+        "direction": "Tai Kok Tsui (Island Harbourview)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Aircraft Maintenance Area",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Air Freight Forwarding Centre, Chun Wan Road",
+      "timeLimitMinutes": 45,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to first journey passengers:\r\n- Boarding at SKYCITY or Airport (Ground Transportation Centre).\r\n- Alighting at Air Freight Forwarding Centre.\r\n- Present the same Octopus / E-payment again when alighting."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E21A",
+        "direction": "Tung Chung (Yat Tung Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Aircraft Maintenance Area",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Tung Chung Fire Station, Shun Tung Road",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or before Lantau Link Bus-Bus Interchange."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E21B",
+        "direction": "Tung Chung (Yat Tung Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Aircraft Maintenance Area",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Tung Chung Fire Station, Shun Tung Road",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or before Lantau Link Bus-Bus Interchange."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E21D",
+        "direction": "SKYCITY",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Aircraft Maintenance Area",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Tung Chung Fire Station, Shun Tung Road",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or before Lantau Link Bus-Bus Interchange."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E21D",
+        "direction": "Tai Kok Tsui (Island Harbourview)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Aircraft Maintenance Area",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Air Freight Forwarding Centre, Chun Wan Road",
+      "timeLimitMinutes": 45,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to first journey passengers:\r\n- Boarding at SKYCITY or Airport (Ground Transportation Centre).\r\n- Alighting at Air Freight Forwarding Centre.\r\n- Present the same Octopus / E-payment again when alighting."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22",
+        "direction": "SKYCITY",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Aircraft Maintenance Area",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Tung Chung Fire Station, Shun Tung Road",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or before Lantau Link Bus-Bus Interchange."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22A",
+        "direction": "SKYCITY",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Aircraft Maintenance Area",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Tung Chung Fire Station, Shun Tung Road",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or before Lantau Link Bus-Bus Interchange."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22P",
+        "direction": "SKYCITY",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Aircraft Maintenance Area",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Cathay City, Chun Ming Road",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or before Lantau Link Bus-Bus Interchange."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22S",
+        "direction": "Tung Chung (Mun Tung Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Aircraft Maintenance Area",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Yat Tung Estate",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or before Lantau Link Bus-Bus Interchange."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22X",
+        "direction": "SKYCITY",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Aircraft Maintenance Area",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Cathay City, Chun Ming Road",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or before Lantau Link Bus-Bus Interchange."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E23",
+        "direction": "Airport",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Aircraft Maintenance Area",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Tung Chung Fire Station, Shun Tung Road",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or before Lantau Link Bus-Bus Interchange."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E23A",
+        "direction": "Airport",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Aircraft Maintenance Area",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Tung Chung Fire Station, Shun Tung Road",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or before Lantau Link Bus-Bus Interchange."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S56",
+        "direction": "Airport (Passenger Terminal Building)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Aircraft Maintenance Area",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Aviation Fuel Tank Farm, Scenic Road",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 370,
+          "child": 190,
+          "senior": 190
+        },
+        "sourceText": "FF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "lwb",
+        "routeNumber": "E31",
+        "direction": "Tung Chung (Yat Tung Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Aircraft Maintenance Area",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Tung Chung Fire Station, Shun Tung Road",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "lwb",
+        "routeNumber": "E32",
+        "direction": "SKYCITY",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Aircraft Maintenance Area",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Tung Chung Fire Station, Shun Tung Road",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "lwb",
+        "routeNumber": "E33",
+        "direction": "Airport",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Aircraft Maintenance Area",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Tung Chung Fire Station, Shun Tung Road",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "lwb",
+        "routeNumber": "E33P",
+        "direction": "Airport",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Aircraft Maintenance Area",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Tung Chung Fire Station, Shun Tung Road",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "lwb",
+        "routeNumber": "E36",
+        "direction": "Airport",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Aircraft Maintenance Area",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Tung Chung Fire Station, Shun Tung Road",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "lwb",
+        "routeNumber": "E36P",
+        "direction": "SKYCITY",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Aircraft Maintenance Area",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Tung Chung Fire Station, Shun Tung Road",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "lwb",
+        "routeNumber": "E36S",
+        "direction": "Airport (Ground Transportation Centre)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Aircraft Maintenance Area",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Tung Chung Fire Station, Shun Tung Road",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "lwb",
+        "routeNumber": "E37",
+        "direction": "Airport",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Aircraft Maintenance Area",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Tung Chung Fire Station, Shun Tung Road",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "lwb",
+        "routeNumber": "E41",
+        "direction": "SKYCITY",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Aircraft Maintenance Area",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Tung Chung Fire Station, Shun Tung Road",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
+      "firstLeg": {
+        "operator": "lwb",
+        "routeNumber": "E42",
+        "direction": "Airport",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "Aircraft Maintenance Area",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Tung Chung Fire Station, Shun Tung Road",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "飛機維修區",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E11",
+        "direction": "天后站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "東涌纜車站, 達東路",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在南環路或觀景路(飛機燃料庫對面)站登上上述首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "飛機維修區",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E11A",
+        "direction": "天后站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "東涌纜車站, 達東路",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在南環路或觀景路(飛機燃料庫對面)站登上上述首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "飛機維修區",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E11B",
+        "direction": "天后站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "東涌纜車站, 達東路",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在南環路或觀景路(飛機燃料庫對面)站登上上述首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "飛機維修區",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E21",
+        "direction": "大角咀(維港灣)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "東涌纜車站, 達東路",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在南環路或觀景路(飛機燃料庫對面)站登上上述首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "飛機維修區",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E21",
+        "direction": "航天城",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "東涌消防局, 順東路",
+      "timeLimitMinutes": 45,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程繳付全程車資的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "飛機維修區",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E21D",
+        "direction": "大角咀(維港灣)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "東涌纜車站, 達東路",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在南環路或觀景路(飛機燃料庫對面)站登上上述首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "飛機維修區",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E21D",
+        "direction": "航天城",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "東涌消防局, 順東路",
+      "timeLimitMinutes": 45,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程繳付全程車資的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "飛機維修區",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22",
+        "direction": "藍田(北)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "東涌纜車站, 達東路",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在南環路或觀景路(飛機燃料庫對面)站登上上述首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "飛機維修區",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22A",
+        "direction": "將軍澳康盛花園",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "東涌纜車站, 達東路",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在南環路或觀景路(飛機燃料庫對面)站登上上述首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "飛機維修區",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E23",
+        "direction": "慈雲山 (南)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "東涌纜車站, 達東路",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在南環路或觀景路(飛機燃料庫對面)站登上上述首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "飛機維修區",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E23A",
+        "direction": "慈雲山 (南)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "東涌纜車站, 達東路",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在南環路或觀景路(飛機燃料庫對面)站登上上述首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "東涌(逸東邨)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E11",
+        "direction": "天后站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "東涌纜車站, 達東路",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在南環路或觀景路(飛機燃料庫對面)站登上上述首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "東涌(逸東邨)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E11A",
+        "direction": "天后站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "東涌纜車站, 達東路",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在南環路或觀景路(飛機燃料庫對面)站登上上述首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "東涌(逸東邨)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E11B",
+        "direction": "天后站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "東涌纜車站, 達東路",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在南環路或觀景路(飛機燃料庫對面)站登上上述首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "東涌(逸東邨)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E11S",
+        "direction": "天后站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "北大嶼山醫院, 松仁路",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "東涌(逸東邨)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E21",
+        "direction": "大角咀(維港灣)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "東涌纜車站, 達東路",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在南環路或觀景路(飛機燃料庫對面)站登上上述首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "東涌(逸東邨)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E21",
+        "direction": "航天城",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "機場空運中心, 駿運路",
+      "timeLimitMinutes": 45,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程繳付全程車資的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "東涌(逸東邨)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E21A",
+        "direction": "何文田(愛民邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "東涌消防局, 順東路",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在南環路或觀景路(飛機燃料庫對面)站登上上述首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "東涌(逸東邨)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E21B",
+        "direction": "何文田(愛民邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "東涌消防局, 順東路",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在南環路或觀景路(飛機燃料庫對面)站登上上述首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "東涌(逸東邨)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E21D",
+        "direction": "大角咀(維港灣)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "東涌纜車站, 達東路",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在南環路或觀景路(飛機燃料庫對面)站登上上述首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "東涌(逸東邨)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E21D",
+        "direction": "航天城",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "機場空運中心, 駿運路",
+      "timeLimitMinutes": 45,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程繳付全程車資的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "東涌(逸東邨)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22",
+        "direction": "藍田(北)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "東涌纜車站, 達東路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在南環路或觀景路(飛機燃料庫對面)站登上上述首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "東涌(逸東邨)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22A",
+        "direction": "將軍澳康盛花園",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "東涌纜車站, 達東路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在南環路或觀景路(飛機燃料庫對面)站登上上述首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "東涌(逸東邨)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22P",
+        "direction": "油塘",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "國泰城, 駿明路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在駿運路前沿途各站登上上述首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "東涌(逸東邨)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22X",
+        "direction": "油塘",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "國泰城, 駿明路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在駿運路前沿途各站登上上述首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "東涌(逸東邨)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E23",
+        "direction": "慈雲山 (南)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "東涌纜車站, 達東路",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在南環路或觀景路(飛機燃料庫對面)站登上上述首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "東涌(逸東邨)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E23A",
+        "direction": "慈雲山 (南)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "東涌纜車站, 達東路",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在南環路或觀景路(飛機燃料庫對面)站登上上述首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "東涌(逸東邨)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S56",
+        "direction": "東涌站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "飛機燃料庫, 觀景路",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 260,
+          "child": 130,
+          "senior": 130
+        },
+        "sourceText": "FF"
+      },
+      "conditions": "只適用於在亞洲空運中心至飛機燃料庫之間沿途各站登上上述首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "東涌(逸東邨)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S56",
+        "direction": "東涌站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "飛機燃料庫, 觀景路",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 370,
+          "child": 190,
+          "senior": 190
+        },
+        "sourceText": "FF"
+      },
+      "conditions": "只適用於在亞洲空運中心前沿途各站登上上述首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "東涌(逸東邨)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "lwb",
+        "routeNumber": "E31",
+        "direction": "荃灣(愉景新城)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "東涌纜車站, 達東路",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在南環路或觀景路(飛機燃料庫對面)站登上上述首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "東涌(逸東邨)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "lwb",
+        "routeNumber": "E32",
+        "direction": "葵芳",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "亞洲空運中心, 駿坪路",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在南環路或觀景路(飛機燃料庫對面)站登上上述首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "東涌(逸東邨)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "lwb",
+        "routeNumber": "E33",
+        "direction": "屯門市中心",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "亞洲空運中心, 駿坪路",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在南環路或觀景路(飛機燃料庫對面)站登上上述首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "東涌(逸東邨)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "lwb",
+        "routeNumber": "E33P",
+        "direction": "兆康",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "亞洲空運中心, 駿坪路",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在南環路或觀景路(飛機燃料庫對面)站登上上述首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "東涌(逸東邨)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "lwb",
+        "routeNumber": "E36",
+        "direction": "元朗(八鄉路)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "亞洲空運中心, 駿坪路",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在南環路或觀景路(飛機燃料庫對面)站登上上述首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "東涌(逸東邨)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "lwb",
+        "routeNumber": "E36P",
+        "direction": "元朗上村",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "亞洲空運中心, 駿坪路",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在南環路或觀景路(飛機燃料庫對面)站登上上述首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "東涌(逸東邨)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "lwb",
+        "routeNumber": "E36S",
+        "direction": "元朗(媽橫路)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "亞洲空運中心, 駿坪路",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在南環路或觀景路(飛機燃料庫對面)站登上上述首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "東涌(逸東邨)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "lwb",
+        "routeNumber": "E37",
+        "direction": "天水圍市中心",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "亞洲空運中心, 駿坪路",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在南環路或觀景路(飛機燃料庫對面)站登上上述首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "東涌(逸東邨)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "lwb",
+        "routeNumber": "E41",
+        "direction": "大埔頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "亞洲空運中心, 駿坪路",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在南環路或觀景路(飛機燃料庫對面)站登上上述首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "東涌(逸東邨)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "lwb",
+        "routeNumber": "E42",
+        "direction": "博康",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "亞洲空運中心, 駿坪路",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在南環路或觀景路(飛機燃料庫對面)站登上上述首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E11",
+        "direction": "航天城",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "東涌(逸東邨)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "裕東苑, 順東路",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E11A",
+        "direction": "航天城",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "東涌(逸東邨)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "裕東苑, 順東路",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E11B",
+        "direction": "東涌(滿東邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "東涌(逸東邨)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "裕東苑, 順東路",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E21",
+        "direction": "大角咀(維港灣)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "東涌(逸東邨)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "裕東苑, 順東路",
+      "timeLimitMinutes": 45,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於：\n- 在亞洲國際博覽館或機場（地面運輸中心）登上首程路線\n- 在機場空運中心下車時須再以同一八達通或同一個電子支付工具於收費器確認。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E21",
+        "direction": "航天城",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "東涌(逸東邨)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "裕東苑, 順東路",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E21D",
+        "direction": "大角咀(維港灣)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "東涌(逸東邨)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "裕東苑, 順東路",
+      "timeLimitMinutes": 45,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於：\n- 在亞洲國際博覽館或機場（地面運輸中心）登上首程路線\n- 在機場空運中心下車時須再以同一八達通或同一個電子支付工具於收費器確認。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E21D",
+        "direction": "航天城",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "東涌(逸東邨)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "裕東苑, 順東路",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22",
+        "direction": "航天城",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "東涌(逸東邨)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "裕東苑, 順東路",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22A",
+        "direction": "航天城",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "東涌(逸東邨)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "裕東苑, 順東路",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E23",
+        "direction": "機場",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "東涌(逸東邨)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "裕東苑, 順東路",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E23A",
+        "direction": "機場",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "東涌(逸東邨)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "裕東苑, 順東路",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E11",
+        "direction": "航天城",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "飛機維修區",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "東涌消防局, 順東路",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在青嶼幹線巴士轉乘站或之前登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E11A",
+        "direction": "航天城",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "飛機維修區",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "東涌消防局, 順東路",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在青嶼幹線巴士轉乘站或之前登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E11B",
+        "direction": "東涌(滿東邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "飛機維修區",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "東涌消防局, 順東路",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E21",
+        "direction": "大角咀(維港灣)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "飛機維修區",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "機場空運中心, 駿運路",
+      "timeLimitMinutes": 45,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於：\n- 在亞洲國際博覽館或機場（地面運輸中心）登上首程路線\n- 在機場空運中心下車時須再以同一八達通或同一個電子支付工具於收費器確認。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E21",
+        "direction": "航天城",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "飛機維修區",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "東涌消防局, 順東路",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在青嶼幹線巴士轉乘站或之前登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E21A",
+        "direction": "東涌(逸東邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "飛機維修區",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "東涌消防局, 順東路",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在青嶼幹線巴士轉乘站或之前登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E21B",
+        "direction": "東涌(逸東邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "飛機維修區",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "東涌消防局, 順東路",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在青嶼幹線巴士轉乘站或之前登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E21D",
+        "direction": "大角咀(維港灣)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "飛機維修區",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "機場空運中心, 駿運路",
+      "timeLimitMinutes": 45,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於：\n- 在亞洲國際博覽館或機場（地面運輸中心）登上首程路線\n- 在機場空運中心下車時須再以同一八達通或同一個電子支付工具於收費器確認。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E21D",
+        "direction": "航天城",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "飛機維修區",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "東涌消防局, 順東路",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在青嶼幹線巴士轉乘站或之前登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22",
+        "direction": "航天城",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "飛機維修區",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "東涌消防局, 順東路",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在青嶼幹線巴士轉乘站或之前登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22A",
+        "direction": "航天城",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "飛機維修區",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "東涌消防局, 順東路",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在青嶼幹線巴士轉乘站或之前登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22P",
+        "direction": "航天城",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "飛機維修區",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "國泰城, 駿明路",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在青嶼幹線巴士轉乘站或之前登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22S",
+        "direction": "東涌(滿東邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "飛機維修區",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "逸東邨",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在青嶼幹線巴士轉乘站或之前登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22X",
+        "direction": "航天城",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "飛機維修區",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "國泰城, 駿明路",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在青嶼幹線巴士轉乘站或之前登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E23",
+        "direction": "機場",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "飛機維修區",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "東涌消防局, 順東路",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在青嶼幹線巴士轉乘站或之前登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E23A",
+        "direction": "機場",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "飛機維修區",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "東涌消防局, 順東路",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在青嶼幹線巴士轉乘站或之前登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "S56",
+        "direction": "機場(客運大樓)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "飛機維修區",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "飛機燃料庫, 觀景路",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 370,
+          "child": 190,
+          "senior": 190
+        },
+        "sourceText": "FF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "lwb",
+        "routeNumber": "E31",
+        "direction": "東涌(逸東邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "飛機維修區",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "東涌消防局, 順東路",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "lwb",
+        "routeNumber": "E32",
+        "direction": "航天城",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "飛機維修區",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "東涌消防局, 順東路",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "lwb",
+        "routeNumber": "E33",
+        "direction": "機場",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "飛機維修區",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "東涌消防局, 順東路",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "lwb",
+        "routeNumber": "E33P",
+        "direction": "機場",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "飛機維修區",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "東涌消防局, 順東路",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "lwb",
+        "routeNumber": "E36",
+        "direction": "機場",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "飛機維修區",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "東涌消防局, 順東路",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "lwb",
+        "routeNumber": "E36P",
+        "direction": "航天城",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "飛機維修區",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "東涌消防局, 順東路",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "lwb",
+        "routeNumber": "E36S",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "飛機維修區",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "東涌消防局, 順東路",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "lwb",
+        "routeNumber": "E37",
+        "direction": "機場",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "飛機維修區",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "東涌消防局, 順東路",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "lwb",
+        "routeNumber": "E41",
+        "direction": "航天城",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "飛機維修區",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "東涌消防局, 順東路",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
+      "firstLeg": {
+        "operator": "lwb",
+        "routeNumber": "E42",
+        "direction": "機場",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "S52",
+        "direction": "飛機維修區",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "東涌消防局, 順東路",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 50,
+          "child": 30,
+          "senior": 30
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    }
+  ],
   "sources": [
     {
       "language": "en",
@@ -16,21 +4759,6 @@
     {
       "language": "zh",
       "sourceUrl": "https://www.citybus.com.hk/concession/tc/route/S52"
-    },
-    {
-      "language": null,
-      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/S52.json",
-      "status": "unavailable"
-    },
-    {
-      "language": "en",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/S52",
-      "status": "unavailable"
-    },
-    {
-      "language": "zh",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/S52",
-      "status": "unavailable"
     }
   ]
 }

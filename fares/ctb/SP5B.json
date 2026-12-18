@@ -1,13 +1,122 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-18T08:16:41+00:00",
+  "retrievedAt": "2026-12-18T11:38:53+00:00",
   "route": {
     "operator": "ctb",
     "id": "SP5B",
     "number": "SP5B"
   },
   "sectionFares": [],
-  "interchanges": [],
+  "interchanges": [
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/SP5B",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "SP5B",
+        "direction": "Tuen Mun (Ching Tin and Wo Tin)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "952",
+        "direction": "Tuen Mun (Chi Lok Fa Yuen)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tuen Mun Road Bus-Bus Interchange, Castle Peak Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/SP5B",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "SP5B",
+        "direction": "Tuen Mun (Ching Tin and Wo Tin)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "962X",
+        "direction": "Tuen Mun (Lung Mun Oasis)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tuen Mun Road Bus-Bus Interchange (Upper Level), Tuen Mun Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/SP5B",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "SP5B",
+        "direction": "屯門 (菁田及和田)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "952",
+        "direction": "屯門(置樂花園)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路巴士轉乘站, 青山公路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/SP5B",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "SP5B",
+        "direction": "屯門 (菁田及和田)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "962X",
+        "direction": "屯門(龍門居)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路巴士轉乘站(上層), 屯門公路",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    }
+  ],
   "sources": [
     {
       "language": "en",
@@ -16,21 +125,6 @@
     {
       "language": "zh",
       "sourceUrl": "https://www.citybus.com.hk/concession/tc/route/SP5B"
-    },
-    {
-      "language": null,
-      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/SP5B.json",
-      "status": "unavailable"
-    },
-    {
-      "language": "en",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/SP5B",
-      "status": "unavailable"
-    },
-    {
-      "language": "zh",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/SP5B",
-      "status": "unavailable"
     }
   ]
 }

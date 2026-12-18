@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-18T07:23:00+00:00",
+  "retrievedAt": "2026-12-18T11:38:53+00:00",
   "route": {
     "operator": "joint",
     "id": "N122",
@@ -95,6 +95,242 @@
           }
         }
       ]
+    },
+    {
+      "firstRouteNumber": "N122",
+      "secondRouteNumber": "N121",
+      "timeLimitMinutes": 90,
+      "discountKind": "freeSecondLeg",
+      "adultAmountCents": null,
+      "interchangeHub": null,
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "freeSecondLeg",
+            "amountsCents": {},
+            "sourceText": "L2"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N122",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "N122",
+                "direction": "Shau Kei Wan",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "N121",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N122",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "N122",
+                "direction": "筲箕灣",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "N121",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "N122",
+      "secondRouteNumber": "N121",
+      "timeLimitMinutes": 90,
+      "discountKind": "freeSecondLeg",
+      "adultAmountCents": null,
+      "interchangeHub": null,
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "freeSecondLeg",
+            "amountsCents": {},
+            "sourceText": "L2"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N122",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "N122",
+                "direction": "Mei Foo",
+                "sourceDirectionCode": "F",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "N121",
+                "direction": "Ngau Tau Kok",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N122",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "N122",
+                "direction": "美孚",
+                "sourceDirectionCode": "F",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "N121",
+                "direction": "牛頭角",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "N121",
+      "secondRouteNumber": "N122",
+      "timeLimitMinutes": 90,
+      "discountKind": "freeSecondLeg",
+      "adultAmountCents": null,
+      "interchangeHub": null,
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "freeSecondLeg",
+            "amountsCents": {},
+            "sourceText": "L2"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N122",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "N121",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "N122",
+                "direction": "Shau Kei Wan",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N122",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "N121",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "N122",
+                "direction": "筲箕灣",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "N121",
+      "secondRouteNumber": "N122",
+      "timeLimitMinutes": 90,
+      "discountKind": "freeSecondLeg",
+      "adultAmountCents": null,
+      "interchangeHub": null,
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "freeSecondLeg",
+            "amountsCents": {},
+            "sourceText": "L2"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N122",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "N121",
+                "direction": "Ngau Tau Kok",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "N122",
+                "direction": "Mei Foo",
+                "sourceDirectionCode": "F",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N122",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "N121",
+                "direction": "牛頭角",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "N122",
+                "direction": "美孚",
+                "sourceDirectionCode": "F",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
     }
   ],
   "sources": [
@@ -107,48 +343,6 @@
       "language": "zh",
       "sourceUrl": "https://www.citybus.com.hk/concession/tc/route/N122",
       "sourceOperator": "ctb"
-    },
-    {
-      "language": null,
-      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/N122.json",
-      "status": "unavailable",
-      "sourceOperator": "ctb"
-    },
-    {
-      "language": "en",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N122",
-      "status": "unavailable",
-      "sourceOperator": "ctb"
-    },
-    {
-      "language": "zh",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N122",
-      "status": "unavailable",
-      "sourceOperator": "ctb"
     }
-  ],
-  "refresh": {
-    "status": "stale",
-    "attemptedAt": "2026-12-18T08:16:41+00:00",
-    "unavailableSources": [
-      {
-        "language": null,
-        "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/N122.json",
-        "status": "unavailable",
-        "sourceOperator": "ctb"
-      },
-      {
-        "language": "en",
-        "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N122",
-        "status": "unavailable",
-        "sourceOperator": "ctb"
-      },
-      {
-        "language": "zh",
-        "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N122",
-        "status": "unavailable",
-        "sourceOperator": "ctb"
-      }
-    ]
-  }
+  ]
 }

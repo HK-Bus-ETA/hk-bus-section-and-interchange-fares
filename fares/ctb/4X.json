@@ -1,13 +1,5776 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-18T08:16:41+00:00",
+  "retrievedAt": "2026-12-18T11:38:53+00:00",
   "route": {
     "operator": "ctb",
     "id": "4X",
     "number": "4X"
   },
   "sectionFares": [],
-  "interchanges": [],
+  "interchanges": [
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4",
+        "direction": "Central",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "7",
+        "direction": "Central (Ferry Piers)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "18",
+        "direction": "Kennedy Town / Sheung Wan",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Pottinger Street, Connaught Road Central",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or between Wah Fu and Hill Road."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "18",
+        "direction": "North Point (Healthy Street Central)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Jardine House, Connaught Road Central",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or between Wah Fu and Hill Road."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "18P",
+        "direction": "North Point (Healthy Street Central)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Ka On Street, Des Voeux Road West",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or between Wah Fu and Hill Road."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "23",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Lady Ho Tung Hall, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "30X",
+        "direction": "Admiralty (East)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 800,
+          "child": 400,
+          "senior": 400
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "33X",
+        "direction": "Shau Kei Wan",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1450,
+          "child": 730,
+          "senior": 730
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "37B",
+        "direction": "Central (Jardine House)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "37X",
+        "direction": "Admiralty (East)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "40",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 640,
+          "child": 320,
+          "senior": 320
+        },
+        "sourceText": "FF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "40M",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 640,
+          "child": 320,
+          "senior": 320
+        },
+        "sourceText": "FF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "40P",
+        "direction": "Robinson Road",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 530,
+          "child": 270,
+          "senior": 270
+        },
+        "sourceText": "FF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "71",
+        "direction": "Central (Rumsey Street)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "71P",
+        "direction": "Central (Ferry Piers)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "90B",
+        "direction": "Admiralty (East)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "91",
+        "direction": "Central (Ferry Piers)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "93",
+        "direction": "Robinson Road",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 590,
+          "child": 300,
+          "senior": 300
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "93A",
+        "direction": "Robinson Road",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 590,
+          "child": 300,
+          "senior": 300
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "93C",
+        "direction": "Caine Road",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 640,
+          "child": 320,
+          "senior": 320
+        },
+        "sourceText": "FF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "720",
+        "direction": "Sai Wan Ho (Grand Promenade)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Jardine House, Connaught Road Central",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or between Wah Fu and Hill Road."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "720P",
+        "direction": "Taikoo Shing",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Jardine House, Connaught Road Central",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or between Wah Fu and Hill Road."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "Yiu Tung Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Central (Exchange Square)",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or between Wah Fu and Hill Road."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "950",
+        "direction": "Tuen Mun (Ching Tin Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Li Yuen Street East, Des Voeux Road Central",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "955",
+        "direction": "Tuen Mun (Ching Tin Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Pottinger Street, Connaught Road Central",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "970",
+        "direction": "So Uk Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 560,
+          "child": 280,
+          "senior": 280
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "970X",
+        "direction": "Cheung Sha Wan (Kom Tsun Street)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 560,
+          "child": 280,
+          "senior": 280
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "973",
+        "direction": "Tsim Sha Tsui (Mody Road)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 460,
+          "child": 240,
+          "senior": 240
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A10",
+        "direction": "Airport",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B13",
+        "direction": "Huanggang Port",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Connaught Road Central",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "X970",
+        "direction": "Cheung Sha Wan (Kom Tsun Street)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 390,
+          "child": 200,
+          "senior": 200
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Wah Fu (South)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4",
+        "direction": "Wong Chuk Hang / Wah Fu (South)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Wah Fu (South)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "7",
+        "direction": "Shek Pai Wan",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 530,
+          "child": 270,
+          "senior": 270
+        },
+        "sourceText": "FF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Wah Fu (South)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "30X",
+        "direction": "Cyberport",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Pokfield Road, Pok Fu Lam Road",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 520,
+          "child": 260,
+          "senior": 260
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Wah Fu (South)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "30X",
+        "direction": "Cyberport",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 520,
+          "child": 260,
+          "senior": 260
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Wah Fu (South)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "33X",
+        "direction": "Cyberport",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 880,
+          "child": 440,
+          "senior": 440
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Wah Fu (South)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "37A",
+        "direction": "Chi Fu Fa Yuen",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Wah Fu (South)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "40",
+        "direction": "Wah Fu (North)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Wah Fu (South)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "71",
+        "direction": "Wong Chuk Hang Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 570,
+          "child": 290,
+          "senior": 290
+        },
+        "sourceText": "FF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Wah Fu (South)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "90B",
+        "direction": "South Horizons",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 520,
+          "child": 270,
+          "senior": 270
+        },
+        "sourceText": "FF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Wah Fu (South)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "91",
+        "direction": "Ap Lei Chau Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 480,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Wah Fu (South)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "955",
+        "direction": "Tuen Mun (Ching Tin Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Pottinger Street, Connaught Road Central",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Wah Fu (South)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "970",
+        "direction": "Cyberport",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 470,
+          "child": 240,
+          "senior": 240
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Wah Fu (South)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "970X",
+        "direction": "Aberdeen",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 470,
+          "child": 240,
+          "senior": 240
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Wah Fu (South)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "971",
+        "direction": "Shek Pai Wan",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Wah Tai House Wah Fu Estate, Wah Fu Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Wah Fu (South)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "973",
+        "direction": "Stanley Village",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 380,
+          "child": 200,
+          "senior": 200
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Wah Fu (South)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B13",
+        "direction": "Huanggang Port",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Connaught Road Central",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4",
+        "direction": "Central",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4",
+        "direction": "Central",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or between Tin Wan and Wah Kwai."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "7",
+        "direction": "Central (Ferry Piers)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 570,
+          "child": 280,
+          "senior": 280
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "30X",
+        "direction": "Admiralty (East)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Pok Fu Lam Village, Pok Fu Lam Road",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "30X",
+        "direction": "Admiralty (East)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "33X",
+        "direction": "Shau Kei Wan",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "37B",
+        "direction": "Central (Jardine House)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 550,
+          "child": 270,
+          "senior": 270
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "37X",
+        "direction": "Admiralty (East)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 550,
+          "child": 270,
+          "senior": 270
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "40",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "40M",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "40P",
+        "direction": "Robinson Road",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 510,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FF"
+      },
+      "conditions": "Applicable to passengers boarding at bus stops on or after Wah Fu / Wah Kwai on first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "40P",
+        "direction": "Robinson Road",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to passengers boarding at bus stops on or before Tin Wan Street of Sham Wan Departures on first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "71",
+        "direction": "Central (Rumsey Street)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 530,
+          "child": 270,
+          "senior": 270
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "71P",
+        "direction": "Central (Ferry Piers)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 530,
+          "child": 270,
+          "senior": 270
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "90B",
+        "direction": "Admiralty (East)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "91",
+        "direction": "Central (Ferry Piers)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "93",
+        "direction": "Robinson Road",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "93A",
+        "direction": "Robinson Road",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "93C",
+        "direction": "Caine Road",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 550,
+          "child": 280,
+          "senior": 280
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "970",
+        "direction": "So Uk Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "970X",
+        "direction": "Cheung Sha Wan (Kom Tsun Street)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "971",
+        "direction": "Hoi Lai Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Wah Fu (South)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 640,
+          "child": 320,
+          "senior": 320
+        },
+        "sourceText": "FF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "973",
+        "direction": "Tsim Sha Tsui (Mody Road)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B13",
+        "direction": "Siu Sai Wan (Island Resort)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Central",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first trip passengers boarding at Huanggang Port and Yuen Long only"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "X970",
+        "direction": "Cheung Sha Wan (Kom Tsun Street)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4",
+        "direction": "Central",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Wah Fu (South)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Central (Exchange Square)",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "Applicable to passenger boarding on or after Western Police Station on the first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4",
+        "direction": "Wong Chuk Hang / Wah Fu (South)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Wah Fu (South)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "7",
+        "direction": "Shek Pai Wan",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Wah Fu (South)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "18",
+        "direction": "Kennedy Town (Belcher Bay)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Wah Fu (South)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Pottinger Street, Connaught Road Central",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "18",
+        "direction": "North Point (Healthy Street Central)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Wah Fu (South)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Li Sing Primary School, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "18P",
+        "direction": "Kennedy Town (Belcher Bay)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Wah Fu (South)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Pottinger Street, Connaught Road Central",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "18P",
+        "direction": "North Point (Healthy Street Central)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Wah Fu (South)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Li Sing Primary School, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "23",
+        "direction": "Pokfield Road",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Wah Fu (South)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "HKU West Gate, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "30X",
+        "direction": "Cyberport",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Wah Fu (South)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "33X",
+        "direction": "Cyberport",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Wah Fu (South)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "37A",
+        "direction": "Chi Fu Fa Yuen",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Wah Fu (South)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 510,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "40",
+        "direction": "Wah Fu (North)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Wah Fu (South)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "71",
+        "direction": "Wong Chuk Hang Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Wah Fu (South)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "90B",
+        "direction": "South Horizons",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Wah Fu (South)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "91",
+        "direction": "Ap Lei Chau Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Wah Fu (South)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "679",
+        "direction": "Central (Hong Kong Station)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Wah Fu (South)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Central (Exchange Square)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at bus stops on Kowloon / N.T. on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "720",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Wah Fu (South)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Pottinger Street, Connaught Road Central",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "720P",
+        "direction": "Central (Gilman Street)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Wah Fu (South)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Pottinger Street, Connaught Road Central",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "Central (Ferry Piers)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Wah Fu (South)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Pottinger Street, Connaught Road Central",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "950",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Wah Fu (South)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Hang Seng Bank Head Office, Connaught Road Central",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "970",
+        "direction": "Cyberport",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Wah Fu (South)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "970X",
+        "direction": "Aberdeen",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Wah Fu (South)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "973",
+        "direction": "Stanley Village",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Wah Fu (South)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "979",
+        "direction": "Central (Hong Kong Station)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Wah Fu (South)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Hang Seng Bank Head Office",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at bus stops on Kowloon / N.T. on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A10",
+        "direction": "Ap Lei Chau (Lee Lok Street)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Wah Fu (South)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at Lantau Link Bus-Bus Interchange."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A10",
+        "direction": "Ap Lei Chau (Lee Lok Street)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Wah Fu (South)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Queen Mary Hospital, Pok Fu Lam Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or before Lantau Link Bus-Bus Interchange."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B13",
+        "direction": "Siu Sai Wan (Island Resort)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "Wah Fu (South)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Central",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first trip passengers boarding at Huanggang Port and Yuen Long only"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4",
+        "direction": "中環",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "7",
+        "direction": "中環碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "18",
+        "direction": "北角(健康中街)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "怡和大廈, 干諾道中",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在華富至山道之間沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "18",
+        "direction": "堅尼地城 / 上環",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "砵典乍街, 干諾道中",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在華富至山道之間沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "18P",
+        "direction": "北角(健康中街)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "嘉安街, 德輔道西",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在華富至山道之間沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "23",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "何東夫人堂, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "30X",
+        "direction": "金鐘(東)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 800,
+          "child": 400,
+          "senior": 400
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "33X",
+        "direction": "筲箕灣",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1450,
+          "child": 730,
+          "senior": 730
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "37B",
+        "direction": "中環(怡和大廈)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "37X",
+        "direction": "金鐘(東)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "40",
+        "direction": "會展站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 640,
+          "child": 320,
+          "senior": 320
+        },
+        "sourceText": "FF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "40M",
+        "direction": "會展站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 640,
+          "child": 320,
+          "senior": 320
+        },
+        "sourceText": "FF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "40P",
+        "direction": "羅便臣道",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 530,
+          "child": 270,
+          "senior": 270
+        },
+        "sourceText": "FF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "71",
+        "direction": "中環(林士街)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "71P",
+        "direction": "中環碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "90B",
+        "direction": "金鐘(東)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "91",
+        "direction": "中環碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "93",
+        "direction": "羅便臣道",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 590,
+          "child": 300,
+          "senior": 300
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "93A",
+        "direction": "羅便臣道",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 590,
+          "child": 300,
+          "senior": 300
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "93C",
+        "direction": "堅道",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 640,
+          "child": 320,
+          "senior": 320
+        },
+        "sourceText": "FF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "720",
+        "direction": "西灣河(嘉亨灣)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "怡和大廈, 干諾道中",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在華富至山道之間沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "720P",
+        "direction": "太古城",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "怡和大廈, 干諾道中",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在華富至山道之間沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "耀東邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "中環 (交易廣場)",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在華富至山道之間沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "950",
+        "direction": "屯門(菁田邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "利源東街, 德輔道中",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "955",
+        "direction": "屯門(菁田邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "砵典乍街, 干諾道中",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "970",
+        "direction": "蘇屋邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 560,
+          "child": 280,
+          "senior": 280
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "970X",
+        "direction": "長沙灣(甘泉街)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 560,
+          "child": 280,
+          "senior": 280
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "973",
+        "direction": "尖沙咀(麼地道)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 460,
+          "child": 240,
+          "senior": 240
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A10",
+        "direction": "機場",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B13",
+        "direction": "皇崗口岸",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "干諾道中",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "X970",
+        "direction": "長沙灣(甘泉街)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 390,
+          "child": 200,
+          "senior": 200
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "華富(南)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4",
+        "direction": "黃竹坑 / 華富(南)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "華富(南)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "7",
+        "direction": "石排灣",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 530,
+          "child": 270,
+          "senior": 270
+        },
+        "sourceText": "FF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "華富(南)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "30X",
+        "direction": "數碼港",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 520,
+          "child": 260,
+          "senior": 260
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "華富(南)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "30X",
+        "direction": "數碼港",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "蒲飛路, 薄扶林道",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 520,
+          "child": 260,
+          "senior": 260
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "華富(南)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "33X",
+        "direction": "數碼港",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 880,
+          "child": 440,
+          "senior": 440
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "華富(南)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "37A",
+        "direction": "置富花園",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "華富(南)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "40",
+        "direction": "華富(北)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "華富(南)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "71",
+        "direction": "黃竹坑站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 570,
+          "child": 290,
+          "senior": 290
+        },
+        "sourceText": "FF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "華富(南)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "90B",
+        "direction": "海怡半島",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 520,
+          "child": 270,
+          "senior": 270
+        },
+        "sourceText": "FF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "華富(南)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "91",
+        "direction": "鴨脷洲邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 480,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "華富(南)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "955",
+        "direction": "屯門(菁田邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "砵典乍街, 干諾道中",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "華富(南)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "970",
+        "direction": "數碼港",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 470,
+          "child": 240,
+          "senior": 240
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "華富(南)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "970X",
+        "direction": "香港仔",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 470,
+          "child": 240,
+          "senior": 240
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "華富(南)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "971",
+        "direction": "石排灣",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "華富邨華泰樓, 華富道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "華富(南)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "973",
+        "direction": "赤柱村",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 380,
+          "child": 200,
+          "senior": 200
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "華富(南)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B13",
+        "direction": "皇崗口岸",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "干諾道中",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4",
+        "direction": "中環",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4",
+        "direction": "中環",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在田灣至華貴之間沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "7",
+        "direction": "中環碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 570,
+          "child": 280,
+          "senior": 280
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "30X",
+        "direction": "金鐘(東)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "30X",
+        "direction": "金鐘(東)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "薄扶林村, 薄扶林道",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "33X",
+        "direction": "筲箕灣",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "37B",
+        "direction": "中環(怡和大廈)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 550,
+          "child": 270,
+          "senior": 270
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "37X",
+        "direction": "金鐘(東)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 550,
+          "child": 270,
+          "senior": 270
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "40",
+        "direction": "會展站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "40M",
+        "direction": "會展站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "40P",
+        "direction": "羅便臣道",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 510,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FF"
+      },
+      "conditions": "只適用於首程在華富 / 華貴 或之後各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "40P",
+        "direction": "羅便臣道",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程為深灣開出班次在田灣街或之前各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "71",
+        "direction": "中環(林士街)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 530,
+          "child": 270,
+          "senior": 270
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "71P",
+        "direction": "中環碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 530,
+          "child": 270,
+          "senior": 270
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "90B",
+        "direction": "金鐘(東)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "91",
+        "direction": "中環碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "93",
+        "direction": "羅便臣道",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "93A",
+        "direction": "羅便臣道",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "93C",
+        "direction": "堅道",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 550,
+          "child": 280,
+          "senior": 280
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "970",
+        "direction": "蘇屋邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "970X",
+        "direction": "長沙灣(甘泉街)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "971",
+        "direction": "海麗邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "華富 (南)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 640,
+          "child": 320,
+          "senior": 320
+        },
+        "sourceText": "FF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "973",
+        "direction": "尖沙咀(麼地道)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B13",
+        "direction": "小西灣藍灣半島",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "中環",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在皇崗口岸及元朗登車之乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "X970",
+        "direction": "長沙灣(甘泉街)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4",
+        "direction": "中環",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "華富(南)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "中環 (交易廣場)",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "只適用於首程在西區警署或之後登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "4",
+        "direction": "黃竹坑 / 華富(南)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "華富(南)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "7",
+        "direction": "石排灣",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "華富(南)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "18",
+        "direction": "北角(健康中街)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "華富(南)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "李陞小學, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "18",
+        "direction": "堅尼地城卑路乍灣",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "華富(南)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "砵典乍街, 干諾道中",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "18P",
+        "direction": "北角(健康中街)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "華富(南)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "李陞小學, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "18P",
+        "direction": "堅尼地城卑路乍灣",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "華富(南)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "砵典乍街, 干諾道中",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "23",
+        "direction": "蒲飛路",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "華富(南)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "香港大學西閘, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "30X",
+        "direction": "數碼港",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "華富(南)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "33X",
+        "direction": "數碼港",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "華富(南)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "37A",
+        "direction": "置富花園",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "華富(南)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 510,
+          "child": 250,
+          "senior": 250
+        },
+        "sourceText": "FF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "40",
+        "direction": "華富(北)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "華富(南)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "71",
+        "direction": "黃竹坑站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "華富(南)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "90B",
+        "direction": "海怡半島",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "華富(南)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "91",
+        "direction": "鴨脷洲邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "華富(南)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "679",
+        "direction": "中環(香港站)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "華富(南)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "中環 (交易廣場)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在 九龍 / 新界各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "720",
+        "direction": "中環(港澳碼頭)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "華富(南)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "砵典乍街, 干諾道中",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "720P",
+        "direction": "中環(機利文街)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "華富(南)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "砵典乍街, 干諾道中",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "722",
+        "direction": "中環碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "華富(南)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "砵典乍街, 干諾道中",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "950",
+        "direction": "會展站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "華富(南)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "恒生銀行總行, 干諾道中",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "970",
+        "direction": "數碼港",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "華富(南)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "970X",
+        "direction": "香港仔",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "華富(南)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "973",
+        "direction": "赤柱村",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "華富(南)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "979",
+        "direction": "中環(香港站)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "華富(南)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "恒生銀行總行, 干諾道中",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在 九龍 / 新界各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A10",
+        "direction": "鴨脷洲(利樂街)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "華富(南)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在青嶼幹線巴士轉乘站或之前登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A10",
+        "direction": "鴨脷洲(利樂街)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "華富(南)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "瑪麗醫院, 薄扶林道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在青嶼幹線巴士轉乘站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B13",
+        "direction": "小西灣藍灣半島",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "4X",
+        "direction": "華富(南)",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "中環",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在皇崗口岸及元朗登車之乘客"
+    }
+  ],
   "sources": [
     {
       "language": "en",
@@ -16,21 +5779,6 @@
     {
       "language": "zh",
       "sourceUrl": "https://www.citybus.com.hk/concession/tc/route/4X"
-    },
-    {
-      "language": null,
-      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/4X.json",
-      "status": "unavailable"
-    },
-    {
-      "language": "en",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/4X",
-      "status": "unavailable"
-    },
-    {
-      "language": "zh",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/4X",
-      "status": "unavailable"
     }
   ]
 }

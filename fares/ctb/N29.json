@@ -1,13 +1,832 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-18T08:16:41+00:00",
+  "retrievedAt": "2026-12-18T11:38:53+00:00",
   "route": {
     "operator": "ctb",
     "id": "N29",
     "number": "N29"
   },
   "sectionFares": [],
-  "interchanges": [],
+  "interchanges": [
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N29",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N29",
+        "direction": "Tseung Kwan O (Hong Sing Garden)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N796",
+        "direction": "Tseung Kwan O Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or between Kowloon Bay Station and Kwun Tong Police Station."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N29",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N29",
+        "direction": "Tseung Kwan O (Hong Sing Garden)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N796",
+        "direction": "Tseung Kwan O Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at Lantau Link Bus-Bus Interchange."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N29",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N29",
+        "direction": "Tseung Kwan O (Hong Sing Garden)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N796",
+        "direction": "Tseung Kwan O Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or before North Lantau Island."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N29",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N29",
+        "direction": "Tseung Kwan O (Hong Sing Garden)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N796",
+        "direction": "Tseung Kwan O Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or between Beacon Heights and Kai Yip Estate."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N29",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N29",
+        "direction": "Tseung Kwan O (Hong Sing Garden)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "NA29",
+        "direction": "Tseung Kwan O (Po Lam)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "Applicable to first journey passengers boarding at Lantau Link Bus-Bus Interchange."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N29",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N29",
+        "direction": "Tseung Kwan O (Hong Sing Garden)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "NA29",
+        "direction": "Tseung Kwan O (Po Lam)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or before North Lantau Island."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N29",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N29",
+        "direction": "Tseung Kwan O (Hong Sing Garden)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "NA29",
+        "direction": "Tseung Kwan O (Po Lam)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or between Beacon Heights and Kai Yip Estate."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N29",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N29",
+        "direction": "Tseung Kwan O (Hong Sing Garden)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "NA29",
+        "direction": "Tseung Kwan O (Po Lam)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or between Kowloon Bay Station and Kwun Tong Police Station."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N29",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N29",
+        "direction": "Tung Chung Station",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N796",
+        "direction": "Mongkok",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N29",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N29",
+        "direction": "Tung Chung Station",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "NA29",
+        "direction": "HZMB Hong Kong Port",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N29",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N796",
+        "direction": "Tseung Kwan O Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N29",
+        "direction": "Tseung Kwan O (Hong Sing Garden)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or between Hong Kong Science Museum and Argyle Street Playground."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N29",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N796",
+        "direction": "Tseung Kwan O Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N29",
+        "direction": "Tseung Kwan O (Hong Sing Garden)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or betweenKowloon City – Nga Tsin Wai Road, Prince Edward Road East and Kwun Tong Police Station."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N29",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "NA29",
+        "direction": "Tseung Kwan O (Po Lam)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N29",
+        "direction": "Tseung Kwan O (Hong Sing Garden)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N29",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N796",
+        "direction": "Mongkok",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N29",
+        "direction": "Tung Chung Station",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 2480,
+          "child": 1240,
+          "senior": 1240
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N29",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "NA29",
+        "direction": "HZMB Hong Kong Port",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N29",
+        "direction": "Tung Chung Station",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N29",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N29",
+        "direction": "將軍澳康盛花園",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N796",
+        "direction": "將軍澳站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "只適用於在九龍灣站至觀塘警署之間沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N29",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N29",
+        "direction": "將軍澳康盛花園",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N796",
+        "direction": "將軍澳站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在北大嶼山沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N29",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N29",
+        "direction": "將軍澳康盛花園",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N796",
+        "direction": "將軍澳站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在青嶼幹線巴士轉乘站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N29",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N29",
+        "direction": "將軍澳康盛花園",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N796",
+        "direction": "將軍澳站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在畢架山花園至啟業邨之間沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N29",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N29",
+        "direction": "將軍澳康盛花園",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "NA29",
+        "direction": "將軍澳(寶琳)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "只適用於在九龍灣站至觀塘警署之間沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N29",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N29",
+        "direction": "將軍澳康盛花園",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "NA29",
+        "direction": "將軍澳(寶琳)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "只適用於在北大嶼山沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N29",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N29",
+        "direction": "將軍澳康盛花園",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "NA29",
+        "direction": "將軍澳(寶琳)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "只適用於在青嶼幹線巴士轉乘站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N29",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N29",
+        "direction": "將軍澳康盛花園",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "NA29",
+        "direction": "將軍澳(寶琳)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "只適用於在畢架山花園至啟業邨之間沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N29",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N29",
+        "direction": "東涌站",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N796",
+        "direction": "旺角",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N29",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N29",
+        "direction": "東涌站",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "NA29",
+        "direction": "大橋香港口岸",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N29",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N796",
+        "direction": "將軍澳站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N29",
+        "direction": "將軍澳康盛花園",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在九龍城-衙前圍道, 太子道東至觀塘警署之間沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N29",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N796",
+        "direction": "將軍澳站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N29",
+        "direction": "將軍澳康盛花園",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在香港科學館至亞皆老街遊樂場之間沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N29",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "NA29",
+        "direction": "將軍澳(寶琳)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N29",
+        "direction": "將軍澳康盛花園",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N29",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "N796",
+        "direction": "旺角",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N29",
+        "direction": "東涌站",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 2480,
+          "child": 1240,
+          "senior": 1240
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N29",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "NA29",
+        "direction": "大橋香港口岸",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "N29",
+        "direction": "東涌站",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    }
+  ],
   "sources": [
     {
       "language": "en",
@@ -16,21 +835,6 @@
     {
       "language": "zh",
       "sourceUrl": "https://www.citybus.com.hk/concession/tc/route/N29"
-    },
-    {
-      "language": null,
-      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/N29.json",
-      "status": "unavailable"
-    },
-    {
-      "language": "en",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N29",
-      "status": "unavailable"
-    },
-    {
-      "language": "zh",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N29",
-      "status": "unavailable"
     }
   ]
 }

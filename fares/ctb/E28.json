@@ -1,13 +1,6246 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-18T08:16:41+00:00",
+  "retrievedAt": "2026-12-18T11:38:53+00:00",
   "route": {
     "operator": "ctb",
     "id": "E28",
     "number": "E28"
   },
   "sectionFares": [],
-  "interchanges": [],
+  "interchanges": [
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "694",
+        "direction": "Tiu Keng Leng Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at Lantau Link Bus-Bus Interchange."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "694",
+        "direction": "Tiu Keng Leng Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or before North Lantau Island."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "694",
+        "direction": "Tiu Keng Leng Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1030,
+          "child": 520,
+          "senior": 520
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or between Wong Tai Sin Station and Kwun Tong Police Station."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "694",
+        "direction": "Tiu Keng Leng Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1070,
+          "child": 540,
+          "senior": 540
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or between Beacon Heights and Tin Ma Court."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "793",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at Lantau Link Bus-Bus Interchange."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "793",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or before North Lantau Island."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "793",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1030,
+          "child": 520,
+          "senior": 520
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or between Wong Tai Sin Station and Kwun Tong Police Station."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "793",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1280,
+          "child": 640,
+          "senior": 640
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or between Beacon Heights and Tin Ma Court."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795X",
+        "direction": "Oscar by the Sea",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or between Wong Tai Sin Station and Kwun Tong Police Station."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795X",
+        "direction": "Oscar by the Sea",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at Lantau Link Bus-Bus Interchange."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795X",
+        "direction": "Oscar by the Sea",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or before North Lantau Island."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795X",
+        "direction": "Oscar by the Sea",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or between Beacon Heights and Tin Ma Court."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "796P",
+        "direction": "Tseung Kwan O Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at Lantau Link Bus-Bus Interchange."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "796P",
+        "direction": "Tseung Kwan O Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or before North Lantau Island."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "796P",
+        "direction": "Tseung Kwan O Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1030,
+          "child": 520,
+          "senior": 520
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or between Wong Tai Sin Station and Kwun Tong Police Station."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "796P",
+        "direction": "Tseung Kwan O Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1070,
+          "child": 540,
+          "senior": 540
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or between Beacon Heights and Tin Ma Court."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "796S",
+        "direction": "Tseung Kwan O Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at Lantau Link Bus-Bus Interchange."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "796S",
+        "direction": "Tseung Kwan O Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or before North Lantau Island."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "796S",
+        "direction": "Tseung Kwan O Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1030,
+          "child": 520,
+          "senior": 520
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or between Wong Tai Sin Station and Kwun Tong Police Station."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "796S",
+        "direction": "Tseung Kwan O Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1070,
+          "child": 540,
+          "senior": 540
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or between Beacon Heights and Tin Ma Court."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "796X",
+        "direction": "LOHAS Park",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at Lantau Link Bus-Bus Interchange."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "796X",
+        "direction": "LOHAS Park",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or before North Lantau Island."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "796X",
+        "direction": "LOHAS Park",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1030,
+          "child": 520,
+          "senior": 520
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or between Wong Tai Sin Station and Kwun Tong Police Station."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "796X",
+        "direction": "LOHAS Park",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1280,
+          "child": 640,
+          "senior": 640
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or between Beacon Heights and Tin Ma Court."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "797",
+        "direction": "LOHAS Park",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at Lantau Link Bus-Bus Interchange."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "797",
+        "direction": "LOHAS Park",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or before North Lantau Island."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "797",
+        "direction": "LOHAS Park",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1030,
+          "child": 520,
+          "senior": 520
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or between Wong Tai Sin Station and Kwun Tong Police Station."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "797",
+        "direction": "LOHAS Park",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1280,
+          "child": 640,
+          "senior": 640
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or between Beacon Heights and Tin Ma Court."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798",
+        "direction": "Tiu Keng Leng Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at Lantau Link Bus-Bus Interchange."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798",
+        "direction": "Tiu Keng Leng Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or before North Lantau Island."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798",
+        "direction": "Tiu Keng Leng Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1030,
+          "child": 520,
+          "senior": 520
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or between Wong Tai Sin Station and Kwun Tong Police Station."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798",
+        "direction": "Tiu Keng Leng Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1070,
+          "child": 540,
+          "senior": 540
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or between Beacon Heights and Tin Ma Court."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798A",
+        "direction": "Tseung Kwan O (Hong Sing Garden)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at Lantau Link Bus-Bus Interchange."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798A",
+        "direction": "Tseung Kwan O (Hong Sing Garden)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or before North Lantau Island."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798A",
+        "direction": "Tseung Kwan O (Hong Sing Garden)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1030,
+          "child": 520,
+          "senior": 520
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or between Wong Tai Sin Station and Kwun Tong Police Station."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798A",
+        "direction": "Tseung Kwan O (Hong Sing Garden)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1070,
+          "child": 540,
+          "senior": 540
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or between Beacon Heights and Tin Ma Court."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798P",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at Lantau Link Bus-Bus Interchange."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798P",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or before North Lantau Island."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798P",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1030,
+          "child": 520,
+          "senior": 520
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or between Wong Tai Sin Station and Kwun Tong Police Station."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798P",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1070,
+          "child": 540,
+          "senior": 540
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or between Beacon Heights and Tin Ma Court."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798X",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at Lantau Link Bus-Bus Interchange."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798X",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or before North Lantau Island."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798X",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1030,
+          "child": 520,
+          "senior": 520
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or between Wong Tai Sin Station and Kwun Tong Police Station."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798X",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1070,
+          "child": 540,
+          "senior": 540
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or between Beacon Heights and Tin Ma Court."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A10",
+        "direction": "Ap Lei Chau (Lee Lok Street)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4970,
+          "child": 2490,
+          "senior": 2490
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A11",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4190,
+          "child": 2100,
+          "senior": 2100
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A12",
+        "direction": "Siu Sai Wan (Island Resort)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4710,
+          "child": 2360,
+          "senior": 2360
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A17",
+        "direction": "Sham Wan",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4710,
+          "child": 2360,
+          "senior": 2360
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A20",
+        "direction": "Hung Hom Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 3460,
+          "child": 1730,
+          "senior": 1730
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A21",
+        "direction": "Hung Hom Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 3460,
+          "child": 1730,
+          "senior": 1730
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A22",
+        "direction": "Lam Tin Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4080,
+          "child": 2040,
+          "senior": 2040
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A23",
+        "direction": "Tsz Wan Shan (North)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4080,
+          "child": 2040,
+          "senior": 2040
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A25",
+        "direction": "Kai Tak",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4080,
+          "child": 2040,
+          "senior": 2040
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A26",
+        "direction": "Yau Tong",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4400,
+          "child": 2200,
+          "senior": 2200
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A28",
+        "direction": "LOHAS Park",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4400,
+          "child": 2200,
+          "senior": 2200
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A29",
+        "direction": "Tseung Kwan O (Po Lam)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4400,
+          "child": 2200,
+          "senior": 2200
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A29",
+        "direction": "Tseung Kwan O (Po Lam)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or between Wong Tai Sin Station and Kwun Tong Police Station."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A29",
+        "direction": "Tseung Kwan O (Po Lam)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at Lantau Link Bus-Bus Interchange."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A29",
+        "direction": "Tseung Kwan O (Po Lam)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or before North Lantau Island."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A29",
+        "direction": "Tseung Kwan O (Po Lam)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1360,
+          "child": 680,
+          "senior": 680
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or between Beacon Heights and Tin Ma Court."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22",
+        "direction": "Lam Tin (North)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Wong Tai Sin Station, Lung Cheung Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Before Lantau Link Bus-Bus Interchange"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22A",
+        "direction": "Tseung Kwan O (Hong Sing Garden)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 990,
+          "child": 500,
+          "senior": 500
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or between Beacon Heights and Tin Ma Court."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22A",
+        "direction": "Tseung Kwan O (Hong Sing Garden)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1030,
+          "child": 520,
+          "senior": 520
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or between Wong Tai Sin Station and Kwun Tong Police Station."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22A",
+        "direction": "Tseung Kwan O (Hong Sing Garden)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Wong Tai Sin Station, Lung Cheung Road",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at Lantau Link Bus-Bus Interchange."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22A",
+        "direction": "Tseung Kwan O (Hong Sing Garden)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Wong Tai Sin Station, Lung Cheung Road",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or before North Lantau Island."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22S",
+        "direction": "Tseung Kwan O (Po Lam)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22S",
+        "direction": "Tseung Kwan O (Po Lam)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at Lantau Link Bus-Bus Interchange."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22S",
+        "direction": "Tseung Kwan O (Po Lam)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or before North Lantau Island."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22S",
+        "direction": "Tseung Kwan O (Po Lam)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 990,
+          "child": 500,
+          "senior": 500
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or between Beacon Heights and Tin Ma Court."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22S",
+        "direction": "Tseung Kwan O (Po Lam)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1030,
+          "child": 520,
+          "senior": 520
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or between Wong Tai Sin Station and Kwun Tong Police Station."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22S",
+        "direction": "Tseung Kwan O (Po Lam)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Wong Tai Sin Station, Lung Cheung Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "R8",
+        "direction": "Disneyland",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "55",
+        "direction": "Kwun Tong Ferry Pier",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Wong Tai Sin Station, Lung Cheung Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at bus stops on or before Tuen Mun Road Bus-Bus Interchange on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "694",
+        "direction": "Tiu Keng Leng Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "793",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795X",
+        "direction": "Oscar by the Sea",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "796P",
+        "direction": "Tseung Kwan O Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "796R",
+        "direction": "LOHAS Park",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "796S",
+        "direction": "Tseung Kwan O Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "796X",
+        "direction": "LOHAS Park",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "797",
+        "direction": "LOHAS Park",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "798",
+        "direction": "Tiu Keng Leng Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "798A",
+        "direction": "Tseung Kwan O (Hong Sing Garden)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "798P",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "798X",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A10",
+        "direction": "Ap Lei Chau (Lee Lok Street)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A11",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4400,
+          "child": 2200,
+          "senior": 2200
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A12",
+        "direction": "Siu Sai Wan (Island Resort)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A17",
+        "direction": "Sham Wan",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A20",
+        "direction": "Hung Hom Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4400,
+          "child": 2200,
+          "senior": 2200
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A21",
+        "direction": "Hung Hom Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4400,
+          "child": 2200,
+          "senior": 2200
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A22",
+        "direction": "Lam Tin Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4400,
+          "child": 2200,
+          "senior": 2200
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A23",
+        "direction": "Tsz Wan Shan (North)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4400,
+          "child": 2200,
+          "senior": 2200
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A25",
+        "direction": "Kai Tak",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4400,
+          "child": 2200,
+          "senior": 2200
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A26",
+        "direction": "Yau Tong",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A28",
+        "direction": "LOHAS Park",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A29",
+        "direction": "Tseung Kwan O (Po Lam)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A29",
+        "direction": "Tseung Kwan O (Po Lam)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22A",
+        "direction": "Tseung Kwan O (Hong Sing Garden)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at Lantau Link Bus-Bus Interchange."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22A",
+        "direction": "Tseung Kwan O (Hong Sing Garden)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or before North Lantau Island."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22A",
+        "direction": "Tseung Kwan O (Hong Sing Garden)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 990,
+          "child": 500,
+          "senior": 500
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or between Beacon Heights and Tin Ma Court."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22A",
+        "direction": "Tseung Kwan O (Hong Sing Garden)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1030,
+          "child": 520,
+          "senior": 520
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or between Wong Tai Sin Station and Kwun Tong Police Station."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22S",
+        "direction": "Tseung Kwan O (Po Lam)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at Lantau Link Bus-Bus Interchange."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22S",
+        "direction": "Tseung Kwan O (Po Lam)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or before North Lantau Island."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22S",
+        "direction": "Tseung Kwan O (Po Lam)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 990,
+          "child": 500,
+          "senior": 500
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or between Beacon Heights and Tin Ma Court."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22S",
+        "direction": "Tseung Kwan O (Po Lam)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1030,
+          "child": 520,
+          "senior": 520
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or between Wong Tai Sin Station and Kwun Tong Police Station."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "R8",
+        "direction": "Lantau Link Bus-Bus Interchange",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Lantau Link Bus-Bus Interchange",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "SP9",
+        "direction": "LOHAS Park",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "Tseung Kwan O Industrial Estate",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Tseung Kwan O Tunnel Bus-Bus Interchange",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "694",
+        "direction": "調景嶺站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在北大嶼山沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "694",
+        "direction": "調景嶺站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在青嶼幹線巴士轉乘站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "694",
+        "direction": "調景嶺站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1030,
+          "child": 520,
+          "senior": 520
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於在黃大仙站至觀塘警署之間沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "694",
+        "direction": "調景嶺站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1070,
+          "child": 540,
+          "senior": 540
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於在畢架山花園至天馬苑之間沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "793",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在北大嶼山沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "793",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在青嶼幹線巴士轉乘站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "793",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1030,
+          "child": 520,
+          "senior": 520
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於在黃大仙站至觀塘警署之間沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "793",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1280,
+          "child": 640,
+          "senior": 640
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於在畢架山花園至天馬苑之間沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795X",
+        "direction": "清水灣半島",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "只適用於在黃大仙站至觀塘警署之間沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795X",
+        "direction": "清水灣半島",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在北大嶼山沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795X",
+        "direction": "清水灣半島",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在青嶼幹線巴士轉乘站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "795X",
+        "direction": "清水灣半島",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在畢架山花園至天馬苑之間沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "796P",
+        "direction": "將軍澳站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在北大嶼山沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "796P",
+        "direction": "將軍澳站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在青嶼幹線巴士轉乘站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "796P",
+        "direction": "將軍澳站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1030,
+          "child": 520,
+          "senior": 520
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於在黃大仙站至觀塘警署之間沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "796P",
+        "direction": "將軍澳站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1070,
+          "child": 540,
+          "senior": 540
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於在畢架山花園至天馬苑之間沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "796S",
+        "direction": "將軍澳站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在北大嶼山沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "796S",
+        "direction": "將軍澳站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在青嶼幹線巴士轉乘站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "796S",
+        "direction": "將軍澳站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1030,
+          "child": 520,
+          "senior": 520
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於在黃大仙站至觀塘警署之間沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "796S",
+        "direction": "將軍澳站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1070,
+          "child": 540,
+          "senior": 540
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於在畢架山花園至天馬苑之間沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "796X",
+        "direction": "日出康城",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在北大嶼山沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "796X",
+        "direction": "日出康城",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在青嶼幹線巴士轉乘站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "796X",
+        "direction": "日出康城",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1030,
+          "child": 520,
+          "senior": 520
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於在黃大仙站至觀塘警署之間沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "796X",
+        "direction": "日出康城",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1280,
+          "child": 640,
+          "senior": 640
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於在畢架山花園至天馬苑之間沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "797",
+        "direction": "日出康城",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在北大嶼山沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "797",
+        "direction": "日出康城",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在青嶼幹線巴士轉乘站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "797",
+        "direction": "日出康城",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1030,
+          "child": 520,
+          "senior": 520
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於在黃大仙站至觀塘警署之間沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "797",
+        "direction": "日出康城",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1280,
+          "child": 640,
+          "senior": 640
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於在畢架山花園至天馬苑之間沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798",
+        "direction": "調景嶺站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在北大嶼山沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798",
+        "direction": "調景嶺站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在青嶼幹線巴士轉乘站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798",
+        "direction": "調景嶺站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1030,
+          "child": 520,
+          "senior": 520
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於在黃大仙站至觀塘警署之間沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798",
+        "direction": "調景嶺站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1070,
+          "child": 540,
+          "senior": 540
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於在畢架山花園至天馬苑之間沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798A",
+        "direction": "將軍澳康盛花園",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在北大嶼山沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798A",
+        "direction": "將軍澳康盛花園",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在青嶼幹線巴士轉乘站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798A",
+        "direction": "將軍澳康盛花園",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1030,
+          "child": 520,
+          "senior": 520
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於在黃大仙站至觀塘警署之間沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798A",
+        "direction": "將軍澳康盛花園",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1070,
+          "child": 540,
+          "senior": 540
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於在畢架山花園至天馬苑之間沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798P",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在北大嶼山沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798P",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在青嶼幹線巴士轉乘站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798P",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1030,
+          "child": 520,
+          "senior": 520
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於在黃大仙站至觀塘警署之間沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798P",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1070,
+          "child": 540,
+          "senior": 540
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於在畢架山花園至天馬苑之間沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798X",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在北大嶼山沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798X",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在青嶼幹線巴士轉乘站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798X",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1030,
+          "child": 520,
+          "senior": 520
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於在黃大仙站至觀塘警署之間沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "798X",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1070,
+          "child": 540,
+          "senior": 540
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於在畢架山花園至天馬苑之間沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A10",
+        "direction": "鴨脷洲(利樂街)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4970,
+          "child": 2490,
+          "senior": 2490
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A11",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4190,
+          "child": 2100,
+          "senior": 2100
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A12",
+        "direction": "小西灣藍灣半島",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4710,
+          "child": 2360,
+          "senior": 2360
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A17",
+        "direction": "深灣",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4710,
+          "child": 2360,
+          "senior": 2360
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A20",
+        "direction": "紅磡站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 3460,
+          "child": 1730,
+          "senior": 1730
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A21",
+        "direction": "紅磡站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 3460,
+          "child": 1730,
+          "senior": 1730
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A22",
+        "direction": "藍田站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4080,
+          "child": 2040,
+          "senior": 2040
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A23",
+        "direction": "慈雲山(北)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4080,
+          "child": 2040,
+          "senior": 2040
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A25",
+        "direction": "啟德",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4080,
+          "child": 2040,
+          "senior": 2040
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A26",
+        "direction": "油塘",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4400,
+          "child": 2200,
+          "senior": 2200
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A28",
+        "direction": "日出康城",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4400,
+          "child": 2200,
+          "senior": 2200
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A29",
+        "direction": "將軍澳(寶琳)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4400,
+          "child": 2200,
+          "senior": 2200
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A29",
+        "direction": "將軍澳(寶琳)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "只適用於在黃大仙站至觀塘警署之間沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A29",
+        "direction": "將軍澳(寶琳)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在北大嶼山沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A29",
+        "direction": "將軍澳(寶琳)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在青嶼幹線巴士轉乘站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A29",
+        "direction": "將軍澳(寶琳)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1360,
+          "child": 680,
+          "senior": 680
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於在畢架山花園至天馬苑之間沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22",
+        "direction": "藍田(北)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "黃大仙站, 龍翔道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22A",
+        "direction": "將軍澳康盛花園",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 990,
+          "child": 500,
+          "senior": 500
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於在畢架山花園至天馬苑之間沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22A",
+        "direction": "將軍澳康盛花園",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1030,
+          "child": 520,
+          "senior": 520
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於在黃大仙站至觀塘警署之間沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22A",
+        "direction": "將軍澳康盛花園",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "黃大仙站, 龍翔道",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在北大嶼山沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22A",
+        "direction": "將軍澳康盛花園",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "黃大仙站, 龍翔道",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在青嶼幹線巴士轉乘站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22S",
+        "direction": "將軍澳(寶琳)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22S",
+        "direction": "將軍澳(寶琳)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在北大嶼山沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22S",
+        "direction": "將軍澳(寶琳)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在青嶼幹線巴士轉乘站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22S",
+        "direction": "將軍澳(寶琳)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 990,
+          "child": 500,
+          "senior": 500
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於在畢架山花園至天馬苑之間沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22S",
+        "direction": "將軍澳(寶琳)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1030,
+          "child": 520,
+          "senior": 520
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於在黃大仙站至觀塘警署之間沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22S",
+        "direction": "將軍澳(寶琳)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "黃大仙站, 龍翔道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "R8",
+        "direction": "迪士尼樂園",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "55",
+        "direction": "觀塘碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "黃大仙站, 龍翔道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於首程在屯門公路轉車站或以前登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "694",
+        "direction": "調景嶺站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "793",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795X",
+        "direction": "清水灣半島",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "796P",
+        "direction": "將軍澳站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "796R",
+        "direction": "日出康城",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "796S",
+        "direction": "將軍澳站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "796X",
+        "direction": "日出康城",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "797",
+        "direction": "日出康城",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "798",
+        "direction": "調景嶺站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "798A",
+        "direction": "將軍澳康盛花園",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "798P",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "798X",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A10",
+        "direction": "鴨脷洲(利樂街)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A11",
+        "direction": "北角碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4400,
+          "child": 2200,
+          "senior": 2200
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A12",
+        "direction": "小西灣藍灣半島",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A17",
+        "direction": "深灣",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A20",
+        "direction": "紅磡站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4400,
+          "child": 2200,
+          "senior": 2200
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A21",
+        "direction": "紅磡站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4400,
+          "child": 2200,
+          "senior": 2200
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A22",
+        "direction": "藍田站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4400,
+          "child": 2200,
+          "senior": 2200
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A23",
+        "direction": "慈雲山(北)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4400,
+          "child": 2200,
+          "senior": 2200
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A25",
+        "direction": "啟德",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4400,
+          "child": 2200,
+          "senior": 2200
+        },
+        "sourceText": "TF"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A26",
+        "direction": "油塘",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A28",
+        "direction": "日出康城",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A29",
+        "direction": "將軍澳(寶琳)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A29",
+        "direction": "將軍澳(寶琳)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22A",
+        "direction": "將軍澳康盛花園",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在北大嶼山沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22A",
+        "direction": "將軍澳康盛花園",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在青嶼幹線巴士轉乘站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22A",
+        "direction": "將軍澳康盛花園",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 990,
+          "child": 500,
+          "senior": 500
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於在畢架山花園至天馬苑之間沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22A",
+        "direction": "將軍澳康盛花園",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1030,
+          "child": 520,
+          "senior": 520
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於在黃大仙站至觀塘警署之間沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22S",
+        "direction": "將軍澳(寶琳)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在北大嶼山沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22S",
+        "direction": "將軍澳(寶琳)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於在青嶼幹線巴士轉乘站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22S",
+        "direction": "將軍澳(寶琳)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 990,
+          "child": 500,
+          "senior": 500
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於在畢架山花園至天馬苑之間沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E22S",
+        "direction": "將軍澳(寶琳)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 1030,
+          "child": 520,
+          "senior": 520
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於在黃大仙站至觀塘警署之間沿途各站登上首程路線的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "R8",
+        "direction": "青嶼幹線轉乘站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "青嶼幹線巴士轉乘站",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "SP9",
+        "direction": "日出康城",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E28",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "將軍澳隧道巴士轉乘站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    }
+  ],
   "sources": [
     {
       "language": "en",
@@ -16,21 +6249,6 @@
     {
       "language": "zh",
       "sourceUrl": "https://www.citybus.com.hk/concession/tc/route/E28"
-    },
-    {
-      "language": null,
-      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/E28.json",
-      "status": "unavailable"
-    },
-    {
-      "language": "en",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E28",
-      "status": "unavailable"
-    },
-    {
-      "language": "zh",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/E28",
-      "status": "unavailable"
     }
   ]
 }

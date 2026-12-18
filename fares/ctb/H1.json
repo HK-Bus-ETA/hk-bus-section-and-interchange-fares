@@ -1,13 +1,176 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-18T08:16:41+00:00",
+  "retrievedAt": "2026-12-18T11:38:53+00:00",
   "route": {
     "operator": "ctb",
     "id": "H1",
     "number": "H1"
   },
   "sectionFares": [],
-  "interchanges": [],
+  "interchanges": [
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/H1",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "H1",
+        "direction": "Tsim Sha Tsui",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "H1",
+        "direction": "Central (Star Ferry)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "The Peninsula",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Discount only applicable to passengers boarding at bus stops on or after Salisbury Road on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/H1",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "H1",
+        "direction": "Tsim Sha Tsui",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "H2",
+        "direction": "Central (Star Ferry)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "The Peninsula",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Discount only applicable to passengers boarding at bus stops on or after Salisbury Road on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/H1",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "H1",
+        "direction": "Tsim Sha Tsui",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "H1",
+        "direction": "Central (Star Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "The Peninsula",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Discount only applicable to passengers boarding at bus stops on or after Salisbury Road on first journey."
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/H1",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "H1",
+        "direction": "尖沙咀",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "H1",
+        "direction": "中環(天星碼頭)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "半島酒店",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在梳士巴利道站或之後登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/H1",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "H1",
+        "direction": "尖沙咀",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "H2",
+        "direction": "中環(天星碼頭)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "半島酒店",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在梳士巴利道站或之後登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/H1",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "H1",
+        "direction": "尖沙咀",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "H1",
+        "direction": "中環(天星碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "半島酒店",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於首程在梳士巴利道站或之後登車的乘客"
+    }
+  ],
   "sources": [
     {
       "language": "en",
@@ -16,21 +179,6 @@
     {
       "language": "zh",
       "sourceUrl": "https://www.citybus.com.hk/concession/tc/route/H1"
-    },
-    {
-      "language": null,
-      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/H1.json",
-      "status": "unavailable"
-    },
-    {
-      "language": "en",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/H1",
-      "status": "unavailable"
-    },
-    {
-      "language": "zh",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/H1",
-      "status": "unavailable"
     }
   ]
 }

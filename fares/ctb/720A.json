@@ -1,13 +1,440 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-18T08:16:41+00:00",
+  "retrievedAt": "2026-12-18T11:38:53+00:00",
   "route": {
     "operator": "ctb",
     "id": "720A",
     "number": "720A"
   },
   "sectionFares": [],
-  "interchanges": [],
+  "interchanges": [
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/720A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "720A",
+        "direction": "Admiralty (Admiralty Centre)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "70",
+        "direction": "Wah Kwai Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Immigration Tower, Gloucester Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 390,
+          "child": 200,
+          "senior": 200
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/720A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "720A",
+        "direction": "Admiralty (Admiralty Centre)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "70P",
+        "direction": "Shek Pai Wan",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Immigration Tower, Gloucester Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 390,
+          "child": 200,
+          "senior": 200
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/720A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "720A",
+        "direction": "Central (Pedder Street)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B13",
+        "direction": "Huanggang Port",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Central",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/720A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "9",
+        "direction": "Shau Kei Wan",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "720A",
+        "direction": "Admiralty (Admiralty Centre)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Shau Kei Wan",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 190,
+          "child": 90,
+          "senior": 90
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/720A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "14",
+        "direction": "Sai Wan Ho (Grand Promenade)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "720A",
+        "direction": "Admiralty (Admiralty Centre)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Sai Wan Ho Civic Centre, Shau Kei Wan Road",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at or after Shan Tsui Court"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/720A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "14",
+        "direction": "Sai Wan Ho (Grand Promenade)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "720A",
+        "direction": "Admiralty (Admiralty Centre)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Sai Wan Ho Civic Centre, Shau Kei Wan Road",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at or after Turtle Cove and before Shan Tsui Court"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/720A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "14",
+        "direction": "Sai Wan Ho (Grand Promenade)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "720A",
+        "direction": "Admiralty (Admiralty Centre)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Sai Wan Ho Civic Centre, Shau Kei Wan Road",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding before Turtle Cove"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/720A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "720A",
+        "direction": "金鐘(海富中心)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "70",
+        "direction": "華貴邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "入境事務大樓, 告士打道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 390,
+          "child": 200,
+          "senior": 200
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/720A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "720A",
+        "direction": "金鐘(海富中心)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "70P",
+        "direction": "石排灣",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "入境事務大樓, 告士打道",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 390,
+          "child": 200,
+          "senior": 200
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/720A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "720A",
+        "direction": "中環(畢打街)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B13",
+        "direction": "皇崗口岸",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "中環",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/720A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "9",
+        "direction": "筲箕灣",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "720A",
+        "direction": "金鐘(海富中心)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "筲箕灣",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 190,
+          "child": 90,
+          "senior": 90
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/720A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "14",
+        "direction": "西灣河(嘉亨灣)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "720A",
+        "direction": "金鐘(海富中心)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "西灣河文娛中心, 筲箕灣道",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在山翠苑或其後沿途各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/720A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "14",
+        "direction": "西灣河(嘉亨灣)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "720A",
+        "direction": "金鐘(海富中心)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "西灣河文娛中心, 筲箕灣道",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在龜背灣或以後、山翠苑前沿途各站登車的乘客。"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/720A",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "14",
+        "direction": "西灣河(嘉亨灣)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "720A",
+        "direction": "金鐘(海富中心)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "西灣河文娛中心, 筲箕灣道",
+      "timeLimitMinutes": 180,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 100,
+          "child": 50,
+          "senior": 50
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "只適用於在龜背灣前沿途各站登車的乘客。"
+    }
+  ],
   "sources": [
     {
       "language": "en",
@@ -16,21 +443,6 @@
     {
       "language": "zh",
       "sourceUrl": "https://www.citybus.com.hk/concession/tc/route/720A"
-    },
-    {
-      "language": null,
-      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/720A.json",
-      "status": "unavailable"
-    },
-    {
-      "language": "en",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/720A",
-      "status": "unavailable"
-    },
-    {
-      "language": "zh",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/720A",
-      "status": "unavailable"
     }
   ]
 }

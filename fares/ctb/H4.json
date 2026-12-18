@@ -1,13 +1,500 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-18T08:16:41+00:00",
+  "retrievedAt": "2026-12-18T11:38:53+00:00",
   "route": {
     "operator": "ctb",
     "id": "H4",
     "number": "H4"
   },
   "sectionFares": [],
-  "interchanges": [],
+  "interchanges": [
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/H4",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "6",
+        "direction": "Central (Exchange Square)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "H4",
+        "direction": "Central (Star Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Stanley Village",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "Applicable to first journey passengers:\n- Boarding at Stanley Prison or St. Stephen's College.\n- Present the same Octopus / E-payment again when alighting.\r\nThe offer will take effect on December 20, 2025."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/H4",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "6",
+        "direction": "Stanley Village",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "H4",
+        "direction": "Central (Star Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Stanley Village",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "Applicable to passengers boarding at Stanley Prison or bus stops on Tung Tau Wan Road on first journey.\r\nThe offer will take effect on December 20, 2025."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/H4",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "6X",
+        "direction": "Stanley Village",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "H4",
+        "direction": "Central (Star Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Stanley Village",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "Applicable to passengers boarding at Stanley Prison or bus stops on Tung Tau Wan Road on first journey.\r\nThe offer will take effect on December 20, 2025."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/H4",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "6X",
+        "direction": "Central (Exchange Square)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "H4",
+        "direction": "Central (Star Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Stanley Village",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "Applicable to first journey passengers:\n- Boarding at Stanley Prison or St. Stephen's College.\n- Present the same Octopus / E-payment again when alighting.\r\nThe offer will take effect on December 20, 2025."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/H4",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "73",
+        "direction": "Stanley Village",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "H4",
+        "direction": "Central (Star Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Stanley Village",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "Applicable to passengers boarding at Stanley Prison or bus stops on Tung Tau Wan Road on first journey.\r\nThe offer will take effect on December 20, 2025."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/H4",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "73",
+        "direction": "Cyberport",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "H4",
+        "direction": "Central (Star Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Stanley Village",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "Applicable to first journey passengers:\n- Boarding at Stanley Prison or St. Stephen's College.\n- Present the same Octopus / E-payment again when alighting.\r\nThe offer will take effect on December 20, 2025."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/H4",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "260",
+        "direction": "Central (Exchange Square)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "H4",
+        "direction": "Central (Star Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Stanley Village",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "Applicable to first journey passengers:\n- Boarding at Stanley Prison or St. Stephen's College.\n- Present the same Octopus / E-payment again when alighting.\r\nThe offer will take effect on December 20, 2025."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/H4",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "260",
+        "direction": "Stanley Village",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "H4",
+        "direction": "Central (Star Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Stanley Village",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "Applicable to passengers boarding at Stanley Prison or bus stops on Tung Tau Wan Road on first journey.\r\nThe offer will take effect on December 20, 2025."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/H4",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "H3",
+        "direction": "Central (Exchange Square)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "H4",
+        "direction": "Central (Star Ferry)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Stanley Village",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "Applicable to first journey passengers:\n- Boarding at Stanley Prison or St. Stephen's College.\n- Present the same Octopus / E-payment again when alighting.\r\nThe offer will take effect on December 20, 2025."
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/H4",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "6",
+        "direction": "中環(交易廣場)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "H4",
+        "direction": "中環(天星碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "赤柱村",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "只適用於：\n- 赤柱監獄或聖士提反書院登上首程路線\n- 於赤柱村下車時再以同一八達通或同一個電子支付工具於收費器確認。\r\n優惠將於2025年12月20日生效"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/H4",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "6",
+        "direction": "赤柱村",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "H4",
+        "direction": "中環(天星碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "赤柱村",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "只適用於首程在赤柱監獄及東頭灣道各站登車的乘客\r\n優惠將於2025年12月20日生效"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/H4",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "6X",
+        "direction": "赤柱村",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "H4",
+        "direction": "中環(天星碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "赤柱村",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "只適用於首程在赤柱監獄及東頭灣道各站登車的乘客\r\n優惠將於2025年12月20日生效"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/H4",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "6X",
+        "direction": "中環(交易廣場)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "H4",
+        "direction": "中環(天星碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "赤柱村",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "只適用於：\n- 赤柱監獄或聖士提反書院登上首程路線\n- 於赤柱村下車時再以同一八達通或同一個電子支付工具於收費器確認。\r\n優惠將於2025年12月20日生效"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/H4",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "73",
+        "direction": "數碼港",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "H4",
+        "direction": "中環(天星碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "赤柱村",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "只適用於：\n- 赤柱監獄或聖士提反書院登上首程路線\n- 於赤柱村下車時再以同一八達通或同一個電子支付工具於收費器確認。\r\n優惠將於2025年12月20日生效"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/H4",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "73",
+        "direction": "赤柱村",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "H4",
+        "direction": "中環(天星碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "赤柱村",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "只適用於首程在赤柱監獄及東頭灣道各站登車的乘客\r\n優惠將於2025年12月20日生效"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/H4",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "260",
+        "direction": "中環(交易廣場)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "H4",
+        "direction": "中環(天星碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "赤柱村",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "只適用於：\n- 赤柱監獄或聖士提反書院登上首程路線\n- 於赤柱村下車時再以同一八達通或同一個電子支付工具於收費器確認。\r\n優惠將於2025年12月20日生效"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/H4",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "260",
+        "direction": "赤柱村",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "H4",
+        "direction": "中環(天星碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "赤柱村",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "只適用於首程在赤柱監獄及東頭灣道各站登車的乘客\r\n優惠將於2025年12月20日生效"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/H4",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "H3",
+        "direction": "中環(交易廣場)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "H4",
+        "direction": "中環(天星碼頭)",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "赤柱村",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": "只適用於：\n- 赤柱監獄或聖士提反書院登上首程路線\n- 於赤柱村下車時再以同一八達通或同一個電子支付工具於收費器確認。\r\n優惠將於2025年12月20日生效"
+    }
+  ],
   "sources": [
     {
       "language": "en",
@@ -16,21 +503,6 @@
     {
       "language": "zh",
       "sourceUrl": "https://www.citybus.com.hk/concession/tc/route/H4"
-    },
-    {
-      "language": null,
-      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/H4.json",
-      "status": "unavailable"
-    },
-    {
-      "language": "en",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/H4",
-      "status": "unavailable"
-    },
-    {
-      "language": "zh",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/H4",
-      "status": "unavailable"
     }
   ]
 }
