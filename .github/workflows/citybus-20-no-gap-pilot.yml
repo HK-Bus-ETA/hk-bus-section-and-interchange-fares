@@ -1,0 +1,104 @@
+name: Citybus 20-runner no-gap pilot
+
+on: workflow_dispatch
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish-bus-fares
+  cancel-in-progress: false
+
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Plan Citybus requests
+        id: plan
+        run: python3 citybus_full_export.py prepare
+      - uses: actions/upload-artifact@v4
+        with:
+          name: citybus-plan
+          path: citybus-plan.json
+          if-no-files-found: error
+          retention-days: 3
+
+  batch:
+    name: Citybus batch ${{ matrix.batch }}
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    strategy:
+      max-parallel: 20
+      fail-fast: true
+      matrix: ${{ fromJSON(needs.prepare.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Request batch without scheduled delay
+        env:
+          BATCH: ${{ matrix.batch }}
+          URLS: ${{ toJSON(matrix.urls) }}
+        run: |
+          python3 -u - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+
+          from citybus_full_export import REQUESTS_PER_RUNNER, timestamp, write_json
+          from citybus_requests import request_json
+
+          batch = int(os.environ["BATCH"])
+          urls = json.loads(os.environ["URLS"])
+          if not 1 <= len(urls) <= REQUESTS_PER_RUNNER or len(urls) != len(set(urls)):
+              raise ValueError("Expected one to five distinct URLs")
+          results = {}
+          for url in urls:
+              print(f"{timestamp()} Requesting {url}")
+              value, error, _, delay, limited, connection_failed = request_json(url, 20)
+              if limited:
+                  raise SystemExit(f"HTTP 429. Stopping pilot. Retry-After {delay}s.")
+              if error:
+                  status = "connection failure" if connection_failed else "request failure"
+                  results[url] = {"status": status, "error": str(error)}
+                  print(f"::warning::{status}: {error}")
+              else:
+                  status = "not found" if value is None else ("JSON" if value else "empty JSON")
+                  results[url] = {"status": status, "value": value or None}
+                  print(f"{timestamp()} {status}: {url}")
+          write_json(Path(f"batch-{batch:04}.json"), results)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: citybus-batch-${{ matrix.batch }}
+          path: batch-*.json
+          if-no-files-found: error
+          retention-days: 3
+
+  summarize:
+    name: Summarize Citybus responses
+    needs: [prepare, batch]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: citybus-plan
+          path: plan
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: citybus-batch-*
+          path: fragments
+          merge-multiple: true
+      - name: Count response statuses
+        run: python3 -c 'from pathlib import Path; from citybus_full_export import load_results; load_results(Path("plan/citybus-plan.json"), Path("fragments"))'
