@@ -42,7 +42,7 @@ jobs:
         run: |
           # NLB omits the GoDaddy intermediate in its server certificate chain.
           issuer="$RUNNER_TEMP/nlb-issuer.pem"
-          curl --fail --silent --show-error --location --retry 2 \
+          curl --fail --silent --show-error --location --retry 9 \
             https://certs.godaddy.com/repository/gdig2.crt.pem --output "$issuer"
           openssl verify -CAfile /etc/ssl/certs/ca-certificates.crt "$issuer"
           export CURL_CA_BUNDLE="$RUNNER_TEMP/curl-ca-bundle.pem"
