@@ -52,6 +52,43 @@ def clean(text):
     return " ".join((text or "").split())
 
 
+class FareRemark(HTMLParser):
+    def __init__(self, html):
+        super().__init__(convert_charrefs=True)
+        self.text = []
+        self.hidden = None
+        self.feed(html)
+        self.close()
+
+    def handle_starttag(self, tag, attrs):
+        if self.hidden:
+            return
+        if tag in {"script", "style"}:
+            self.hidden = tag
+        elif tag == "a" and (tooltip := dict(attrs).get("data-title")):
+            self.text.append(tooltip)
+            self.hidden = tag
+        elif tag in {"br", "p"}:
+            self.text.append("\n")
+
+    def handle_endtag(self, tag):
+        if tag == self.hidden:
+            self.hidden = None
+
+    def handle_data(self, data):
+        if not self.hidden:
+            self.text.append(data)
+
+
+def fare_remark(text):
+    if not text:
+        return None
+    if "<" in text:
+        text = "".join(FareRemark(text).text)
+    text = "\n".join(line.strip() for line in unescape(text).splitlines() if line.strip())
+    return text if text and text != "--" else None
+
+
 def dollar_cents(value):
     if value in (None, ""):
         return None
@@ -457,8 +494,8 @@ def kmb_route(route, sections, feeds, sources):
             match = MONEY.search(raw)
             kind = "freeSecondLeg" if raw == "免費" else discount_kinds.get(clean(raw.split("$")[0]))
             adult = 0 if kind == "freeSecondLeg" else dollar_cents(match[1]) if match else None
-            notes = [record.get(key) for key in ("detail", "spec_remark_chi", "spec_remark_eng")]
-            notes = [note.strip() for note in notes if note and note.strip() != "--"]
+            notes = [fare_remark(record.get(key)) for key in ("detail", "spec_remark_chi", "spec_remark_eng")]
+            notes = list(dict.fromkeys(note for note in notes if note))
             transfers.append(interchange(
                 "zh", f"{KMB}BBI_route{direction}.js", first,
                 leg(route=record["sec_routeno"], direction=record["sec_dest"]),
@@ -492,7 +529,8 @@ def citybus_section_fares(route, fare_url, fare_data):
     for row in fare_data[route]:
         if str(row["two_way"]).lower() != "true":
             continue
-        labels = {language: clean(row[f"route_desc_{language}"]) for language in ("en", "zh")}
+        labels = {language: re.sub(r"\s*[#＃](?:\s*\d+)?\s*$", "", clean(row[f"route_desc_{language}"]))
+                  for language in ("en", "zh")}
         readers = ["onboard"]
         # The additional Route 73 validators cover the Cyberport Road to Wah Fu section.
         if route == "73" and any(re.fullmatch(
@@ -549,7 +587,7 @@ def citybus_route(route, allow_unavailable=False, fetched=None):
                 transfers.append(interchange(
                     language, url, first, second, location=clean(row.get("stopName")) or None,
                     limit=minutes(row.get("timeLimit")), kind=kind, amounts=amounts,
-                    source_discount=code, conditions=(row.get("remark") or "").strip() or None,
+                    source_discount=code, conditions=fare_remark(row.get("remark")),
                 ))
     terms = [{"language": language, "sourceUrl": f"{CITYBUS}concession/{locale}/route/{route}"}
              for language, locale in (("en", "en"), ("zh", "tc"))]
