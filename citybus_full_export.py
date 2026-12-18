@@ -8,15 +8,10 @@ import json
 import os
 from pathlib import Path
 import re
-import time
 
 from citybus_requests import request_json
 
 REQUESTS_PER_RUNNER = 5
-RUNNERS_PER_WAVE = 10
-WAVE_INTERVAL = 240
-FIRST_WAVE_DELAY = 300
-MINIMUM_WAIT = 120
 
 
 def write_json(path, data):
@@ -43,44 +38,32 @@ def prepare():
     ]
     if len(batches) > 256:
         raise ValueError(f"{len(batches)} fetch jobs exceed the GitHub Actions matrix limit")
-    waves = (len(batches) + RUNNERS_PER_WAVE - 1) // RUNNERS_PER_WAVE
     write_json(Path("citybus-plan.json"), {
         "routes": routes, "joint": sorted(joint), "batches": batches,
     })
     print(f"Planned {len(routes)} routes ({len(joint)} joint), {len(urls)} URLs, "
-          f"{len(batches)} runners and {waves} waves.", flush=True)
+          f"{len(batches)} batches.", flush=True)
     with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
         print("matrix=" + json.dumps({"include": batches}, separators=(",", ":")), file=output)
-        print(f"anchor={int(time.time())}", file=output)
 
 
-def fetch_batch(batch, anchor, urls):
+def fetch_batch(batch, urls):
     if not 1 <= len(urls) <= REQUESTS_PER_RUNNER or len(urls) != len(set(urls)):
         raise ValueError("A runner must have one to five distinct URLs")
-    wave = (batch - 1) // RUNNERS_PER_WAVE + 1
-    release = anchor + FIRST_WAVE_DELAY + (wave - 1) * WAVE_INTERVAL
-    wait = release - time.time()
     results = {}
-    if wait < MINIMUM_WAIT:
-        error = f"Runner arrived too late for wave {wave} and its quiet period"
-        print(f"::warning::{error}", flush=True)
-        results = {url: {"status": "missed", "error": error} for url in urls}
-    else:
-        print(f"Wave {wave}, batch {batch}, sleeping {wait:.1f}s", flush=True)
-        time.sleep(wait)
-        for url in urls:
-            print(f"{timestamp()} Requesting {url}", flush=True)
-            value, error, _, retry_delay, limited, connection_failed = request_json(url, 20)
-            if limited:
-                raise SystemExit(f"HTTP 429. Stopping this export. Retry-After {retry_delay}s.")
-            if error:
-                status = "connection failure" if connection_failed else "request failure"
-                results[url] = {"status": status, "error": str(error)}
-                print(f"::warning::{str(error).splitlines()[0]}", flush=True)
-            else:
-                status = "not found" if value is None else ("JSON" if value else "empty JSON")
-                results[url] = {"status": status, "value": value or None}
-                print(f"{timestamp()} {status}: {url}", flush=True)
+    for url in urls:
+        print(f"{timestamp()} Requesting {url}", flush=True)
+        value, error, _, retry_delay, limited, connection_failed = request_json(url, 20)
+        if limited:
+            raise SystemExit(f"HTTP 429. Stopping this export. Retry-After {retry_delay}s.")
+        if error:
+            status = "connection failure" if connection_failed else "request failure"
+            results[url] = {"status": status, "error": str(error)}
+            print(f"::warning::{status}: {str(error).splitlines()[0]}", flush=True)
+        else:
+            status = "not found" if value is None else ("JSON" if value else "empty JSON")
+            results[url] = {"status": status, "value": value or None}
+            print(f"{timestamp()} {status}: {url}", flush=True)
     write_json(Path(f"batch-{batch:04}.json"), results)
 
 
@@ -122,13 +105,12 @@ def main():
     commands.add_parser("prepare")
     batch = commands.add_parser("batch")
     batch.add_argument("number", type=int)
-    batch.add_argument("anchor", type=int)
     batch.add_argument("urls", type=json.loads)
     args = parser.parse_args()
     if args.command == "prepare":
         prepare()
     else:
-        fetch_batch(args.number, args.anchor, args.urls)
+        fetch_batch(args.number, args.urls)
 
 
 if __name__ == "__main__":

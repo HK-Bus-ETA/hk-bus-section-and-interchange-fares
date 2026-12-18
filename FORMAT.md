@@ -26,7 +26,7 @@ In a joint file, each interchange entry groups the operator reports for one disp
 
 Full exports mark a source with `status: "unavailable"` when an individual route request fails. During publishing, a route with verified prior data keeps that data and gets a `refresh` object containing `status: "stale"`, the attempt time, and the unavailable sources. A failed route catalogue fetch aborts the export.
 
-The daily GitHub Actions export fetches Citybus fares in waves that start four minutes apart, with up to ten runners and five sequential requests per runner. Each source is attempted once per export. HTTP 429 stops the export and leaves the previous snapshot live. Empty JSON and HTTP 404 are recorded as source responses. After the Citybus batches finish, the exporter refreshes KMB and NLB and publishes one complete snapshot.
+The daily GitHub Actions export fetches Citybus fares with up to 20 parallel runners and five sequential requests per runner. Each batch starts as soon as a runner is available. Each source is attempted once per export. HTTP 429 stops the export and leaves the previous snapshot live. Empty JSON and HTTP 404 are recorded as source responses. After the Citybus batches finish, the exporter refreshes KMB and NLB and publishes one complete snapshot.
 
 Local Citybus exports fetch one source at a time, with up to ten attempts, exponential backoff, support for `Retry-After` and a 30-minute budget. Other operator fetches allow up to ten attempts.
 
