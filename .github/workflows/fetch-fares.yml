@@ -1,0 +1,66 @@
+name: Bus Fare Data Fetching
+
+on:
+  schedule:
+    - cron: '0 20 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: publish-bus-fares
+  cancel-in-progress: false
+
+jobs:
+  fetch-and-publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: Check out code
+        uses: actions/checkout@v6
+        with:
+          ref: main
+          path: source
+      - name: Check out published data
+        uses: actions/checkout@v6
+        with:
+          ref: data
+          path: published
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Install Poppler
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y poppler-utils
+      - name: Fetch and process fares
+        working-directory: source
+        shell: bash
+        run: |
+          mapfile -t notices < <(sed -e 's/#.*//' -e '/^[[:space:]]*$/d' nlb-notices.txt)
+          args=(--all --output "$RUNNER_TEMP/route-fares")
+          if (( ${#notices[@]} )); then
+            args+=(--nlb-notice "${notices[@]}")
+          fi
+          python3 fetch_route_fares.py "${args[@]}"
+      - name: Update data branch
+        working-directory: published
+        shell: bash
+        run: |
+          mkdir -p fares
+          rsync -a --delete "$RUNNER_TEMP/route-fares/fares/" fares/
+          printf '%s\n' bussifares.hkbuseta.com > CNAME
+          touch .nojekyll
+          git add --all fares CNAME .nojekyll
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Update bus fare data'
+            git push origin HEAD:data
+          fi
+      - name: Rebuild GitHub Pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
