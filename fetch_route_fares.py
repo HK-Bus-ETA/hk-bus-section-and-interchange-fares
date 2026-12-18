@@ -143,7 +143,7 @@ def interchange(language, source, first, second, *, location=None, limit=None,
 class PublishedTables(HTMLParser):
     """Extract plain text and table cells while retaining their published order."""
 
-    def __init__(self, html):
+    def __init__(self, html, *, preserve_cell_lines=False):
         super().__init__(convert_charrefs=True)
         self.rows = []
         self.paragraphs = []
@@ -151,6 +151,7 @@ class PublishedTables(HTMLParser):
         self.row = None
         self.cell = None
         self.paragraph = None
+        self.preserve_cell_lines = preserve_cell_lines
         # Some KMB pages use this obsolete closing spelling as a line break.
         self.feed(html.replace("</br>", "<br>"))
         self.close()
@@ -162,13 +163,21 @@ class PublishedTables(HTMLParser):
             self.cell = (int(dict(attrs).get("rowspan", "1")), [])
         elif tag in ("p", "h4") and self.cell is None:
             self.paragraph = []
-        elif tag == "br":
-            self.handle_data(" ")
+        elif tag == "br" or (tag == "li" and self.cell is not None and self.preserve_cell_lines):
+            if self.cell is not None and self.preserve_cell_lines:
+                self.cell[1].append("\n")
+            else:
+                self.handle_data(" ")
 
     def handle_endtag(self, tag):
         if tag in ("td", "th") and self.cell is not None:
             span, chunks = self.cell
-            self.row.append((span, clean("".join(chunks))))
+            text = "".join(chunks)
+            if self.preserve_cell_lines:
+                text = " / ".join(filter(None, (clean(line) for line in text.split("\n"))))
+            else:
+                text = clean(text)
+            self.row.append((span, text))
             self.cell = None
         elif tag == "tr" and self.row is not None:
             if self.row:
@@ -184,80 +193,9 @@ class PublishedTables(HTMLParser):
 
     def handle_data(self, data):
         if self.cell is not None:
-            self.cell[1].append(data)
+            self.cell[1].append(re.sub(r"[\r\n]+", " ", data) if self.preserve_cell_lines else data)
         elif self.paragraph is not None:
             self.paragraph.append(data)
-
-
-def kmb_sections(html, language, source):
-    records = {}
-    group = []
-    notes = []
-    spans = {}
-    instructions = re.search(r'<div class="inner-description">([^<]+)</div>', html)
-    scheme = clean(instructions[1]) if instructions else ""
-    stop_reader = re.search(r"validators? at the bus stops after alighting|下車後到指定", scheme, re.I)
-
-    def save_group():
-        for route, description, fare, raw in group:
-            marked = re.search(r"[*＊]", description + raw)
-            applicable_notes = [note for note in notes if marked or not note.startswith(("*", "＊"))]
-            onboard = any(re.search(r"onboard validator before alighting|落車前到車頭", note, re.I)
-                          for note in applicable_notes)
-            reader = "onboard" if onboard else "designatedStop" if stop_reader else None
-            records.setdefault(route, []).append(
-                section(language, source, fare, description, conditions="\n".join(applicable_notes) or None,
-                        source_fare_text=raw, tap_again={"readers": [reader], "sourceUrl": source}
-                        if reader else None)
-            )
-        group.clear()
-        notes.clear()
-        spans.clear()
-
-    for tag, value in PublishedTables(html).blocks:
-        if tag == "h4":
-            save_group()
-        elif tag == "p" and value.startswith(("#", "*", "＃", "＊")):
-            notes.append(value)
-        elif tag == "row":
-            if any("Boundary of" in text or "收費範圍" in text for _, text in value):
-                spans.clear()
-                continue
-            available = iter(value)
-            columns = []
-            for index in range(3):
-                if index in spans:
-                    remaining, text = spans.pop(index)
-                    if remaining > 1:
-                        spans[index] = (remaining - 1, text)
-                else:
-                    cell = next(available, None)
-                    if cell is None:
-                        break
-                    rowspan, text = cell
-                    if rowspan > 1:
-                        spans[index] = (rowspan - 1, text)
-                columns.append(text)
-            if len(columns) != 3 or next(available, None) is not None:
-                continue
-            route_label, description, fare_text = columns
-            fare = MONEY.search(fare_text)
-            if not fare:
-                continue
-            route_head = re.split(r"[(（]", route_label, maxsplit=1)[0].strip()
-            routes = re.split(r"\s*[/／、,，]\s*", route_head)
-            for route in routes:
-                if re.fullmatch(r"[A-Z]*\d+[A-Z]*", route):
-                    details = description if route_label == route else f"{route_label} · {description}"
-                    group.append((route, details, dollar_cents(fare[1]), fare_text))
-    save_group()
-    if not records:
-        raise ValueError(f"No KMB section fares parsed from {source}")
-    source_note = {
-        "language": language, "sourceUrl": source,
-        "conditions": scheme or None,
-    }
-    return records, source_note
 
 
 def kmb_notice_pdf_blocks(data, route):
@@ -414,7 +352,7 @@ def parse_kmb_notice_sections(blocks, route, source):
                     source_fare_text=raw, tap_again={"readers": applicable_readers, "sourceUrl": source},
                 )
                 if location_only:
-                    row["noticeLocationOnly"] = True
+                    row["tapAgain"]["locations"] = list(dict.fromkeys(description.split(" / ")))
                 records.append(row)
             pending = [entry for entry in pending if entry[1] != instruction_language]
     return records
@@ -422,49 +360,39 @@ def parse_kmb_notice_sections(blocks, route, source):
 
 def kmb_notice_sections(data, route, source):
     if not data.startswith(b"%PDF-"):
-        return parse_kmb_notice_sections(PublishedTables(data.decode("utf-8-sig")).blocks, route, source)
+        return parse_kmb_notice_sections(
+            PublishedTables(data.decode("utf-8-sig"), preserve_cell_lines=True).blocks, route, source
+        )
     records = parse_kmb_notice_sections(kmb_notice_pdf_blocks(data, route), route, source)
     fallback = parse_kmb_notice_sections(kmb_notice_pdf_table_blocks(data), route, source)
-    return fallback if len(fallback) > len(records) else records
+    def coverage(rows):
+        return len(rows), sum(len(row["tapAgain"].get("locations", [])) for row in rows)
+
+    return fallback if coverage(fallback) > coverage(records) else records
 
 
-def merge_kmb_section_fares(regional_rows, notice_rows):
-    def label(text):
-        text = re.sub(r"^from\s+", "", (text or "").casefold())
-        return re.sub(r"[^\w]+", "", text)
-
-    merged = list(regional_rows)
-    for row in notice_rows:
-        readers = row["tapAgain"]["readers"]
-        same_fare = [
-            existing for existing in merged
-            if existing["language"] == row["language"] and existing["fareCents"] == row["fareCents"]
-            and (not readers or (existing.get("tapAgain") or {}).get("readers") == readers)
-        ]
-        if any(label(existing["description"]) == label(row["description"]) and
-               (existing["sourceUrl"] != row["sourceUrl"] or existing["conditions"] == row["conditions"])
-               for existing in same_fare):
-            continue
-        # Validator-location notices supplement matching regional offers without adding a fare row.
-        if row.get("noticeLocationOnly") and any(existing in regional_rows for existing in same_fare):
-            continue
-        merged.append({key: value for key, value in row.items() if key != "noticeLocationOnly"})
-    return merged
+def kmb_notice_fares(rows):
+    fares = {}
+    for row in rows:
+        record = {key: value for key, value in row.items() if key != "noticeLocationOnly"}
+        tap_again = record["tapAgain"]
+        if row.get("noticeLocationOnly") and not tap_again.get("locations"):
+            tap_again = record["tapAgain"] = dict(tap_again, locations=row["description"].split(" / "))
+        # The same offer may appear in notices for several routes or publication dates.
+        identity = (
+            record["language"], record["fareCents"], record["description"], record["conditions"],
+            tuple(tap_again["readers"]), tuple(tap_again.get("locations", [])),
+        )
+        fares.setdefault(identity, record)
+    return list(fares.values())
 
 
 def fetch_kmb(notice_data=None):
     sections = {}
     sources = []
-    bindings = (("zh", "scheme_shortdistance.html"), ("en", "en.scheme_shortdistance.html"))
-    for language, filename in bindings:
-        url = KMB + filename
-        localized, source = kmb_sections(fetch(url).decode("utf-8-sig"), language, url)
-        sources.append(source)
-        for route, rows in localized.items():
-            sections.setdefault(route, []).extend(rows)
     for route, supplement in (notice_data or {}).items():
         if supplement["sectionFares"]:
-            sections[route] = merge_kmb_section_fares(sections.get(route, []), supplement["sectionFares"])
+            sections[route] = kmb_notice_fares(supplement["sectionFares"])
         sources.extend(dict(source, route=route) for source in supplement["sources"])
 
     feeds = {}
@@ -505,15 +433,11 @@ def kmb_route(route, sections, feeds, sources):
                 source_discount=raw, conditions="\n".join(notes) or None,
                 max_transfers=minutes(record.get("success_cnt")),
             ))
-    route_sections = sections.get(route, [])
-    section_urls = {row["sourceUrl"] for row in route_sections}
-    route_sources = []
-    for source in sources:
-        if source.get("route") == route:
-            route_sources.append({key: value for key, value in source.items() if key != "route"})
-        elif "route" not in source and source["sourceUrl"] in section_urls:
-            route_sources.append(source)
-    return route, route_sections, transfers, route_sources
+    route_sources = [
+        {key: value for key, value in source.items() if key != "route"}
+        for source in sources if source.get("route") == route
+    ]
+    return route, sections.get(route, []), transfers, route_sources
 
 
 def citybus_source_urls(route):
@@ -540,10 +464,12 @@ def citybus_section_fares(route, fare_url, fare_data):
         ) for label in labels.values()):
             readers.append("designatedStop")
         for language, description in labels.items():
+            tap_again = {"readers": readers, "sourceUrl": CITYBUS_TAP_AGAIN_INFO}
+            if "designatedStop" in readers and ">" in description:
+                tap_again["locations"] = [description.rsplit(">", 1)[1].strip()]
             sections.append(section(
                 language, fare_url, dollar_cents(row["fare"]), description,
-                source_fare_text=row["fare"],
-                tap_again={"readers": readers, "sourceUrl": CITYBUS_TAP_AGAIN_INFO},
+                source_fare_text=row["fare"], tap_again=tap_again,
             ))
     return sections
 
