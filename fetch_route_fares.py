@@ -16,6 +16,7 @@ from tempfile import NamedTemporaryFile
 KMB = "https://www.kmb.hk/storage/"
 CITYBUS = "https://www.citybus.com.hk/"
 NLB = "https://www.nlb.com.hk/"
+KMB_ROUTES = "https://data.etabus.gov.hk/v1/transport/kmb/route/"
 NLB_ROUTES = "https://rt.data.gov.hk/v2/transport/nlb/route.php?action=list"
 CITYBUS_ROUTES = "https://rt.data.gov.hk/v2/transport/citybus/route/CTB"
 HKBUSETA_ROUTES = "https://data.hkbuseta.com/data.json.gz"
@@ -575,6 +576,7 @@ def main():
             sections, feeds, sources = fetch_kmb()
             routes = {route.upper() for route in args.kmb} | joint
             if args.all:
+                routes.update(item["route"] for item in fetch_json(KMB_ROUTES)["data"])
                 routes.update(sections)
                 routes.update(route for feed in feeds.values() for route in feed)
             for route in sorted(routes):
