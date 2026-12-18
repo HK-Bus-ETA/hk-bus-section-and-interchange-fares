@@ -23,6 +23,11 @@ jobs:
         with:
           ref: main
           path: source
+      - name: Check out the previous publication
+        uses: actions/checkout@v6
+        with:
+          ref: data
+          path: previous
       - name: Set up Python
         uses: actions/setup-python@v6
         with:
@@ -52,4 +57,4 @@ jobs:
         working-directory: source
         env:
           GH_TOKEN: ${{ github.token }}
-        run: python3 publish_data.py "$RUNNER_TEMP/route-fares/fares"
+        run: python3 publish_data.py "$RUNNER_TEMP/route-fares/fares" --previous ../previous/fares
