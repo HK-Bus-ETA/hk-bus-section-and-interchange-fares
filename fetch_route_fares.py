@@ -594,7 +594,7 @@ def main():
     joint = {route.upper() for route in args.joint}
     if args.all:
         joint.update(joint_catalogue())
-    with ThreadPoolExecutor(max_workers=6) as pool:
+    with ThreadPoolExecutor(max_workers=6) as pool, ThreadPoolExecutor(max_workers=1) as citybus_pool:
         jobs = {}
         if args.kmb or joint or args.all:
             sections, feeds, sources = fetch_kmb()
@@ -610,7 +610,7 @@ def main():
             if args.all:
                 routes.update(item["route"] for item in fetch_json(CITYBUS_ROUTES)["data"])
             for route in sorted(routes):
-                jobs["ctb", route] = pool.submit(citybus_route, route, args.all)
+                jobs["ctb", route] = citybus_pool.submit(citybus_route, route, args.all)
         if args.nlb or args.all:
             catalogue = {str(item["routeId"]): item for item in fetch_json(NLB_ROUTES)["routes"]}
             unknown_ids = set(args.nlb) - catalogue.keys()

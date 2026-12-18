@@ -25,4 +25,4 @@ In a joint file, each interchange entry groups the operator reports for one disp
 
 Full exports mark a source with `status: "unavailable"` when an individual route request fails. During publishing, a route with verified prior data keeps that data and gets a `refresh` object containing `status: "stale"`, the attempt time, and the unavailable sources. A failed route catalogue fetch aborts the export.
 
-Each HTTP request allows up to 10 attempts. Retries use curl's exponential backoff starting at one second and honor the server's `Retry-After` header.
+Each HTTP request allows up to 10 attempts. Retries use curl's exponential backoff starting at one second and honor the server's `Retry-After` header. Citybus fare requests run one at a time.
