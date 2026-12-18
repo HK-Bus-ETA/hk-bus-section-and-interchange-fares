@@ -223,10 +223,15 @@ def kmb_sections(html, language, source):
     return records, source_note
 
 
-def kmb_notice_pdf_blocks(data):
+def kmb_notice_pdf_blocks(data, route):
     result = subprocess.run(["pdftotext", "-layout", "-enc", "UTF-8", "-", "-"],
                             input=data, capture_output=True, check=True, timeout=20)
-    for paragraph in re.split(r"\n\s*\n", result.stdout.decode("utf-8")):
+    layout = result.stdout.decode("utf-8")
+    route_title = re.compile(rf"^[ \t]*(?:Route\s+|路線\s*)?{re.escape(route)}[ \t]*$", re.I | re.M)
+    if route_title.search(layout) and re.search(r"Boundary of Section Fare|分段收費範圍", layout):
+        yield from kmb_notice_pdf_direction_rows(layout, route)
+        return
+    for paragraph in re.split(r"\n\s*\n", layout):
         lines = paragraph.splitlines()
         fares = []
         for line in lines:
@@ -242,17 +247,94 @@ def kmb_notice_pdf_blocks(data):
             yield "p", clean(paragraph)
 
 
-def kmb_notice_sections(data, route, source):
-    blocks = (kmb_notice_pdf_blocks(data) if data.startswith(b"%PDF-")
-              else PublishedTables(data.decode("utf-8-sig")).blocks)
+def kmb_notice_pdf_direction_rows(layout, route):
+    headings = {"Direction Boundary of Section Fare Fare": "to", "方向 分段收費範圍 車費": "往"}
+    direction = None
+    notes = []
+    for line in layout.splitlines():
+        heading = headings.get(clean(line))
+        if heading:
+            direction = heading
+        if notes and (not line.strip() or (notes[0].startswith("*乘客") and re.match(r"\s*Effective", line))):
+            yield "p", clean(" ".join(notes))
+            notes.clear()
+        elif notes:
+            notes.append(line.strip())
+        elif direction and line.lstrip().startswith("*"):
+            notes.append(line.strip())
+            direction = None
+        elif direction:
+            cells = re.split(r"\s{2,}", line.strip())
+            if len(cells) >= 3 and re.fullmatch(r"\$[\d.]+\*", cells[-1]):
+                yield "p", f"{route} {direction} {cells[-3]}"
+                yield "row", [(1, cells[-2]), (1, cells[-1])]
+    if notes:
+        yield "p", clean(" ".join(notes))
+
+
+KMB_NOTICE_DIRECTION = re.compile(
+    r"^(?:Route\s+|路線\s*)?([A-Z]*\d+[A-Z]*)\s+(往|to\s+|towards\s+)", re.I
+)
+KMB_READER_HEADER = re.compile(r"Card Reader Location|拍卡機位置", re.I)
+
+
+def kmb_notice_pdf_table_blocks(data):
+    # Some PDF fonts introduce spaces within words and prices in layout mode.
+    result = subprocess.run(["pdftotext", "-raw", "-enc", "UTF-8", "-", "-"],
+                            input=data, capture_output=True, check=True, timeout=20)
+    heading = None
+    labels = []
+    instructions = []
+    table = False
+    location_table = False
+    for line in [*result.stdout.decode("utf-8").splitlines(), ""]:
+        line = clean(re.sub(r"(?<=[\u3400-\u9fff])\s+(?=[\u3400-\u9fff])", "", line))
+        if not line or KMB_NOTICE_DIRECTION.match(line):
+            if instructions:
+                yield "p", " ".join(instructions)
+            if line:
+                yield "p", line
+            heading = line
+            labels = []
+            instructions = []
+            table = location_table = False
+            continue
+        if not heading:
+            continue
+        if re.fullmatch(r"路段\s*分段收費|Section Section Fare|拍卡機位置\s*分段收費|"
+                        r"Card Reader Location Section Fare", line, re.I):
+            table = True
+            location_table = bool(KMB_READER_HEADER.search(line))
+            if location_table:
+                yield "p", line
+            continue
+        if table and re.match(r"乘客|Passengers\b", line, re.I):
+            table = False
+            instructions.append(line)
+        elif table:
+            fare = re.fullmatch(r"(.*?)\s*(\$\s*[\d.]+)", line)
+            fragment = fare[1] if fare else line
+            label = fragment.strip(" •●")
+            if label:
+                if location_table and labels and not fragment.startswith(("•", "●")):
+                    labels[-1] += " " + label
+                else:
+                    labels.append(label)
+            if fare and labels:
+                description = (" / " if location_table else " ").join(labels)
+                yield "row", [(1, description), (1, fare[2])]
+                labels.clear()
+        elif instructions:
+            instructions.append(line)
+
+
+def parse_kmb_notice_sections(blocks, route, source):
     records = []
     heading = language = current_route = None
     location_table = False
     pending = []
-    direction = re.compile(r"^(?:Route\s+|路線\s*)?([A-Z]*\d+[A-Z]*)\s+(往|to\s+|towards\s+)", re.I)
-    reader_header = re.compile(r"Card Reader Location|拍卡機位置", re.I)
     for tag, value in blocks:
-        destination = direction.match(value) if tag == "p" else None
+        destination = KMB_NOTICE_DIRECTION.match(value) if tag == "p" else None
         if destination:
             heading = value
             current_route = destination[1].upper()
@@ -261,26 +343,28 @@ def kmb_notice_sections(data, route, source):
             continue
         if heading and tag == "row" and len(value) == 2:
             (_, description), (_, raw_fare) = value
-            if reader_header.search(description):
+            if KMB_READER_HEADER.search(description):
                 location_table = True
             match = MONEY.search(raw_fare)
             if match and description:
                 pending.append((current_route, language, heading, description,
                                 dollar_cents(match[1]), raw_fare, location_table))
-        elif tag == "p" and reader_header.search(value):
+        elif tag == "p" and KMB_READER_HEADER.search(value):
             location_table = True
         elif tag == "p" and pending:
+            value = re.sub(r"re-\s+validate", "re-validate", value, flags=re.I)
             instruction_language = "zh" if re.search(r"[\u3400-\u9fff]", value) else "en"
             after_boarding = re.search(
                 r"落車[前時後].*(?:再次|重新|確認)|下車[前時後].*(?:再次|重新|確認)|"
-                r"\btap\b.*\bwhen they alight\b|"
+                r"\btap\b.*\bwhen they alight\b|\btap\b.*\bagain upon alighting\b|"
                 r"(?:before|when|after) (?:alighting|getting off).*\b(?:tap|re-?validate|scan)\b|"
                 r"\b(?:tap again|re-?validate)\b.*(?:alight|getting off)", value, re.I
             )
             if not after_boarding:
                 continue
             readers = []
-            if re.search(r"on[- ]?board|front of the bus|車頭|車上", value, re.I):
+            if re.search(r"\bon[- ]?board\b|front of the bus|the same card reader|車頭|車上|同一拍卡機",
+                         value, re.I):
                 readers.append("onboard")
             if re.search(r"designated (?:bus )?(?:stops?|locations?)|指定(?:巴士)?(?:車站|位置|感應器)", value, re.I):
                 readers.append("designatedStop")
@@ -297,6 +381,14 @@ def kmb_notice_sections(data, route, source):
                 records.append(row)
             pending = [entry for entry in pending if entry[1] != instruction_language]
     return records
+
+
+def kmb_notice_sections(data, route, source):
+    if not data.startswith(b"%PDF-"):
+        return parse_kmb_notice_sections(PublishedTables(data.decode("utf-8-sig")).blocks, route, source)
+    records = parse_kmb_notice_sections(kmb_notice_pdf_blocks(data, route), route, source)
+    fallback = parse_kmb_notice_sections(kmb_notice_pdf_table_blocks(data), route, source)
+    return fallback if len(fallback) > len(records) else records
 
 
 def merge_kmb_section_fares(regional_rows, notice_rows):
