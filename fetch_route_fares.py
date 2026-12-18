@@ -326,8 +326,12 @@ def citybus_route(route, allow_unavailable=False, fetched=None):
     return route, sections, transfers, terms + sources
 
 
-def citybus_documents(routes, allow_unavailable):
-    results = fetch_citybus_sources([url for route in routes for url in citybus_source_urls(route)])
+def citybus_documents(routes, allow_unavailable, results=None):
+    urls = [url for route in routes for url in citybus_source_urls(route)]
+    if results is None:
+        results = fetch_citybus_sources(urls)
+    elif results.keys() != set(urls):
+        raise ValueError("Collected URLs do not match the complete Citybus route plan")
     return {("ctb", route): citybus_route(route, allow_unavailable, results) for route in routes}
 
 
@@ -597,6 +601,8 @@ def main():
     parser.add_argument("--nlb-notice", nargs="+", default=[], metavar="NEWS_ID",
                         help="operator notices to include for the selected NLB routes")
     parser.add_argument("--all", action="store_true", help="fetch every route in the upstream catalogues")
+    parser.add_argument("--citybus-batches", nargs=2, type=Path, metavar=("PLAN", "DIRECTORY"),
+                        help="use a complete set of Citybus batch artifacts with --all")
     args = parser.parse_args()
     if not (args.all or args.kmb or args.citybus or args.joint or args.nlb):
         parser.error("select routes or pass --all")
@@ -606,11 +612,20 @@ def main():
         parser.error("NLB route IDs and notice IDs must be numeric")
     if args.nlb_notice and not (args.nlb or args.all):
         parser.error("--nlb-notice requires --nlb or --all")
+    if args.citybus_batches and (not args.all or args.citybus or args.joint):
+        parser.error("--citybus-batches requires --all and supplies the Citybus and joint routes")
 
     retrieved_at = datetime.now(timezone.utc).isoformat(timespec="seconds")
     joint = {route.upper() for route in args.joint}
-    if args.all:
+    citybus_routes = {route.upper() for route in args.citybus}
+    citybus_results = None
+    if args.citybus_batches:
+        from citybus_full_export import load_results
+
+        citybus_routes, joint, citybus_results = load_results(*args.citybus_batches)
+    elif args.all:
         joint.update(joint_catalogue())
+        citybus_routes.update(item["route"] for item in fetch_json(CITYBUS_ROUTES)["data"])
     with ThreadPoolExecutor(max_workers=6) as pool, ThreadPoolExecutor(max_workers=1) as citybus_pool:
         jobs = {}
         citybus_job = None
@@ -624,10 +639,9 @@ def main():
             for route in sorted(routes):
                 jobs["kmb", route] = pool.submit(kmb_route, route, sections, feeds, sources)
         if args.citybus or joint or args.all:
-            routes = {route.upper() for route in args.citybus} | joint
-            if args.all:
-                routes.update(item["route"] for item in fetch_json(CITYBUS_ROUTES)["data"])
-            citybus_job = citybus_pool.submit(citybus_documents, sorted(routes), args.all)
+            citybus_job = citybus_pool.submit(
+                citybus_documents, sorted(citybus_routes | joint), args.all, citybus_results
+            )
         if args.nlb or args.all:
             catalogue = {str(item["routeId"]): item for item in fetch_json(NLB_ROUTES)["routes"]}
             unknown_ids = set(args.nlb) - catalogue.keys()
