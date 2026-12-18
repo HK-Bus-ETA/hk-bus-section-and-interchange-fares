@@ -1,0 +1,75 @@
+name: Citybus Spaced Batch Pilot
+
+on: workflow_dispatch
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish-bus-fares
+  cancel-in-progress: false
+
+jobs:
+  citybus-batch:
+    name: Citybus batch ${{ matrix.batch }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      max-parallel: 1
+      fail-fast: true
+      matrix:
+        include:
+          - batch: 1
+            routes: "1 10 101 101R 101X"
+          - batch: 2
+            routes: "102 102P 102R 103 104"
+          - batch: 3
+            routes: "104R 106 106A 106P 107"
+          - batch: 4
+            routes: "107P 109 11 110 111"
+
+    steps:
+      - uses: actions/checkout@v6
+      - name: Allow a two-minute quiet period
+        run: sleep 120
+      - name: Check each fare source once
+        env:
+          ROUTES: ${{ matrix.routes }}
+          BATCH: ${{ matrix.batch }}
+        run: |
+          python3 -u - <<'PY'
+          from collections import Counter
+          import os
+
+          from citybus_requests import request_json
+          from fetch_route_fares import citybus_source_urls
+
+          routes = os.environ["ROUTES"].split()
+          counters = Counter()
+          stopped = False
+          for route in routes:
+              for url in citybus_source_urls(route):
+                  value, error, _, retry_delay, rate_limited, connection_failed = request_json(url, 20)
+                  if error:
+                      result = "connection_failure" if connection_failed else "other_failure"
+                      print(f"{result} {error}")
+                  else:
+                      if value is None:
+                          result = "not_found"
+                      elif value:
+                          result = "valid_json"
+                      else:
+                          result = "empty_json"
+                      print(f"{result} {url}")
+                  counters[result] += 1
+                  if rate_limited:
+                      print(f"HTTP 429; stopping the pilot. Retry-After: {retry_delay}s.")
+                      stopped = True
+                      break
+              if stopped:
+                  break
+          print(f"Batch {os.environ['BATCH']}: {sum(counters.values())}/{3 * len(routes)} attempted; "
+                + ", ".join(f"{key}={value}" for key, value in sorted(counters.items())))
+          if stopped:
+              raise SystemExit(1)
+          PY
