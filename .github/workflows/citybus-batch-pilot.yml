@@ -7,6 +7,10 @@ on:
         description: Limit each runner to five source URLs
         type: boolean
         default: true
+      two_runners:
+        description: Run two five-request batches in parallel
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -21,7 +25,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     strategy:
-      max-parallel: 1
+      max-parallel: ${{ inputs.two_runners && 2 || 1 }}
       fail-fast: true
       matrix:
         include:
@@ -37,12 +41,20 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - name: Allow a two-minute quiet period
-        run: sleep 120
+        env:
+          TWO_RUNNERS: ${{ inputs.two_runners }}
+        run: |
+          sleep 120
+          if [[ "$TWO_RUNNERS" == "true" ]]; then
+            # Align jobs in each wave to the next 30-second boundary.
+            now=$(date +%s)
+            sleep "$((30 - now % 30))"
+          fi
       - name: Check each fare source once
         env:
           ROUTES: ${{ matrix.routes }}
           BATCH: ${{ matrix.batch }}
-          FIVE_SOURCES: ${{ inputs.five_sources }}
+          FIVE_SOURCES: ${{ inputs.five_sources || inputs.two_runners }}
         run: |
           python3 -u - <<'PY'
           from collections import Counter
@@ -63,6 +75,7 @@ jobs:
           counters = Counter()
           stopped = False
           for url in urls:
+              print(f"request_start {url}")
               value, error, _, retry_delay, rate_limited, connection_failed = request_json(url, 20)
               if error:
                   result = "connection_failure" if connection_failed else "other_failure"
