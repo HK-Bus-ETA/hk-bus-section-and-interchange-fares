@@ -114,7 +114,7 @@ def leg(operator=None, route=None, direction=None, bound=None, description=None)
 
 def section(language, source, amount, description=None, *, origin=None, destination=None,
             day_description=None, conditions=None, source_fare_text=None,
-            kind="twoWaySectionFare", tap_again=None):
+            kind="twoWaySectionFare", tap_again=None, tell_driver=False):
     record = {
         "language": language, "sourceUrl": source, "kind": kind, "fareCents": amount,
         "description": description, "from": origin, "to": destination,
@@ -123,6 +123,8 @@ def section(language, source, amount, description=None, *, origin=None, destinat
     }
     if tap_again is not None:
         record["tapAgain"] = tap_again
+    if tell_driver:
+        record["tellDriver"] = True
     return record
 
 
@@ -606,13 +608,14 @@ def nlb_discount_amounts(text):
     return amounts
 
 
-def nlb_tap_again_fare(page, layout, route_url, fare_url):
+def nlb_two_way_fare(page, layout, route_url, fare_url):
     fare_section = re.search(r'<section\b(?:(?!</section>)[\s\S])*?aria-label="Fare table"'
                              r'(?:(?!</section>)[\s\S])*</section>', page, re.I)
     page_text = unescape(re.sub(r"<[^>]+>", " ", fare_section[0])) if fare_section else ""
+    two_way = re.compile(r"\btwo[- ]way section(?:al)? fares?\b", re.I)
     for raw_text, source in ((page_text, route_url), (layout, fare_url)):
         text = clean(raw_text)
-        if not re.search(r"two[- ]way section(?:al)? fares?", text, re.I):
+        if not two_way.search(text):
             continue
         for sentence in re.split(r"(?<=[.!?])\s+", text):
             if re.search(r"\b(?:not|never|no need)\b", sentence, re.I):
@@ -628,6 +631,9 @@ def nlb_tap_again_fare(page, layout, route_url, fare_url):
                 readers.append("designatedStop")
             return section("en", source, None, "Two-way sectional fares", conditions=sentence,
                            tap_again={"readers": readers, "sourceUrl": source})
+    if two_way.search(page_text):
+        # NLB's marked two-way fare tables use destination-based payment at boarding.
+        return section("en", fare_url if layout else route_url, None, tell_driver=True)
     return None
 
 
@@ -647,9 +653,9 @@ def nlb_route(route_id, route, notices):
         ).stdout.decode()
         sections = nlb_sections(layout, url)
         sources.append({"language": None, "sourceUrl": url, "parsedFareRows": len(sections)})
-    tap_again = nlb_tap_again_fare(page, layout, route_url, url)
-    if tap_again is not None:
-        sections.append(tap_again)
+    two_way = nlb_two_way_fare(page, layout, route_url, url)
+    if two_way is not None:
+        sections.append(two_way)
     transfers = []
     route_pattern = re.compile(rf"(?<![A-Z0-9]){re.escape(number)}(?![A-Z0-9])", re.I)
     for language, source, rows, conditions in notices:
