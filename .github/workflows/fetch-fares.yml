@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: '0 20 * * *'
   workflow_dispatch:
+    inputs:
+      citybus_probe_only:
+        description: Make a single Citybus request before any batch traffic
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -13,7 +18,19 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  citybus-probe:
+    if: github.event_name == 'workflow_dispatch' && inputs.citybus_probe_only
+    runs-on: ubuntu-latest
+    permissions: {}
+    steps:
+      - name: Probe the known E21 interchange endpoint
+        run: |
+          curl --fail --silent --show-error --max-time 20 \
+            --output /dev/null --write-out 'HTTP %{http_code}\n' \
+            https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E21
+
   fetch-and-publish:
+    if: github.event_name != 'workflow_dispatch' || !inputs.citybus_probe_only
     runs-on: ubuntu-latest
     timeout-minutes: 45
 
