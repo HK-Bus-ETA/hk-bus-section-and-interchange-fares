@@ -1,13 +1,3143 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-18T07:23:00+00:00",
+  "retrievedAt": "2026-12-18T08:16:41+00:00",
   "route": {
     "operator": "ctb",
     "id": "10",
     "number": "10"
   },
   "sectionFares": [],
-  "interchanges": [],
+  "interchanges": [
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "1",
+        "direction": "Happy Valley (Upper)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Admiralty Station, Queensway",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "8X",
+        "direction": "Happy Valley (Upper)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Leighton Centre, Leighton Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "8X",
+        "direction": "Siu Sai Wan (Island Resort)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Victoria Park, Causeway Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 290,
+          "child": 140,
+          "senior": 140
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "90B",
+        "direction": "South Horizons",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Western Street, Queen's Road West",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "608",
+        "direction": "Kowloon City (Shing Tak Street)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tin Chiu Street",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "679",
+        "direction": "Queen's Hill Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Admiralty Station, Queensway",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "930",
+        "direction": "Tsuen Wan West Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Wing On Centre, Connaught Road Central",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "930A",
+        "direction": "Tsuen Wan (Discovery Park)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Hill Road, Des Voeux Road West",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "930X",
+        "direction": "Tsuen Wan (Discovery Park)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Wing On Centre, Connaught Road Central",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "950",
+        "direction": "Tuen Mun (Ching Tin Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Li Yuen Street East, Des Voeux Road Central",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "952",
+        "direction": "Tuen Mun (Chi Lok Fa Yuen)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Wing On Centre, Connaught Road Central",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "955",
+        "direction": "Tuen Mun (Ching Tin Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Pottinger Street, Connaught Road Central",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "962",
+        "direction": "Tuen Mun (Lung Mun Oasis)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Wing On Centre, Connaught Road Central",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "962X",
+        "direction": "Tuen Mun (Lung Mun Oasis)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Wing On Centre, Connaught Road Central",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "967",
+        "direction": "Tin Yan Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Wing Kut Street, Des Voeux Road Central",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "967X",
+        "direction": "Tin Yan Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Wing Kut Street, Des Voeux Road Central",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "969",
+        "direction": "Tin Shui Wai Town Centre",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Wing Kut Street, Des Voeux Road Central",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "969B",
+        "direction": "Tin Shui Wai Town Centre",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Pottinger Street, Connaught Road Central",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "987",
+        "direction": "Fo Tan (Chun Yeung Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Kam Hong Street, King's Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A12",
+        "direction": "Airport",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Kam Hong Street, King's Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A12",
+        "direction": "Airport",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Kwan Yick Building Phase II, Des Voeux Road West",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B13",
+        "direction": "Huanggang Port",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Connaught Road Central",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E11",
+        "direction": "SKYCITY",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Rumsey Street, Connaught Road Central",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E11A",
+        "direction": "SKYCITY",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Rumsey Street, Connaught Road Central",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E11B",
+        "direction": "Tung Chung (Mun Tung Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Rumsey Street, Connaught Road Central",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "X8",
+        "direction": "Siu Sai Wan (Island Resort)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Canal Road West",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "5B",
+        "direction": "Felix Villas",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Luen Bong Apartment, Belcher's Street",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "6",
+        "direction": "Stanley Prison",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Queen's Road East",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420,
+          "child": 210,
+          "senior": 210
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Only available for passengers alighting at or before Tung Shan Terrace at the next journey and present the same Octopus / E-payment again when alighting."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "6",
+        "direction": "Stanley Prison",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Queen's Road East",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 530,
+          "child": 270,
+          "senior": 270
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Only available for passengers alighting at or before Wong Nai Chung Gap Road at the next journey and present the same Octopus / E-payment again when alighting."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "12",
+        "direction": "Robinson Road",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "HSBC Main Building, Queen's Road Central",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 410,
+          "child": 210,
+          "senior": 210
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "15",
+        "direction": "The Peak",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "St. Joseph's Primary School, Queen's Road East",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Hong Kong Central Library, Moreton Terrace",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "66",
+        "direction": "Stanley Plaza / Ma Hang",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Queen's Road East",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "930",
+        "direction": "Tsuen Wan West Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Pacific Place, Queensway",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "930A",
+        "direction": "Tsuen Wan (Discovery Park)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Pacific Place, Queensway",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "930X",
+        "direction": "Tsuen Wan (Discovery Park)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Pacific Place, Queensway",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "950",
+        "direction": "Tuen Mun (Ching Tin Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Pacific Place, Queensway",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "952",
+        "direction": "Tuen Mun (Chi Lok Fa Yuen)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Pacific Place, Queensway",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "955",
+        "direction": "Tuen Mun (Ching Tin Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Pottinger Street, Connaught Road Central",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "962",
+        "direction": "Tuen Mun (Lung Mun Oasis)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Pacific Place, Queensway",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "962X",
+        "direction": "Tuen Mun (Lung Mun Oasis)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Pacific Place, Queensway",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "967",
+        "direction": "Tin Yan Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Admiralty (West)",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "967X",
+        "direction": "Tin Yan Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Statue Square, Connaught Road Central",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "969",
+        "direction": "Tin Shui Wai Town Centre",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Pacific Place, Queensway",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "969B",
+        "direction": "Tin Shui Wai Town Centre",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Pacific Place, Queensway",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "971",
+        "direction": "Shek Pai Wan",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Ka Wai Man Road, Victoria Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A12",
+        "direction": "Airport",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Kam Hong Street, King's Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A12",
+        "direction": "Airport",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Pottinger Street, Connaught Road Central",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "B13",
+        "direction": "Huanggang Port",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Connaught Road Central",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "rebateFirstLeg",
+        "amountsCents": {},
+        "sourceText": "L1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E11",
+        "direction": "SKYCITY",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Rumsey Street, Connaught Road Central",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E11A",
+        "direction": "SKYCITY",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Rumsey Street, Connaught Road Central",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "E11B",
+        "direction": "Tung Chung (Mun Tung Estate)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Rumsey Street, Connaught Road Central",
+      "timeLimitMinutes": 60,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "1",
+        "direction": "Central (Macao Ferry)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Happy Valley Racecourse, Morrison Hill Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "7",
+        "direction": "Central (Ferry Piers)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Chiu Kwong Street, Queen's Road West",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 330,
+          "child": 170,
+          "senior": 170
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "8X",
+        "direction": "Happy Valley (Upper)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Queen's College, Causeway Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "679",
+        "direction": "Central (Hong Kong Station)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Hong Kong Central Library, Causeway Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at bus stops on Kowloon / N.T. on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "930",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Sheung Wan Civic Centre, Queen's Road Central",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "930A",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Sheung Wan Civic Centre, Queen's Road Central",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "930B",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Sheung Wan Civic Centre, Queen's Road Central",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to passengers boarding at bus stops in New Territories / Kowloon on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "930X",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Sheung Wan Civic Centre, Queen's Road Central",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "950",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "The Landmark, Des Voeux Road Central",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "952",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Sheung Wan Civic Centre, Queen's Road Central",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "952P",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Sheung Wan Civic Centre, Queen's Road Central",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "962",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Sheung Wan Civic Centre, Queen's Road Central",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "962A",
+        "direction": "Admiralty (Lippo Centre)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Sheung Wan Civic Centre, Queen's Road Central",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "962P",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Sheung Wan Civic Centre, Queen's Road Central",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "962X",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Sheung Wan Civic Centre, Queen's Road Central",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "967",
+        "direction": "Admiralty (West)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Sheung Wan Civic Centre, Queen's Road Central",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "969",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Sheung Wan Civic Centre, Queen's Road Central",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "969B",
+        "direction": "Wan Chai",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Sheung Wan Civic Centre, Queen's Road Central",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "969P",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Sheung Wan Civic Centre, Queen's Road Central",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "979",
+        "direction": "Central (Hong Kong Station)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Central Market, Queen Victoria Street",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at bus stops on Kowloon / N.T. on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B13",
+        "direction": "Siu Sai Wan (Island Resort)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Central",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first trip passengers boarding at Huanggang Port and Yuen Long only"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E11",
+        "direction": "Tin Hau Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Sheung Wan Civic Centre, Queen's Road Central",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at bus stops in Lantau Island / Kowloon on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E11A",
+        "direction": "Tin Hau Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Sheung Wan Civic Centre, Queen's Road Central",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at bus stops in Lantau Island / Kowloon on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E11B",
+        "direction": "Tin Hau Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Sheung Wan Civic Centre, Queen's Road Central",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at bus stops in Lantau Island / Kowloon on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E11S",
+        "direction": "Tin Hau Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Central Market, Queen Victoria Street",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at or before Lantau Link Bus-Bus Interchange on first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Central Market, Queen Victoria Street",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "SP11",
+        "direction": "Siu Sai Wan (Island Resort)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "Kennedy Town",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Kam Hong Street, King's Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "5B",
+        "direction": "Causeway Bay (Eastern Hospital Road)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Sai See Street, Victoria Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "6",
+        "direction": "Central (Exchange Square)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Queen's Road East",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Discount only applicable to passengers boarding at bus stops from Tai Tam Reservoir Road to Shiu Fai Terrace on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "12",
+        "direction": "Central (Ferry Piers)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Statue Square, Chater Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 410,
+          "child": 210,
+          "senior": 210
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "15",
+        "direction": "Central (Ferry Piers)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "St. Joseph's Primary School, Queen's Road East",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "25A",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Victoria Park, Causeway Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "47P",
+        "direction": "Kennedy Town (Belcher Bay)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Sai See Street, Victoria Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "66",
+        "direction": "Central (Exchange Square)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Queen's Road East",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at or between  Repulse Bay Beach and Shiu Fai Terrace."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "930",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Admiralty Station, Queensway",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "930A",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Admiralty Station, Queensway",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "930B",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Admiralty Station, Queensway",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to passengers boarding at bus stops in New Territories / Kowloon on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "930X",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Admiralty Station, Queensway",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "950",
+        "direction": "Exhibition Centre Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Admiralty Station, Queensway",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "952",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Admiralty Station, Queensway",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "952P",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Admiralty Station, Queensway",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "962",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Admiralty Station, Queensway",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "962A",
+        "direction": "Admiralty (Lippo Centre)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Admiralty Station, Queensway",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "962P",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Admiralty Station, Queensway",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "962X",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Admiralty Station, Queensway",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "967",
+        "direction": "Admiralty (West)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Admiralty Station, Queensway",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "969",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Admiralty Station, Queensway",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "969B",
+        "direction": "Wan Chai",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Admiralty Station, Queensway",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "969P",
+        "direction": "Causeway Bay (Moreton Terrace)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Admiralty Station, Queensway",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "971",
+        "direction": "Hoi Lai Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Sai See Street, Victoria Road",
+      "timeLimitMinutes": 90,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "979",
+        "direction": "Central (Hong Kong Station)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "The Landmark, Des Voeux Road Central",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 300,
+          "child": 150,
+          "senior": 150
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at bus stops on Kowloon / N.T. on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A12",
+        "direction": "Siu Sai Wan (Island Resort)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Ka On Street, Des Voeux Road West",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first journey passengers boarding at Lantau Link Bus-Bus Interchange."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "A12",
+        "direction": "Siu Sai Wan (Island Resort)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Ka On Street, Des Voeux Road West",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to passengers boarding at Airport to Hong Kong."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "B13",
+        "direction": "Siu Sai Wan (Island Resort)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Central",
+      "timeLimitMinutes": 150,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to first trip passengers boarding at Huanggang Port and Yuen Long only"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E11",
+        "direction": "Tin Hau Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Admiralty Station, Queensway",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at bus stops in Lantau Island / Kowloon on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E11A",
+        "direction": "Tin Hau Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Admiralty Station, Queensway",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at bus stops in Lantau Island / Kowloon on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E11B",
+        "direction": "Tin Hau Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Admiralty Station, Queensway",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at bus stops in Lantau Island / Kowloon on first journey."
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E11S",
+        "direction": "Tin Hau Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Admiralty Station - Admiralty Garden, Queensway",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": "Applicable to passengers boarding at or before Lantau Link Bus-Bus Interchange on first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "E18",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "10",
+        "direction": "North Point Ferry Pier",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Admiralty Station, Queensway",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 150,
+          "child": 80,
+          "senior": 80
+        },
+        "sourceText": "FR"
+      },
+      "conditions": null
+    }
+  ],
   "sources": [
     {
       "language": "en",
@@ -16,11 +3146,6 @@
     {
       "language": "zh",
       "sourceUrl": "https://www.citybus.com.hk/concession/tc/route/10"
-    },
-    {
-      "language": "en",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/10",
-      "status": "unavailable"
     },
     {
       "language": "zh",

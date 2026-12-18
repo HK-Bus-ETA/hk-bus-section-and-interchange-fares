@@ -1428,5 +1428,29 @@
       "status": "unavailable",
       "sourceOperator": "ctb"
     }
-  ]
+  ],
+  "refresh": {
+    "status": "stale",
+    "attemptedAt": "2026-12-18T08:16:41+00:00",
+    "unavailableSources": [
+      {
+        "language": null,
+        "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/170.json",
+        "status": "unavailable",
+        "sourceOperator": "ctb"
+      },
+      {
+        "language": "en",
+        "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/170",
+        "status": "unavailable",
+        "sourceOperator": "ctb"
+      },
+      {
+        "language": "zh",
+        "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/170",
+        "status": "unavailable",
+        "sourceOperator": "ctb"
+      }
+    ]
+  }
 }

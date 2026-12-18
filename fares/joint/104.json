@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-18T07:23:00+00:00",
+  "retrievedAt": "2026-12-18T08:16:41+00:00",
   "route": {
     "operator": "joint",
     "id": "104",
@@ -219,6 +219,59 @@
               "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
             }
           }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "101",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "101",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
         }
       ]
     },
@@ -261,6 +314,59 @@
               "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
             }
           }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "102",
+                "direction": "Shau Kei Wan",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "102",
+                "direction": "筲箕灣",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
         }
       ]
     },
@@ -300,6 +406,59 @@
                 "description": null
               },
               "location": "紅隧轉車站 (HH502)",
+              "conditions": null
+            }
+          }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "102P",
+                "direction": "Shau Kei Wan",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "102P",
+                "direction": "筲箕灣",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
               "conditions": null
             }
           }
@@ -345,6 +504,59 @@
               "conditions": null
             }
           }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "103",
+                "direction": "Pokfield Road",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "103",
+                "direction": "蒲飛路",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
         }
       ]
     },
@@ -384,6 +596,59 @@
                 "description": null
               },
               "location": "紅隧轉車站 (HH502)",
+              "conditions": null
+            }
+          }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "106",
+                "direction": "Siu Sai Wan (Island Resort)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "106",
+                "direction": "小西灣藍灣半島",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
               "conditions": null
             }
           }
@@ -429,6 +694,59 @@
               "conditions": null
             }
           }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "106A",
+                "direction": "Tai Koo (Kornhill Plaza)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "106A",
+                "direction": "太古(康怡廣場)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
         }
       ]
     },
@@ -468,6 +786,59 @@
                 "description": null
               },
               "location": "紅隧轉車站 (HH502)",
+              "conditions": null
+            }
+          }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "106P",
+                "direction": "Siu Sai Wan (Island Resort)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "106P",
+                "direction": "小西灣藍灣半島",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
               "conditions": null
             }
           }
@@ -513,6 +884,59 @@
               "conditions": null
             }
           }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "107",
+                "direction": "Wah Kwai Estate",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "107",
+                "direction": "華貴邨",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
         }
       ]
     },
@@ -552,6 +976,59 @@
                 "description": null
               },
               "location": "紅隧轉車站 (HH511)",
+              "conditions": null
+            }
+          }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "107P",
+                "direction": "Cyberport",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "107P",
+                "direction": "數碼港",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
               "conditions": null
             }
           }
@@ -597,6 +1074,59 @@
               "conditions": null
             }
           }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "kmb",
+                "routeNumber": "108",
+                "direction": "Braemar Hill",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "kmb",
+                "routeNumber": "108",
+                "direction": "寶馬山",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
         }
       ]
     },
@@ -636,6 +1166,59 @@
                 "description": null
               },
               "location": "紅隧轉車站 (HH510)",
+              "conditions": null
+            }
+          }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "109",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "109",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
               "conditions": null
             }
           }
@@ -681,6 +1264,59 @@
               "conditions": null
             }
           }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "110",
+                "direction": "Shau Kei Wan",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "110",
+                "direction": "筲箕灣",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
         }
       ]
     },
@@ -720,6 +1356,112 @@
                 "description": null
               },
               "location": "紅隧轉車站 (HH505)",
+              "conditions": null
+            }
+          }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "kmb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "F",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "kmb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "F",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
               "conditions": null
             }
           }
@@ -765,6 +1507,59 @@
               "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
             }
           }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111P",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "111P",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
         }
       ]
     },
@@ -804,6 +1599,59 @@
                 "description": null
               },
               "location": "紅隧轉車站 (HH504)",
+              "conditions": null
+            }
+          }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "112",
+                "direction": "North Point (Pak Fuk Road)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "112",
+                "direction": "北角(百褔道)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
               "conditions": null
             }
           }
@@ -849,6 +1697,59 @@
               "conditions": null
             }
           }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "113",
+                "direction": "Kennedy Town (Belcher Bay)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "113",
+                "direction": "堅尼地城卑路乍灣",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
         }
       ]
     },
@@ -889,6 +1790,59 @@
               },
               "location": "紅隧轉車站 (HH508)",
               "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+            }
+          }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "115",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "115",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
             }
           }
         }
@@ -933,6 +1887,59 @@
               "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
             }
           }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "115P",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "115P",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
         }
       ]
     },
@@ -972,6 +1979,59 @@
                 "description": null
               },
               "location": "紅隧轉車站 (HH504)",
+              "conditions": null
+            }
+          }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "116",
+                "direction": "Quarry Bay",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "116",
+                "direction": "鰂魚涌",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
               "conditions": null
             }
           }
@@ -1017,6 +2077,59 @@
               "conditions": null
             }
           }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "117",
+                "direction": "Happy Valley (Lower)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "117",
+                "direction": "跑馬地(下)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
         }
       ]
     },
@@ -1056,6 +2169,59 @@
                 "description": null
               },
               "location": "紅隧轉車站 (HH503)",
+              "conditions": null
+            }
+          }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "118",
+                "direction": "Siu Sai Wan (Island Resort)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "118",
+                "direction": "小西灣藍灣半島",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
               "conditions": null
             }
           }
@@ -1101,6 +2267,59 @@
               "conditions": null
             }
           }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "118P",
+                "direction": "Siu Sai Wan (Island Resort)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "118P",
+                "direction": "小西灣藍灣半島",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
         }
       ]
     },
@@ -1140,6 +2359,59 @@
                 "description": null
               },
               "location": "紅隧轉車站 (HH511)",
+              "conditions": null
+            }
+          }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "170",
+                "direction": "Wah Fu (Central)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "170",
+                "direction": "華富(中)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
               "conditions": null
             }
           }
@@ -1185,6 +2457,59 @@
               "conditions": null
             }
           }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "171",
+                "direction": "South Horizons",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "171",
+                "direction": "海怡半島",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
         }
       ]
     },
@@ -1224,6 +2549,59 @@
                 "description": null
               },
               "location": "紅隧轉車站 (HH508)",
+              "conditions": null
+            }
+          }
+        },
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "182",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "182",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
               "conditions": null
             }
           }
@@ -1397,6 +2775,1770 @@
           }
         }
       ]
+    },
+    {
+      "firstRouteNumber": "104",
+      "secondRouteNumber": "101X",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "101X",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "101X",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "101",
+      "secondRouteNumber": "104",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "101",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "101",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "102",
+      "secondRouteNumber": "104",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "102",
+                "direction": "Shau Kei Wan",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "102",
+                "direction": "筲箕灣",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "102P",
+      "secondRouteNumber": "104",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "102P",
+                "direction": "Shau Kei Wan",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "102P",
+                "direction": "筲箕灣",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "103",
+      "secondRouteNumber": "104",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "103",
+                "direction": "Pokfield Road",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "103",
+                "direction": "蒲飛路",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "106",
+      "secondRouteNumber": "104",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "106",
+                "direction": "Siu Sai Wan (Island Resort)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "106",
+                "direction": "小西灣藍灣半島",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "106A",
+      "secondRouteNumber": "104",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "106A",
+                "direction": "Tai Koo (Kornhill Plaza)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "106A",
+                "direction": "太古(康怡廣場)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "106P",
+      "secondRouteNumber": "104",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "106P",
+                "direction": "Siu Sai Wan (Island Resort)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "106P",
+                "direction": "小西灣藍灣半島",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "107",
+      "secondRouteNumber": "104",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "107",
+                "direction": "Wah Kwai Estate",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "107",
+                "direction": "華貴邨",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "107P",
+      "secondRouteNumber": "104",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "107P",
+                "direction": "Cyberport",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "107P",
+                "direction": "數碼港",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "109",
+      "secondRouteNumber": "104",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "109",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "109",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "110",
+      "secondRouteNumber": "104",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "110",
+                "direction": "Shau Kei Wan",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "110",
+                "direction": "筲箕灣",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "111",
+      "secondRouteNumber": "104",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "111P",
+      "secondRouteNumber": "104",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111P",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "111P",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "112",
+      "secondRouteNumber": "104",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "112",
+                "direction": "North Point (Pak Fuk Road)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "112",
+                "direction": "北角(百褔道)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "113",
+      "secondRouteNumber": "104",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "113",
+                "direction": "Kennedy Town (Belcher Bay)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "113",
+                "direction": "堅尼地城卑路乍灣",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "115",
+      "secondRouteNumber": "104",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "115",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "115",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "115P",
+      "secondRouteNumber": "104",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "115P",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "115P",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "116",
+      "secondRouteNumber": "104",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "116",
+                "direction": "Quarry Bay",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "116",
+                "direction": "鰂魚涌",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "117",
+      "secondRouteNumber": "104",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "117",
+                "direction": "Happy Valley (Lower)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "117",
+                "direction": "跑馬地(下)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "118",
+      "secondRouteNumber": "104",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "118",
+                "direction": "Siu Sai Wan (Island Resort)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "118",
+                "direction": "小西灣藍灣半島",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "118P",
+      "secondRouteNumber": "104",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "118P",
+                "direction": "Siu Sai Wan (Island Resort)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "118P",
+                "direction": "小西灣藍灣半島",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "170",
+      "secondRouteNumber": "104",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "170",
+                "direction": "Wah Fu (Central)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "170",
+                "direction": "華富(中)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "171",
+      "secondRouteNumber": "104",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "171",
+                "direction": "South Horizons",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "171",
+                "direction": "海怡半島",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "182",
+      "secondRouteNumber": "104",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "182",
+                "direction": "Central (Macao Ferry)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "ctb",
+                "routeNumber": "182",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "108",
+      "secondRouteNumber": "104",
+      "timeLimitMinutes": 150,
+      "discountKind": "reduction",
+      "adultAmountCents": 350,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 350,
+              "child": 180,
+              "senior": 180
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "kmb",
+                "routeNumber": "108",
+                "direction": "Braemar Hill",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Cross Harbour Tunnel Bus-Bus Interchange",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "kmb",
+                "routeNumber": "108",
+                "direction": "寶馬山",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "海底隧道巴士轉乘站",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "203S",
+      "secondRouteNumber": "104",
+      "timeLimitMinutes": 90,
+      "discountKind": "reduction",
+      "adultAmountCents": 860,
+      "interchangeHub": null,
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 860,
+              "child": 430,
+              "senior": 430
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "kmb",
+                "routeNumber": "203S",
+                "direction": "Tsim Sha Tsui East (Mody Road)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Allied Plaza, Nathan Road",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "kmb",
+                "routeNumber": "203S",
+                "direction": "尖沙咀東(麼地道)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "聯合廣場, 彌敦道",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "203S",
+      "secondRouteNumber": "104",
+      "timeLimitMinutes": 90,
+      "discountKind": "reduction",
+      "adultAmountCents": 930,
+      "interchangeHub": null,
+      "reports": [
+        {
+          "sourceOperator": "ctb",
+          "maxTransfers": null,
+          "discount": {
+            "kind": "reduction",
+            "amountsCents": {
+              "adult": 930,
+              "child": 470,
+              "senior": 470
+            },
+            "sourceText": "FR"
+          },
+          "localizations": {
+            "en": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
+              "firstLeg": {
+                "operator": "kmb",
+                "routeNumber": "203S",
+                "direction": "Tsim Sha Tsui East (Mody Road)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "Kennedy Town",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "Knight Street",
+              "conditions": null
+            },
+            "zh": {
+              "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
+              "firstLeg": {
+                "operator": "kmb",
+                "routeNumber": "203S",
+                "direction": "尖沙咀東(麼地道)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "secondLeg": {
+                "operator": "ctb",
+                "routeNumber": "104",
+                "direction": "堅尼地城",
+                "sourceDirectionCode": "B",
+                "description": null
+              },
+              "location": "勵德街",
+              "conditions": null
+            }
+          }
+        }
+      ]
     }
   ],
   "sources": [
@@ -1408,24 +4550,6 @@
     {
       "language": "zh",
       "sourceUrl": "https://www.citybus.com.hk/concession/tc/route/104",
-      "sourceOperator": "ctb"
-    },
-    {
-      "language": null,
-      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/104.json",
-      "status": "unavailable",
-      "sourceOperator": "ctb"
-    },
-    {
-      "language": "en",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/104",
-      "status": "unavailable",
-      "sourceOperator": "ctb"
-    },
-    {
-      "language": "zh",
-      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/104",
-      "status": "unavailable",
       "sourceOperator": "ctb"
     }
   ]
