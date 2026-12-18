@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       citybus_probe_only:
-        description: Make a single Citybus request before any batch traffic
+        description: Test known Citybus fare endpoints without parallel requests
         type: boolean
         default: false
 
@@ -23,11 +23,32 @@ jobs:
     runs-on: ubuntu-latest
     permissions: {}
     steps:
-      - name: Probe the known E21 interchange endpoint
+      - name: Probe Citybus fare endpoints serially
         run: |
-          curl --fail --silent --show-error --max-time 20 \
-            --output /dev/null --write-out 'HTTP %{http_code}\n' \
-            https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/E21
+          endpoints=(
+            concessionApi/public/bbi/api/v1/route/en/E21
+            concessionApi/public/bbi/api/v1/route/tc/E21
+            app/newfare/data/6.json
+            concessionApi/public/bbi/api/v1/route/en/101
+            concessionApi/public/bbi/api/v1/route/tc/101
+            app/newfare/data/8X.json
+          )
+          failures=0
+          for endpoint in "${endpoints[@]}"; do
+            echo "Requesting $endpoint"
+            if curl --fail --silent --show-error --max-time 20 \
+              --output "$RUNNER_TEMP/citybus-probe.json" \
+              --write-out 'HTTP %{http_code}, %{time_total}s\n' \
+              "https://www.citybus.com.hk/$endpoint" \
+              && jq -e '(type == "object" or type == "array") and length > 0' \
+                "$RUNNER_TEMP/citybus-probe.json" >/dev/null; then
+              echo "Verified fare JSON"
+            else
+              failures=$((failures + 1))
+            fi
+          done
+          echo "$((${#endpoints[@]} - failures))/${#endpoints[@]} endpoints returned valid fare JSON"
+          test "$failures" -eq 0
 
   fetch-and-publish:
     if: github.event_name != 'workflow_dispatch' || !inputs.citybus_probe_only
