@@ -350,7 +350,7 @@ def parse_kmb_notice_sections(blocks, route, source):
                     continue
                 applicable_readers = list(dict.fromkeys(readers + (["designatedStop"] if location_only else [])))
                 row = section(
-                    lang, source, amount, description, conditions=f"{bound}\n{value}",
+                    lang, source, amount, None if location_only else description, conditions=f"{bound}\n{value}",
                     source_fare_text=raw, tap_again={"readers": applicable_readers, "sourceUrl": source},
                 )
                 if location_only:
@@ -375,11 +375,8 @@ def kmb_notice_sections(data, route, source):
 
 def kmb_notice_fares(rows):
     fares = {}
-    for row in rows:
-        record = {key: value for key, value in row.items() if key != "noticeLocationOnly"}
+    for record in rows:
         tap_again = record["tapAgain"]
-        if row.get("noticeLocationOnly") and not tap_again.get("locations"):
-            tap_again = record["tapAgain"] = dict(tap_again, locations=row["description"].split(" / "))
         # The same offer may appear in notices for several routes or publication dates.
         identity = (
             record["language"], record["fareCents"], record["description"], record["conditions"],
