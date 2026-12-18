@@ -59,9 +59,30 @@ jobs:
           if-no-files-found: error
           retention-days: 3
 
+  kmb-notices:
+    name: Discover KMB section fare notices
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Install Poppler
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y poppler-utils
+      - name: Discover and parse KMB route notices
+        run: python3 kmb_fare_notices.py kmb-notices.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: kmb-notices
+          path: kmb-notices.json
+          if-no-files-found: error
+          retention-days: 3
+
   publish:
     name: Refresh and publish all fares
-    needs: [prepare, batch]
+    needs: [prepare, batch, kmb-notices]
     runs-on: ubuntu-latest
     timeout-minutes: 45
     permissions:
@@ -84,6 +105,10 @@ jobs:
           pattern: citybus-batch-*
           path: fragments
           merge-multiple: true
+      - uses: actions/download-artifact@v4
+        with:
+          name: kmb-notices
+          path: kmb-notices
       - name: Set up Python
         uses: actions/setup-python@v6
         with:
@@ -104,7 +129,8 @@ jobs:
           cat /etc/ssl/certs/ca-certificates.crt "$issuer" > "$CURL_CA_BUNDLE"
           mapfile -t notices < <(sed -e 's/#.*//' -e '/^[[:space:]]*$/d' nlb-notices.txt)
           args=(--all --output "$RUNNER_TEMP/route-fares"
-                --citybus-batches plan/citybus-plan.json fragments)
+                --citybus-batches plan/citybus-plan.json fragments
+                --kmb-notice-data kmb-notices/kmb-notices.json)
           if (( ${#notices[@]} )); then
             args+=(--nlb-notice "${notices[@]}")
           fi
