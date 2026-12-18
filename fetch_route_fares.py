@@ -223,7 +223,92 @@ def kmb_sections(html, language, source):
     return records, source_note
 
 
-def fetch_kmb():
+def kmb_notice_pdf_blocks(data):
+    result = subprocess.run(["pdftotext", "-layout", "-enc", "UTF-8", "-", "-"],
+                            input=data, capture_output=True, check=True, timeout=20)
+    for paragraph in re.split(r"\n\s*\n", result.stdout.decode("utf-8")):
+        lines = paragraph.splitlines()
+        fares = []
+        for line in lines:
+            row = re.fullmatch(r"\s*[•●]?\s*(.+?)\s{2,}(\$\s*[\d.]+)\s*", line)
+            if row:
+                fares.append(("row", [(1, row[1]), (1, row[2])]))
+        if fares:
+            yield from fares
+        elif paragraph.strip():
+            yield "p", clean(paragraph)
+
+
+def kmb_notice_sections(data, route, source):
+    blocks = (kmb_notice_pdf_blocks(data) if data.startswith(b"%PDF-")
+              else PublishedTables(data.decode("utf-8-sig")).blocks)
+    records = []
+    heading = language = current_route = None
+    pending = []
+    direction = re.compile(r"^(?:Route\s+|路線\s*)?([A-Z]*\d+[A-Z]*)\s+(往|to\s+|towards\s+)", re.I)
+    for tag, value in blocks:
+        destination = direction.match(value) if tag == "p" else None
+        if destination:
+            heading = value
+            current_route = destination[1].upper()
+            language = "zh" if destination[2] == "往" else "en"
+            continue
+        if heading and tag == "row" and len(value) == 2:
+            (_, description), (_, raw_fare) = value
+            match = MONEY.search(raw_fare)
+            if match and description:
+                pending.append((current_route, language, heading, description,
+                                dollar_cents(match[1]), raw_fare))
+        elif tag == "p" and pending:
+            instruction_language = "zh" if re.search(r"[\u3400-\u9fff]", value) else "en"
+            after_boarding = re.search(
+                r"落車[前時後].*(?:再次|重新|確認)|下車[前時後].*(?:再次|重新|確認)|"
+                r"\btap\b.*\bwhen they alight\b|"
+                r"(?:before|when|after) (?:alighting|getting off).*\b(?:tap|re-?validate|scan)\b|"
+                r"\b(?:tap again|re-?validate)\b.*(?:alight|getting off)", value, re.I
+            )
+            if not after_boarding:
+                continue
+            readers = []
+            if re.search(r"on[- ]?board|front of the bus|車頭|車上", value, re.I):
+                readers.append("onboard")
+            if re.search(r"designated (?:bus )?(?:stops?|locations?)|指定(?:巴士)?(?:車站|位置|感應器)", value, re.I):
+                readers.append("designatedStop")
+            records.extend(section(
+                lang, source, amount, description, conditions=f"{bound}\n{value}",
+                source_fare_text=raw, tap_again={"readers": readers, "sourceUrl": source},
+            ) for number, lang, bound, description, amount, raw in pending
+                           if number == route and lang == instruction_language)
+            pending = [entry for entry in pending if entry[1] != instruction_language]
+    return records
+
+
+def merge_kmb_section_fares(regional_rows, notice_rows):
+    merged = list(regional_rows)
+    for row in notice_rows:
+        label = re.sub(r"[^\w]+", "", row["description"].casefold())
+        readers = row["tapAgain"]["readers"]
+        same_fare = [
+            existing for existing in merged
+            if existing["language"] == row["language"] and existing["fareCents"] == row["fareCents"]
+            and (existing.get("tapAgain") or {}).get("readers") == readers
+        ]
+        if any(existing["description"] == row["description"] and
+               (existing["sourceUrl"] != row["sourceUrl"] or existing["conditions"] == row["conditions"])
+               for existing in same_fare):
+            continue
+        # Some stop-validator notices name only the alighting stop in an existing regional offer.
+        if readers == ["designatedStop"] and any(
+            (existing["description"] or "").casefold() and
+            re.sub(r"[^\w]+", "", existing["description"].casefold()).endswith(label)
+            for existing in same_fare
+        ):
+            continue
+        merged.append(row)
+    return merged
+
+
+def fetch_kmb(notice_data=None):
     sections = {}
     sources = []
     bindings = (("zh", "scheme_shortdistance.html"), ("en", "en.scheme_shortdistance.html"))
@@ -233,6 +318,10 @@ def fetch_kmb():
         sources.append(source)
         for route, rows in localized.items():
             sections.setdefault(route, []).extend(rows)
+    for route, supplement in (notice_data or {}).items():
+        if supplement["sectionFares"]:
+            sections[route] = merge_kmb_section_fares(sections.get(route, []), supplement["sectionFares"])
+        sources.extend(dict(source, route=route) for source in supplement["sources"])
 
     feeds = {}
     for direction in ("F1", "B1"):
@@ -272,7 +361,15 @@ def kmb_route(route, sections, feeds, sources):
                 source_discount=raw, conditions="\n".join(notes) or None,
                 max_transfers=minutes(record.get("success_cnt")),
             ))
-    return route, sections.get(route, []), transfers, sources if route in sections else []
+    route_sections = sections.get(route, [])
+    section_urls = {row["sourceUrl"] for row in route_sections}
+    route_sources = []
+    for source in sources:
+        if source.get("route") == route:
+            route_sources.append({key: value for key, value in source.items() if key != "route"})
+        elif "route" not in source and source["sourceUrl"] in section_urls:
+            route_sources.append(source)
+    return route, route_sections, transfers, route_sources
 
 
 def citybus_source_urls(route):
@@ -655,6 +752,8 @@ def main():
     parser.add_argument("--nlb", nargs="+", default=[], metavar="ROUTE_ID")
     parser.add_argument("--nlb-notice", nargs="+", default=[], metavar="NEWS_ID",
                         help="operator notices to include for the selected NLB routes")
+    parser.add_argument("--kmb-notice-data", type=Path,
+                        help="reuse discovered route-specific KMB fare notices")
     parser.add_argument("--all", action="store_true", help="fetch every route in the upstream catalogues")
     parser.add_argument("--citybus-batches", nargs=2, type=Path, metavar=("PLAN", "DIRECTORY"),
                         help="use a complete set of Citybus batch artifacts with --all")
@@ -685,10 +784,17 @@ def main():
         jobs = {}
         citybus_job = None
         if args.kmb or joint or args.all:
-            sections, feeds, sources = fetch_kmb()
             routes = {route.upper() for route in args.kmb} | joint
+            catalogue = fetch_json(KMB_ROUTES)["data"]
+            if args.kmb_notice_data:
+                notice_data = json.loads(args.kmb_notice_data.read_text(encoding="utf-8"))
+            else:
+                from kmb_fare_notices import collect_notices
+
+                notice_data = collect_notices(catalogue, None if args.all else routes)
+            sections, feeds, sources = fetch_kmb(notice_data)
             if args.all:
-                routes.update(item["route"] for item in fetch_json(KMB_ROUTES)["data"])
+                routes.update(item["route"] for item in catalogue)
                 routes.update(sections)
                 routes.update(route for feed in feeds.values() for route in feed)
             for route in sorted(routes):

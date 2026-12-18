@@ -29,3 +29,5 @@ Full exports mark a source with `status: "unavailable"` when an individual route
 The daily GitHub Actions export fetches Citybus fares in waves that start four minutes apart, with up to ten runners and five sequential requests per runner. Each source is attempted once per export. HTTP 429 stops the export and leaves the previous snapshot live. Empty JSON and HTTP 404 are recorded as source responses. After the Citybus batches finish, the exporter refreshes KMB and NLB and publishes one complete snapshot.
 
 Local Citybus exports fetch one source at a time, with up to ten attempts, exponential backoff, support for `Retry-After` and a 30-minute budget. Other operator fetches allow up to ten attempts.
+
+KMB route-specific section fare notices supplement the regional scheme tables. The exporter checks active route directions, downloads each distinct fare notice once, and includes offers with explicit tap-again instructions. Unspecified reader locations leave the `readers` array empty. The scheduled run discovers these notices while the Citybus batches run.
