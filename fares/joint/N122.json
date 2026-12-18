@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "retrievedAt": "2026-12-18T07:23:00+00:00",
+  "route": {
+    "operator": "joint",
+    "id": "N122",
+    "number": "N122",
+    "operators": [
+      "kmb",
+      "ctb"
+    ]
+  },
+  "sectionFares": [],
+  "interchanges": [
+    {
+      "firstRouteNumber": "N122",
+      "secondRouteNumber": "N121",
+      "timeLimitMinutes": 90,
+      "discountKind": "freeSecondLeg",
+      "adultAmountCents": 0,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "kmb",
+          "maxTransfers": 1,
+          "discount": {
+            "kind": "freeSecondLeg",
+            "amountsCents": {
+              "adult": 0
+            },
+            "sourceText": "免費"
+          },
+          "localizations": {
+            "zh": {
+              "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+              "firstLeg": {
+                "operator": "kmb",
+                "routeNumber": "N122",
+                "direction": "筲箕灣",
+                "sourceDirectionCode": "F1",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": null,
+                "routeNumber": "N121",
+                "direction": "中環(港澳碼頭)",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "紅隧轉車站 (HH505)",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "firstRouteNumber": "N122",
+      "secondRouteNumber": "N121",
+      "timeLimitMinutes": 90,
+      "discountKind": "freeSecondLeg",
+      "adultAmountCents": 0,
+      "interchangeHub": "crossHarbourTunnel",
+      "reports": [
+        {
+          "sourceOperator": "kmb",
+          "maxTransfers": 1,
+          "discount": {
+            "kind": "freeSecondLeg",
+            "amountsCents": {
+              "adult": 0
+            },
+            "sourceText": "免費"
+          },
+          "localizations": {
+            "zh": {
+              "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+              "firstLeg": {
+                "operator": "kmb",
+                "routeNumber": "N122",
+                "direction": "美孚",
+                "sourceDirectionCode": "B1",
+                "description": null
+              },
+              "secondLeg": {
+                "operator": null,
+                "routeNumber": "N121",
+                "direction": "牛頭角",
+                "sourceDirectionCode": null,
+                "description": null
+              },
+              "location": "紅隧轉車站 (HH601)",
+              "conditions": null
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concession/en/route/N122",
+      "sourceOperator": "ctb"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concession/tc/route/N122",
+      "sourceOperator": "ctb"
+    },
+    {
+      "language": null,
+      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/N122.json",
+      "status": "unavailable",
+      "sourceOperator": "ctb"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N122",
+      "status": "unavailable",
+      "sourceOperator": "ctb"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N122",
+      "status": "unavailable",
+      "sourceOperator": "ctb"
+    }
+  ]
+}

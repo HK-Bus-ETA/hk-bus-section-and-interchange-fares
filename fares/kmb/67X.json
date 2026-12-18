@@ -1,0 +1,4602 @@
+{
+  "schemaVersion": 1,
+  "retrievedAt": "2026-12-18T07:23:00+00:00",
+  "route": {
+    "operator": "kmb",
+    "id": "67X",
+    "number": "67X"
+  },
+  "sectionFares": [
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/scheme_shortdistance.html",
+      "kind": "twoWaySectionFare",
+      "fareCents": 510,
+      "description": "屯門兆康 至 屯門官立中學",
+      "from": null,
+      "to": null,
+      "dayDescription": null,
+      "conditions": "# 上述分段收費不可與巴士轉乘優惠同時使用",
+      "sourceFareText": "$5.1"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.kmb.hk/storage/en.scheme_shortdistance.html",
+      "kind": "twoWaySectionFare",
+      "fareCents": 510,
+      "description": "From Tuen Mun (Siu Hong) to Tuen Mun Government Secondary School",
+      "from": null,
+      "to": null,
+      "dayDescription": null,
+      "conditions": "# The above fare concession cannot be used with the bus-bus-interchange discount at the same time",
+      "sourceFareText": "$5.1"
+    }
+  ],
+  "interchanges": [
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "2A",
+        "direction": "樂華",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "美孚巴士總站 (SS991)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 670
+        },
+        "sourceText": "減 $6.7"
+      },
+      "conditions": "適用第一程於美孚前登車之乘客\nFor passenger boarding the first leg before Mei Foo"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "6R",
+        "direction": "美孚(美荔道)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 200
+        },
+        "sourceText": "減 $2.0"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "6R",
+        "direction": "昂船洲軍營",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 200
+        },
+        "sourceText": "減 $2.0"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "13",
+        "direction": "安達臣",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 830
+        },
+        "sourceText": "減 $8.3"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "13",
+        "direction": "深水埗(欽州街)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 830
+        },
+        "sourceText": "減 $8.3"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "18",
+        "direction": "愛民",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "旺角道 花園街街市 (MK335)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "18",
+        "direction": "長沙灣(海達邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "旺角站 (MK625)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "46R",
+        "direction": "大圍站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 200
+        },
+        "sourceText": "減 $2.0"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "46R",
+        "direction": "昂船洲軍營",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 200
+        },
+        "sourceText": "減 $2.0"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "52X",
+        "direction": "旺角(柏景灣)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM744)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "53",
+        "direction": "荃灣(如心廣場)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM744)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "57M",
+        "direction": "荔景(北)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM754)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1080
+        },
+        "sourceText": "減 $10.8"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "58M",
+        "direction": "葵芳站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM754)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1080
+        },
+        "sourceText": "減 $10.8"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "59M",
+        "direction": "荃灣站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM753)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 960
+        },
+        "sourceText": "減 $9.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "59X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM756)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "60M",
+        "direction": "荃灣站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM753)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 960
+        },
+        "sourceText": "減 $9.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "60X",
+        "direction": "高鐵(西九龍站)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM756)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "61M",
+        "direction": "荔景(北)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM743)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1040
+        },
+        "sourceText": "減 $10.4"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "61P",
+        "direction": "荃灣站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM743)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 960
+        },
+        "sourceText": "減 $9.6"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "61X",
+        "direction": "九龍城碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM757)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "62X",
+        "direction": "鯉魚門邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM757)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "63X",
+        "direction": "高鐵(西九龍站)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM756)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "66M",
+        "direction": "荃灣(如心廣場)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM753)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 960
+        },
+        "sourceText": "減 $9.6"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "66X",
+        "direction": "奧運站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM756)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "67M",
+        "direction": "葵芳站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM754)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1080
+        },
+        "sourceText": "減 $10.8"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "68A",
+        "direction": "青衣站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM755)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1110
+        },
+        "sourceText": "減 $11.1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "234X",
+        "direction": "尖沙咀東(麼地道)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "美孚轉車站 (SS461)",
+      "timeLimitMinutes": 90,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 620
+        },
+        "sourceText": "減 $6.2"
+      },
+      "conditions": "適用第一程於美孚前登車之乘客\nFor passenger boarding the first leg before Mei Foo"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "252S",
+        "direction": "觀塘碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM110)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "258D",
+        "direction": "藍田站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM757)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "258P",
+        "direction": "藍田站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門官立中學 (TM731)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "258X",
+        "direction": "觀塘碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM742)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "259D",
+        "direction": "鯉魚門邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM757)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "259S",
+        "direction": "觀塘碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM742)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "259X",
+        "direction": "觀塘碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM742)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "260X",
+        "direction": "紅磡站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM756)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "263",
+        "direction": "沙田站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM758)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "263A",
+        "direction": "香港科學園",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM758)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "263B",
+        "direction": "火炭(山尾街)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM758)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "263C",
+        "direction": "香港教育大學",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM758)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "960",
+        "direction": "會展站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM755)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "960B",
+        "direction": "鰂魚涌(英皇道)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM754)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "960C",
+        "direction": "銅鑼灣(維園)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM755)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "960P",
+        "direction": "銅鑼灣(維園)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM755)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "960S",
+        "direction": "銅鑼灣(維園)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM755)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "960X",
+        "direction": "鰂魚涌(英皇道)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM754)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "961",
+        "direction": "灣仔(會展)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM755)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "961P",
+        "direction": "銅鑼灣(維園)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM755)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "961S",
+        "direction": "銅鑼灣(維園)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM755)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A30",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A31",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A32",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A33",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A33X",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A34",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A36",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A37",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A38",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A41",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A41P",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A42",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A43",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A43P",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A46",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A47X",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "N260",
+        "direction": "美孚",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM751)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1270
+        },
+        "sourceText": "減 $12.7"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "N960",
+        "direction": "會展站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM755)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "旺角東站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "P960",
+        "direction": "會展站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM754)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "6",
+        "direction": "荔枝角",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "美孚轉車站 (SS318)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "6R",
+        "direction": "美孚(美荔道)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 200
+        },
+        "sourceText": "減 $2.0"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "6R",
+        "direction": "昂船洲軍營",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 200
+        },
+        "sourceText": "減 $2.0"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "13",
+        "direction": "安達臣",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "13",
+        "direction": "深水埗(欽州街)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "30",
+        "direction": "荃灣(荃威花園)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "30X",
+        "direction": "荃灣(荃威花園)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "美孚轉車站 (SS323)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "33A",
+        "direction": "荃灣(如心廣場)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "36A",
+        "direction": "梨木樹",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "37",
+        "direction": "葵盛(中)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "美孚轉車站 (A4)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "38A",
+        "direction": "荃灣(海濱花園)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "40",
+        "direction": "荃灣(麗城花園)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "美孚轉車站 (SS323)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "42",
+        "direction": "青衣(長康邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "美孚轉車站 (SS318)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "42A",
+        "direction": "青衣(長亨邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "43C",
+        "direction": "青衣(長亨邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "美孚轉車站 (SS324)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "44",
+        "direction": "青衣邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "美孚轉車站 (SS322)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "45",
+        "direction": "葵涌(麗瑤邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "美孚轉車站 (SS318)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "46",
+        "direction": "葵涌(麗瑤邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "美孚轉車站 (SS318)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "46R",
+        "direction": "大圍站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 200
+        },
+        "sourceText": "減 $2.0"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "46R",
+        "direction": "昂船洲軍營",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 200
+        },
+        "sourceText": "減 $2.0"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "46X",
+        "direction": "顯徑",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "52X",
+        "direction": "屯門巿中心",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM110)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "53",
+        "direction": "元朗 形點",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM110)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "secondLegFare",
+        "amountsCents": {
+          "adult": 70
+        },
+        "sourceText": "付 $0.7"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "57M",
+        "direction": "屯門(山景邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM106)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "58M",
+        "direction": "屯門(良景邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM105)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "58P",
+        "direction": "田景邨(田裕樓)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM105)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "59M",
+        "direction": "屯門碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM104)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "rebate",
+        "amountsCents": {
+          "adult": 130
+        },
+        "sourceText": "回贈 $1.3"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "59X",
+        "direction": "屯門碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM104)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "60M",
+        "direction": "屯門站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM103)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "60X",
+        "direction": "屯門巿中心",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM103)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "61M",
+        "direction": "屯門(海榮路)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM110)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "61M",
+        "direction": "荔景(北)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門官立中學 (TM137)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1040
+        },
+        "sourceText": "減 $10.4"
+      },
+      "conditions": "適用於屯門公路轉車站之前乘搭第一程之乘客\nFor passenger boarding the first leg before Tuen Mun Road BBI"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "61P",
+        "direction": "掃管笏",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM110)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "61X",
+        "direction": "屯門巿中心",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM103)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "62X",
+        "direction": "兆康站(南)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM107)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "63",
+        "direction": "朗天苑",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM112a)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "63X",
+        "direction": "洪水橋(洪福邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM107)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "66M",
+        "direction": "屯門(大興邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM106)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "66X",
+        "direction": "屯門(大興邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM106)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "67M",
+        "direction": "屯門(寶田邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM107)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "68A",
+        "direction": "朗屏邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM107)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "secondLegFare",
+        "amountsCents": {
+          "adult": 70
+        },
+        "sourceText": "付 $0.7"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "234X",
+        "direction": "荃灣(灣景花園)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "美孚轉車站 (SS323)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "238X",
+        "direction": "荃灣(海濱花園)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "美孚轉車站 (SS323)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "240X",
+        "direction": "葵興站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "252",
+        "direction": "掃管笏",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM112)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "252S",
+        "direction": "屯門(置樂花園)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM110)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "253",
+        "direction": "青發街簡約公屋",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM110)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "258D",
+        "direction": "屯門(寶田邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM106)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "258P",
+        "direction": "洪天路洪福邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門官立中學 (TM137)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "258X",
+        "direction": "屯門(寶田邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM101)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "259D",
+        "direction": "屯門(龍門居)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM104)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "259R",
+        "direction": "屯門碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM100)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "259S",
+        "direction": "屯門(龍門居)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM106)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "259X",
+        "direction": "屯門(龍門居)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM101)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "260R",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM100)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "260X",
+        "direction": "屯門(寶田邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM105)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "263",
+        "direction": "屯門站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM103)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "263A",
+        "direction": "屯門站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM101)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "263B",
+        "direction": "屯門站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM103)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "263C",
+        "direction": "屯門站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM103)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "272P",
+        "direction": "葵興站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "960",
+        "direction": "屯門(建生邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM105)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "960A",
+        "direction": "屯門(富泰邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM105)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "960B",
+        "direction": "屯門(建生邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM106)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "960C",
+        "direction": "富泰邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM107)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "960P",
+        "direction": "洪水橋",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM107)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "960S",
+        "direction": "屯門(富泰邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM107)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "960X",
+        "direction": "洪水橋",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM107)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "961",
+        "direction": "屯門(山景邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM106)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A30",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A31",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A32",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A33",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A33X",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A34",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A36",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A37",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A38",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A41",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A41P",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A42",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A43",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A43P",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A46",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A47X",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1460
+        },
+        "sourceText": "減 $14.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "N252",
+        "direction": "屯門(三聖邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM110)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "N260",
+        "direction": "屯門碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM100)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "N960",
+        "direction": "屯門(建生邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM100)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1270
+        },
+        "sourceText": "減 $12.7"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "P960",
+        "direction": "兆康站(北)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM100)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 960
+        },
+        "sourceText": "減 $9.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "67X",
+        "direction": "屯門(兆康苑)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "SP5A",
+        "direction": "屯門碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "屯門公路轉車站 (TM100)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 2840
+        },
+        "sourceText": "減 $28.4"
+      },
+      "conditions": null
+    }
+  ],
+  "sources": [
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/scheme_shortdistance.html",
+      "conditions": "為提升社區內的交通連繫，九巴推出「區域性短途分段收費計劃」。當乘客選搭計劃涵蓋的巴士路線，上車時先以八達通卡或「e度嘟」電子支付系統繳付全程車資，然後下車後到指定一站式感應器，拍八達通、信用卡或流動裝置，或掃瞄二維碼，即可獲退回部份車資，享受短途分段優惠。"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.kmb.hk/storage/en.scheme_shortdistance.html",
+      "conditions": "To strengthen the intra-district transportation network, KMB has launched the \"Regional Short-haul Two-way Section Fare Scheme\". When passengers get a ride on designated routes under the scheme, they must pay the full fare first when they are on board using an Octopus card or e-payment system. By tapping the Octopus card, a contactless credit card, or a mobile device, or by scanning the QR code on designated one-stop validators at the bus stops after alighting, passengers can automatically receive the fare difference return and enjoy the short-journey section discount."
+    }
+  ]
+}

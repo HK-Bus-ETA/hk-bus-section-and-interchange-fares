@@ -1,0 +1,1934 @@
+{
+  "schemaVersion": 1,
+  "retrievedAt": "2026-12-18T07:23:00+00:00",
+  "route": {
+    "operator": "kmb",
+    "id": "276A",
+    "number": "276A"
+  },
+  "sectionFares": [
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/scheme_shortdistance.html",
+      "kind": "twoWaySectionFare",
+      "fareCents": 510,
+      "description": "天水圍天恆 至 天水圍天祐苑",
+      "from": null,
+      "to": null,
+      "dayDescription": null,
+      "conditions": "# 上述分段收費不可與巴士轉乘優惠同時使用",
+      "sourceFareText": "$5.1"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.kmb.hk/storage/en.scheme_shortdistance.html",
+      "kind": "twoWaySectionFare",
+      "fareCents": 510,
+      "description": "From Tin Shui Wai (Tin Heng) to Tin Yau Court",
+      "from": null,
+      "to": null,
+      "dayDescription": null,
+      "conditions": "# The above fare concession cannot be used with the bus-bus-interchange discount at the same time",
+      "sourceFareText": "$5.1"
+    }
+  ],
+  "interchanges": [
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "天恆邨",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "6R",
+        "direction": "美孚(美荔道)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 200
+        },
+        "sourceText": "減 $2.0"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "天恆邨",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "6R",
+        "direction": "昂船洲軍營",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 200
+        },
+        "sourceText": "減 $2.0"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "天恆邨",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "46R",
+        "direction": "大圍站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 200
+        },
+        "sourceText": "減 $2.0"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "天恆邨",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "46R",
+        "direction": "昂船洲軍營",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 200
+        },
+        "sourceText": "減 $2.0"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "天恆邨",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "69",
+        "direction": "元朗(德業街)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "天澤邨 (TN229)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "天恆邨",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A30",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1050
+        },
+        "sourceText": "減 $10.5"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "天恆邨",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A31",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1050
+        },
+        "sourceText": "減 $10.5"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "天恆邨",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A32",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1050
+        },
+        "sourceText": "減 $10.5"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "天恆邨",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A33",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1050
+        },
+        "sourceText": "減 $10.5"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "天恆邨",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A33X",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1050
+        },
+        "sourceText": "減 $10.5"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "天恆邨",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A34",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1050
+        },
+        "sourceText": "減 $10.5"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "天恆邨",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A36",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1050
+        },
+        "sourceText": "減 $10.5"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "天恆邨",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A37",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1050
+        },
+        "sourceText": "減 $10.5"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "天恆邨",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A38",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1050
+        },
+        "sourceText": "減 $10.5"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "天恆邨",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A41",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1050
+        },
+        "sourceText": "減 $10.5"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "天恆邨",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A41P",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1050
+        },
+        "sourceText": "減 $10.5"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "天恆邨",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A42",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1050
+        },
+        "sourceText": "減 $10.5"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "天恆邨",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A43",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1050
+        },
+        "sourceText": "減 $10.5"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "天恆邨",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A43P",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1050
+        },
+        "sourceText": "減 $10.5"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "天恆邨",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A46",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1050
+        },
+        "sourceText": "減 $10.5"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "天恆邨",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A47X",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1050
+        },
+        "sourceText": "減 $10.5"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "天恆邨",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "B11",
+        "direction": "皇崗口岸",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "天恩邨 (TN226a)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1050
+        },
+        "sourceText": "減 $10.5"
+      },
+      "conditions": "適用於第一程繳付全費之乘客\nFor passengers paying full fare on first leg"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "上水(太平)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "6R",
+        "direction": "美孚(美荔道)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 200
+        },
+        "sourceText": "減 $2.0"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "上水(太平)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "6R",
+        "direction": "昂船洲軍營",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 200
+        },
+        "sourceText": "減 $2.0"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "上水(太平)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "46R",
+        "direction": "大圍站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 200
+        },
+        "sourceText": "減 $2.0"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "上水(太平)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "46R",
+        "direction": "昂船洲軍營",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 200
+        },
+        "sourceText": "減 $2.0"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "上水(太平)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "70K",
+        "direction": "粉嶺(華明)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 560
+        },
+        "sourceText": "減 $5.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "上水(太平)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "70K",
+        "direction": "清河",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 560
+        },
+        "sourceText": "減 $5.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "上水(太平)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "76",
+        "direction": "攸壆路簡約公屋 (南)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "上水(太平)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "76A",
+        "direction": "古洞北",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "上水(太平)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "77",
+        "direction": "鳳凰嶺邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "上水(太平)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "77",
+        "direction": "上水(太平)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 580
+        },
+        "sourceText": "減 $5.8"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "上水(太平)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "78B",
+        "direction": "皇后山",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "上水(太平)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "78K",
+        "direction": "沙頭角",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "上水轉車站 - 上水總站 (ND905)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "上水(太平)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "78S",
+        "direction": "沙頭角",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "上水(太平)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "79K",
+        "direction": "打鼓嶺 (蓮塘口岸)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "上水轉車站 - 上水總站 (ND900)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "上水(太平)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "273",
+        "direction": "粉嶺(華明)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "上水(太平)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "273A",
+        "direction": "彩石邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "太平總站-北區醫院 (ND926)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 510
+        },
+        "sourceText": "減 $5.1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "上水(太平)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "273A",
+        "direction": "華明",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "上水轉車站 - 上水站 (ND106)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 510
+        },
+        "sourceText": "減 $5.1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "上水(太平)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "273B",
+        "direction": "上水(清河)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 430
+        },
+        "sourceText": "減 $4.3"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "上水(太平)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "273B",
+        "direction": "上水站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 430
+        },
+        "sourceText": "減 $4.3"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "上水(太平)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "273D",
+        "direction": "上水",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 510
+        },
+        "sourceText": "減 $5.1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "上水(太平)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "273D",
+        "direction": "華明",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 510
+        },
+        "sourceText": "減 $5.1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "上水(太平)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "276",
+        "direction": "上水",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "天耀邨耀盛樓 (TN571)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1050
+        },
+        "sourceText": "減 $10.5"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "上水(太平)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "276C",
+        "direction": "粉嶺(祥華)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "天水圍站總站 (TN910)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1050
+        },
+        "sourceText": "減 $10.5"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "上水(太平)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "276P",
+        "direction": "上水",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "天祐苑 (TN593)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1050
+        },
+        "sourceText": "減 $10.5"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "上水(太平)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A30",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1050
+        },
+        "sourceText": "減 $10.5"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "上水(太平)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A31",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1050
+        },
+        "sourceText": "減 $10.5"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "上水(太平)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A32",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1050
+        },
+        "sourceText": "減 $10.5"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "上水(太平)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A33",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1050
+        },
+        "sourceText": "減 $10.5"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "上水(太平)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A33X",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1050
+        },
+        "sourceText": "減 $10.5"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "上水(太平)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A34",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1050
+        },
+        "sourceText": "減 $10.5"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "上水(太平)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A36",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1050
+        },
+        "sourceText": "減 $10.5"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "上水(太平)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A37",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1050
+        },
+        "sourceText": "減 $10.5"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "上水(太平)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A38",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1050
+        },
+        "sourceText": "減 $10.5"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "上水(太平)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A41",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1050
+        },
+        "sourceText": "減 $10.5"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "上水(太平)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A41P",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1050
+        },
+        "sourceText": "減 $10.5"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "上水(太平)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A42",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1050
+        },
+        "sourceText": "減 $10.5"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "上水(太平)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A43",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1050
+        },
+        "sourceText": "減 $10.5"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "上水(太平)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A43P",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1050
+        },
+        "sourceText": "減 $10.5"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "上水(太平)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A46",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1050
+        },
+        "sourceText": "減 $10.5"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "上水(太平)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A47X",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1050
+        },
+        "sourceText": "減 $10.5"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "上水(太平)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "B1",
+        "direction": "落馬洲站 • 福田口岸",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "天耀邨耀盛樓 (TN570)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1050
+        },
+        "sourceText": "減 $10.5"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "上水(太平)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "B11",
+        "direction": "皇崗口岸",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "天澤邨 (TN227a)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1050
+        },
+        "sourceText": "減 $10.5"
+      },
+      "conditions": "適用於第一程繳付全費之乘客\nFor passengers paying full fare on first leg"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "276A",
+        "direction": "上水(太平)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "W3",
+        "direction": "高鐵(西九龍站)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "上水轉車站 - 上水總站(A1)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1050
+        },
+        "sourceText": "減 $10.5"
+      },
+      "conditions": null
+    }
+  ],
+  "sources": [
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/scheme_shortdistance.html",
+      "conditions": "為提升社區內的交通連繫，九巴推出「區域性短途分段收費計劃」。當乘客選搭計劃涵蓋的巴士路線，上車時先以八達通卡或「e度嘟」電子支付系統繳付全程車資，然後下車後到指定一站式感應器，拍八達通、信用卡或流動裝置，或掃瞄二維碼，即可獲退回部份車資，享受短途分段優惠。"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.kmb.hk/storage/en.scheme_shortdistance.html",
+      "conditions": "To strengthen the intra-district transportation network, KMB has launched the \"Regional Short-haul Two-way Section Fare Scheme\". When passengers get a ride on designated routes under the scheme, they must pay the full fare first when they are on board using an Octopus card or e-payment system. By tapping the Octopus card, a contactless credit card, or a mobile device, or by scanning the QR code on designated one-stop validators at the bus stops after alighting, passengers can automatically receive the fare difference return and enjoy the short-journey section discount."
+    }
+  ]
+}

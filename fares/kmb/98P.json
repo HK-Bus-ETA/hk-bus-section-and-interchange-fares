@@ -1,0 +1,5211 @@
+{
+  "schemaVersion": 1,
+  "retrievedAt": "2026-12-18T07:23:00+00:00",
+  "route": {
+    "operator": "kmb",
+    "id": "98P",
+    "number": "98P"
+  },
+  "sectionFares": [
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/scheme_shortdistance.html",
+      "kind": "twoWaySectionFare",
+      "fareCents": 580,
+      "description": "康盛花園 至 寶康公園",
+      "from": null,
+      "to": null,
+      "dayDescription": null,
+      "conditions": "# 上述分段收費不可與巴士轉乘優惠同時使用\n*乘客需要在落車前到車頭的八達通機拍卡確認",
+      "sourceFareText": "$5.8"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.kmb.hk/storage/en.scheme_shortdistance.html",
+      "kind": "twoWaySectionFare",
+      "fareCents": 580,
+      "description": "From Hong Sing Garden to Po Hong Park",
+      "from": null,
+      "to": null,
+      "dayDescription": null,
+      "conditions": "# The above fare concession cannot be used with the bus-bus-interchange discount at the same time\n*Passengers are required to tap the Octopus card or e-payment system again on the onboard validator before alighting to enjoy the sectional fare discount.",
+      "sourceFareText": "$5.8"
+    }
+  ],
+  "interchanges": [
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "1",
+        "direction": "尖沙咀碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀轉車站 - 中間道 (YT562)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "1A",
+        "direction": "尖沙咀碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀轉車站 - 中間道 (YT562)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "2",
+        "direction": "尖沙咀碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀轉車站 - 中間道 (YT562)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "3X",
+        "direction": "中港碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀轉車站 - 中間道 (YT564)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "6",
+        "direction": "尖沙咀碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀轉車站 - 中間道 (YT562)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "6R",
+        "direction": "美孚(美荔道)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 200
+        },
+        "sourceText": "減 $2.0"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "6R",
+        "direction": "昂船洲軍營",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 200
+        },
+        "sourceText": "減 $2.0"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "7",
+        "direction": "尖沙咀碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀轉車站 - 中間道 (YT562)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "9",
+        "direction": "尖沙咀東(麼地道)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀轉車站 - 中間道 (YT562)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "11X",
+        "direction": "紅磡站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "啟隧轉車站-啟福道 (KT590)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "13X",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "啟隧轉車站 - 宏展街 (KT596)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "14X",
+        "direction": "尖沙咀",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "啟隧轉車站-啟福道 (KT590)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "15X",
+        "direction": "紅磡站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "啟隧轉車站-啟福道 (KT590)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "26",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀轉車站 - 中間道 (YT563)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "28",
+        "direction": "尖沙咀碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "啟隧轉車站 - 宏展街 (KT596)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "35A",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀轉車站 - 中間道 (YT563)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "35X",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀轉車站 - 中間道 (YT563)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "36X",
+        "direction": "尖沙咀東(麼地道)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀轉車站 - 中間道 (YT564)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "41A",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀轉車站 - 中間道 (YT563)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "46R",
+        "direction": "大圍站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 200
+        },
+        "sourceText": "減 $2.0"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "46R",
+        "direction": "昂船洲軍營",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 200
+        },
+        "sourceText": "減 $2.0"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "49",
+        "direction": "青富苑",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "啟隧轉車站-啟福道 (KT590)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1130
+        },
+        "sourceText": "減 $11.3"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "81C",
+        "direction": "尖沙咀東(麼地道)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀轉車站 - 中間道 (YT563)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "87C",
+        "direction": "紅磡站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "87D",
+        "direction": "紅磡站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀轉車站 - 中間道 (YT563)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "91M",
+        "direction": "寶林",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "重華路 東港城 (TK234)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "91M",
+        "direction": "鑽石山站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "重華路 東港城 (TK232)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "91P",
+        "direction": "香港科技大學",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "重華路 東港城 (TK234)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "91P",
+        "direction": "坪石 / 彩虹站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "重華路 東港城 (TK232)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "91S",
+        "direction": "觀塘",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 90,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 710
+        },
+        "sourceText": "減 $7.1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "93P",
+        "direction": "旺角(柏景灣)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1020
+        },
+        "sourceText": "減 $10.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "98",
+        "direction": "牛頭角站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道轉車站 (LT301)",
+      "timeLimitMinutes": 90,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 820
+        },
+        "sourceText": "減 $8.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "98A",
+        "direction": "牛頭角站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 90,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 710
+        },
+        "sourceText": "減 $7.1"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "98D",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道轉車站 (LT302)",
+      "timeLimitMinutes": 90,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1130
+        },
+        "sourceText": "減 $11.3"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "98S",
+        "direction": "美孚",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道轉車站 (LT301)",
+      "timeLimitMinutes": 90,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1130
+        },
+        "sourceText": "減 $11.3"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "108",
+        "direction": "寶馬山",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "紅隧轉車站 (HH503)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 980
+        },
+        "sourceText": "減 $9.8"
+      },
+      "conditions": "適用第二程於九龍登車之乘客\nFor passenger boarding the second leg at Kowloon"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "203C",
+        "direction": "尖沙咀東(麼地道)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "203S",
+        "direction": "尖沙咀東(麼地道)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀轉車站 - 中間道 (YT561)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "208",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀轉車站 - 中間道 (YT563)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "213E",
+        "direction": "安達臣",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 830
+        },
+        "sourceText": "減 $8.3"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "213E",
+        "direction": "九龍站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 830
+        },
+        "sourceText": "減 $8.3"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "213M",
+        "direction": "安泰",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 90,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "213S",
+        "direction": "安達",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "寶達邨轉車站 (KT191)",
+      "timeLimitMinutes": 90,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "213X",
+        "direction": "尖沙咀",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "啟隧轉車站 - 宏展街 (KT596)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "215P",
+        "direction": "九龍站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "啟隧轉車站-啟福道 (KT590)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "215X",
+        "direction": "九龍站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "啟隧轉車站-啟福道 (KT590)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "219X",
+        "direction": "尖沙咀",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "啟隧轉車站-啟福道 (KT590)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "224X",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "啟隧轉車站 - 宏展街 (KT596)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "230X",
+        "direction": "黃埔花園",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀轉車站 - 中間道 (YT564)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "234P",
+        "direction": "尖沙咀碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀轉車站 - 中間道 (YT561)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "234X",
+        "direction": "尖沙咀東(麼地道)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀轉車站 - 中間道 (YT561)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "261B",
+        "direction": "九龍站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀轉車站 - 中間道 (YT564)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "268B",
+        "direction": "紅磡(紅鸞道)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀轉車站 - 中間道 (YT563)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "270A",
+        "direction": "尖沙咀東(麼地道)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀轉車站 - 中間道 (YT563)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "270C",
+        "direction": "尖沙咀東(麼地道)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀轉車站 - 中間道 (YT563)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "271",
+        "direction": "高鐵(西九龍站)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀轉車站 - 中間道 (YT561)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "271B",
+        "direction": "高鐵(西九龍站)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀轉車站 - 中間道 (YT561)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "271P",
+        "direction": "尖沙咀(廣東道)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀德成街 (YT555)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "280X",
+        "direction": "尖沙咀東(麼地道)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀轉車站 - 中間道 (YT563)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "281A",
+        "direction": "九龍站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀轉車站 - 中間道 (YT561)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "281B",
+        "direction": "尖沙咀東(麼地道)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀轉車站 - 中間道 (YT563)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "281X",
+        "direction": "尖沙咀東(麼地道)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀轉車站 - 中間道 (YT563)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "291P",
+        "direction": "旺角",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "296A",
+        "direction": "牛頭角站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道轉車站 (LT301)",
+      "timeLimitMinutes": 90,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 580
+        },
+        "sourceText": "減 $5.8"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "296C",
+        "direction": "長沙灣(海盈邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道轉車站 (LT301)",
+      "timeLimitMinutes": 90,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 820
+        },
+        "sourceText": "減 $8.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "296D",
+        "direction": "九龍站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "啟隧轉車站-啟福道 (KT590)",
+      "timeLimitMinutes": 90,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1080
+        },
+        "sourceText": "減 $10.8"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "296M",
+        "direction": "康盛花園",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "寶林邨寶儉樓 (TK140)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "296M",
+        "direction": "坑口站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "茵怡花園 (TK476)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "296P",
+        "direction": "荔枝角站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道轉車站 (LT301)",
+      "timeLimitMinutes": 90,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 960
+        },
+        "sourceText": "減 $9.6"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "297",
+        "direction": "紅磡(紅鸞道)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道轉車站 (LT302)",
+      "timeLimitMinutes": 90,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1130
+        },
+        "sourceText": "減 $11.3"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "297P",
+        "direction": "紅磡(紅鸞道)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道轉車站 (LT302)",
+      "timeLimitMinutes": 90,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1130
+        },
+        "sourceText": "減 $11.3"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "298",
+        "direction": "坑口站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "298",
+        "direction": "百勝角",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "298E",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "坑口(北)(將軍澳醫院) (TK952)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "298E",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "坑口(北)(將軍澳醫院) (TK952)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "298F",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "298F",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "690",
+        "direction": "中環(交易廣場)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道轉車站 (LT300)",
+      "timeLimitMinutes": 90,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1130
+        },
+        "sourceText": "減 $11.3"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "690P",
+        "direction": "中環(交易廣場)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "將軍澳隧道轉車站 (LT300)",
+      "timeLimitMinutes": 90,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1130
+        },
+        "sourceText": "減 $11.3"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A30",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1130
+        },
+        "sourceText": "減 $11.3"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A31",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1130
+        },
+        "sourceText": "減 $11.3"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A32",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1130
+        },
+        "sourceText": "減 $11.3"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A33",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1130
+        },
+        "sourceText": "減 $11.3"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A33X",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1130
+        },
+        "sourceText": "減 $11.3"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A34",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1130
+        },
+        "sourceText": "減 $11.3"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A36",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1130
+        },
+        "sourceText": "減 $11.3"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A37",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1130
+        },
+        "sourceText": "減 $11.3"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A38",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1130
+        },
+        "sourceText": "減 $11.3"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A41",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1130
+        },
+        "sourceText": "減 $11.3"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A41P",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1130
+        },
+        "sourceText": "減 $11.3"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A42",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1130
+        },
+        "sourceText": "減 $11.3"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A43",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1130
+        },
+        "sourceText": "減 $11.3"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A43P",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1130
+        },
+        "sourceText": "減 $11.3"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A46",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1130
+        },
+        "sourceText": "減 $11.3"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A47X",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1130
+        },
+        "sourceText": "減 $11.3"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "W2",
+        "direction": "高鐵(西九龍站)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "啟隧轉車站-啟福道 (KT590)",
+      "timeLimitMinutes": 60,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 640
+        },
+        "sourceText": "減 $6.4"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "尖沙咀東",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "X6C",
+        "direction": "美孚",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 780
+        },
+        "sourceText": "減 $7.8"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "1",
+        "direction": "竹園邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀轉車站 - 中間道 (YT102)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "1A",
+        "direction": "中秀茂坪",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀轉車站 - 中間道 (YT102)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "2",
+        "direction": "長沙灣(蘇屋邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀轉車站 - 中間道 (YT102)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "3X",
+        "direction": "慈雲山(北)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀轉車站 - 中間道 (YT102)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "6",
+        "direction": "荔枝角",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀轉車站 - 中間道 (YT102)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "6R",
+        "direction": "美孚(美荔道)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 200
+        },
+        "sourceText": "減 $2.0"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "6R",
+        "direction": "昂船洲軍營",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 200
+        },
+        "sourceText": "減 $2.0"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "7",
+        "direction": "樂富",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀轉車站 - 中間道 (YT102)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "9",
+        "direction": "彩福",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀轉車站 - 中間道 (YT102)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "13X",
+        "direction": "寶達",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "啟隧轉車站 - 啟成街 (KT105)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "14X",
+        "direction": "油塘(崇德圍)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "啟隧轉車站-啟福道 (KT100)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "35A",
+        "direction": "葵涌(安蔭邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀轉車站 - 中間道 (YT101)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "35X",
+        "direction": "葵涌(安蔭邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀轉車站 - 中間道 (YT101)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "36X",
+        "direction": "梨木樹",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀轉車站 - 中間道 (YT101)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "41A",
+        "direction": "青衣(長安邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀轉車站 - 中間道 (YT101)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "46R",
+        "direction": "大圍站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 200
+        },
+        "sourceText": "減 $2.0"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "46R",
+        "direction": "昂船洲軍營",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 200
+        },
+        "sourceText": "減 $2.0"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "49",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "啟隧轉車站-啟福道 (KT100)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1130
+        },
+        "sourceText": "減 $11.3"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "81C",
+        "direction": "耀安",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀轉車站 - 海防道 (YT105)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "87C",
+        "direction": "錦英苑",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "87D",
+        "direction": "錦英苑",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀轉車站 - 海防道 (YT105)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "87E",
+        "direction": "泥涌",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀轉車站 - 海防道 (YT105)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "91M",
+        "direction": "寶林",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "重華路 東港城 (TK234)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "91M",
+        "direction": "鑽石山站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "重華路 東港城 (TK232)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "91P",
+        "direction": "香港科技大學",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "重華路 東港城 (TK234)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "91P",
+        "direction": "坪石 / 彩虹站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "重華路 東港城 (TK232)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "93P",
+        "direction": "寶林",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "98D",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "啟隧轉車站-啟福道 (KT100)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "203C",
+        "direction": "深水埗(大坑東)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀轉車站 - 中間道 (YT102)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "208",
+        "direction": "廣播道",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀轉車站 - 中間道 (YT102)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "213E",
+        "direction": "安達臣",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "213E",
+        "direction": "九龍站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "213M",
+        "direction": "安泰",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "寶達邨轉車站 (KT191)",
+      "timeLimitMinutes": 90,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "213S",
+        "direction": "安達",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "寶達邨轉車站 (KT191)",
+      "timeLimitMinutes": 90,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "213X",
+        "direction": "安泰(南)(恆泰樓)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "啟隧轉車站 - 啟成街 (KT105)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "215X",
+        "direction": "藍田(廣田邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "啟隧轉車站-啟福道 (KT100)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "219X",
+        "direction": "麗港城",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "啟隧轉車站-啟福道 (KT100)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "224X",
+        "direction": "啟業",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "啟隧轉車站 - 啟成街 (KT105)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "234X",
+        "direction": "荃灣(灣景花園)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀轉車站 - 中間道 (YT101)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "242X",
+        "direction": "青衣(長亨邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀轉車站 - 中間道 (YT101)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "260X",
+        "direction": "屯門(寶田邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀轉車站 - 中間道 (YT102)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "268B",
+        "direction": "朗屏站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀轉車站 - 中間道 (YT102)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "269B",
+        "direction": "天水圍市中心",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "九龍清真寺 (YT109)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "270A",
+        "direction": "上水",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "九龍清真寺 (YT107)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "270C",
+        "direction": "粉嶺(聯和墟)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "九龍清真寺 (YT107)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "271",
+        "direction": "大埔(富亨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "九龍清真寺 (YT109)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "271A",
+        "direction": "富蝶總站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1130
+        },
+        "sourceText": "減 $11.3"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "271B",
+        "direction": "大埔(富亨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "九龍清真寺 (YT109)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "271X",
+        "direction": "大埔(富亨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "九龍清真寺 (YT109)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "280X",
+        "direction": "穗禾苑",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀轉車站 - 海防道 (YT105)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "281A",
+        "direction": "廣源",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀轉車站 - 海防道 (YT105)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "281E",
+        "direction": "廣源",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀轉車站 - 海防道 (YT105)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "287D",
+        "direction": "錦英苑",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "尖沙咀轉車站 - 海防道 (YT105)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "291P",
+        "direction": "旺角",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "296D",
+        "direction": "尚德",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "啟隧轉車站-啟福道 (KT100)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "296M",
+        "direction": "康盛花園",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "寶林邨寶儉樓 (TK140)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "296M",
+        "direction": "坑口站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "茵怡花園 (TK476)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "298",
+        "direction": "坑口站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "298",
+        "direction": "百勝角",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "298E",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "坑口(北)(將軍澳醫院) (TK952)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "298E",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "坑口(北)(將軍澳醫院) (TK952)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "298F",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "298F",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A30",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1130
+        },
+        "sourceText": "減 $11.3"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A31",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1130
+        },
+        "sourceText": "減 $11.3"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A32",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1130
+        },
+        "sourceText": "減 $11.3"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A33",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1130
+        },
+        "sourceText": "減 $11.3"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A33X",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1130
+        },
+        "sourceText": "減 $11.3"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A34",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1130
+        },
+        "sourceText": "減 $11.3"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A36",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1130
+        },
+        "sourceText": "減 $11.3"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A37",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1130
+        },
+        "sourceText": "減 $11.3"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A38",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1130
+        },
+        "sourceText": "減 $11.3"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A41",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1130
+        },
+        "sourceText": "減 $11.3"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A41P",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1130
+        },
+        "sourceText": "減 $11.3"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A42",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1130
+        },
+        "sourceText": "減 $11.3"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A43",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1130
+        },
+        "sourceText": "減 $11.3"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A43P",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1130
+        },
+        "sourceText": "減 $11.3"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A46",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1130
+        },
+        "sourceText": "減 $11.3"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "A47X",
+        "direction": "機場(地面運輸中心)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 3,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1130
+        },
+        "sourceText": "減 $11.3"
+      },
+      "conditions": "<a href='javascript:void(0);' class='detailtips' data-title='轉乘優惠只適用於第一程於荃灣或以後登車之乘客'>詳細</a>"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "W2",
+        "direction": "觀塘",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "啟隧轉車站-啟福道 (KT100)",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeB1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "98P",
+        "direction": "坑口(北)(將軍澳醫院)",
+        "sourceDirectionCode": "B1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "X6C",
+        "direction": "啟德醫院",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 780
+        },
+        "sourceText": "減 $7.8"
+      },
+      "conditions": null
+    }
+  ],
+  "sources": [
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/scheme_shortdistance.html",
+      "conditions": "為提升社區內的交通連繫，九巴推出「區域性短途分段收費計劃」。當乘客選搭計劃涵蓋的巴士路線，上車時先以八達通卡或「e度嘟」電子支付系統繳付全程車資，然後下車後到指定一站式感應器，拍八達通、信用卡或流動裝置，或掃瞄二維碼，即可獲退回部份車資，享受短途分段優惠。"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.kmb.hk/storage/en.scheme_shortdistance.html",
+      "conditions": "To strengthen the intra-district transportation network, KMB has launched the \"Regional Short-haul Two-way Section Fare Scheme\". When passengers get a ride on designated routes under the scheme, they must pay the full fare first when they are on board using an Octopus card or e-payment system. By tapping the Octopus card, a contactless credit card, or a mobile device, or by scanning the QR code on designated one-stop validators at the bus stops after alighting, passengers can automatically receive the fare difference return and enjoy the short-journey section discount."
+    }
+  ]
+}

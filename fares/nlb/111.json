@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "retrievedAt": "2026-12-18T07:23:00+00:00",
+  "route": {
+    "operator": "nlb",
+    "id": "111",
+    "number": "B6S"
+  },
+  "sectionFares": [
+    {
+      "language": "en",
+      "sourceUrl": "https://www.nlb.com.hk/route/111/fare-table",
+      "kind": "publishedStopPairFare",
+      "fareCents": 530,
+      "description": null,
+      "from": "Mun Tung Estate",
+      "to": "Tung Chung Station",
+      "dayDescription": null,
+      "conditions": null,
+      "sourceFareText": "$5.3"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.nlb.com.hk/route/111/fare-table",
+      "kind": "publishedStopPairFare",
+      "fareCents": 980,
+      "description": null,
+      "from": "Mun Tung Estate",
+      "to": "HZMB Hong Kong Port",
+      "dayDescription": null,
+      "conditions": null,
+      "sourceFareText": "$9.8"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.nlb.com.hk/route/111/fare-table",
+      "kind": "publishedStopPairFare",
+      "fareCents": 980,
+      "description": null,
+      "from": "Tung Chung Station",
+      "to": "HZMB Hong Kong Port",
+      "dayDescription": null,
+      "conditions": null,
+      "sourceFareText": "$9.8"
+    }
+  ],
+  "interchanges": [],
+  "sources": [
+    {
+      "language": "en",
+      "sourceUrl": "https://www.nlb.com.hk/en/route/111"
+    },
+    {
+      "language": null,
+      "sourceUrl": "https://www.nlb.com.hk/route/111/fare-table",
+      "parsedFareRows": 3
+    }
+  ]
+}
