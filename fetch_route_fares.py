@@ -447,7 +447,42 @@ def citybus_source_urls(route):
     )
 
 
-def citybus_section_fares(route, fare_url, fare_data):
+def citybus_stop_pair(description):
+    origin, _, destination = map(str.strip, description.rpartition(">"))
+    return (origin, destination) if origin and destination else None
+
+
+def fare_direction_key(name):
+    return "".join(char for char in name.lower() if char.isalnum())
+
+
+def has_ordered_stop_pair(stop_ids, stop_list, language, pair):
+    origin, destination = map(fare_direction_key, pair)
+    if not origin or not destination or origin == destination:
+        return False
+    boarded = False
+    for stop_id in stop_ids:
+        name = stop_list.get(stop_id, {}).get("name", {}).get(language, "")
+        aliases = {fare_direction_key(part) for part in (name, *re.split(r"[,，]", name))}
+        if boarded and destination in aliases:
+            return True
+        boarded = boarded or origin in aliases
+    return False
+
+
+def citybus_fare_destinations(pairs, variants, stop_list):
+    matches = [
+        variant for variant in variants
+        if any(has_ordered_stop_pair(variant["stops"]["ctb"], stop_list, language, pair)
+               for language, pair in pairs.items() if pair is not None)
+    ]
+    bounds = {variant["bound"].get("ctb") for variant in matches}
+    if len(bounds) != 1 or None in bounds:
+        return []
+    return [variant["dest"] for variant in matches]
+
+
+def citybus_section_fares(route, fare_url, fare_data, variants=(), stop_list=None):
     sections = []
     for row in fare_data[route]:
         if str(row["two_way"]).lower() != "true":
@@ -462,25 +497,32 @@ def citybus_section_fares(route, fare_url, fare_data):
             r"\s*#?\d*", label, re.I
         ) for label in labels.values()):
             readers.append("designatedStop")
+        pairs = {language: citybus_stop_pair(label) for language, label in labels.items()}
+        destinations = citybus_fare_destinations(pairs, variants, stop_list or {})
         for language, description in labels.items():
             tap_again = {"readers": readers, "sourceUrl": CITYBUS_TAP_AGAIN_INFO}
-            origin, separator, destination = map(str.strip, description.rpartition(">"))
-            has_stop_pair = bool(separator and origin and destination)
-            if language == "zh" and has_stop_pair:
-                description = f"{origin}至{destination}"
-            has_validator_location = has_stop_pair and "designatedStop" in readers
-            if has_validator_location:
+            pair = pairs[language]
+            if language == "zh" and pair:
+                description = "至".join(pair)
+            origin = destination = None
+            if pair and "designatedStop" in readers:
+                origin, destination = pair
                 tap_again["locations"] = [destination]
-            sections.append(section(
-                language, fare_url, dollar_cents(row["fare"]), description,
-                origin=origin if has_validator_location else None,
-                destination=destination if has_validator_location else None,
-                source_fare_text=row["fare"], tap_again=tap_again,
-            ))
+            # The app already recognizes the destination heading used by KMB notices.
+            names = dict.fromkeys(dest[language] for dest in destinations)
+            for name in names or (None,):
+                conditions = None
+                if name:
+                    conditions = f"{route}往{name}" if language == "zh" else f"Route {route} to {name}"
+                sections.append(section(
+                    language, fare_url, dollar_cents(row["fare"]), description,
+                    origin=origin, destination=destination, conditions=conditions,
+                    source_fare_text=row["fare"], tap_again=tap_again,
+                ))
     return sections
 
 
-def citybus_route(route, allow_unavailable=False, fetched=None):
+def citybus_route(route, allow_unavailable=False, fetched=None, variants=(), stop_list=None):
     fare_url, en_url, zh_url = citybus_source_urls(route)
     sources = []
 
@@ -498,7 +540,8 @@ def citybus_route(route, allow_unavailable=False, fetched=None):
             return None
 
     fare_data = read_source(fare_url)
-    sections = citybus_section_fares(route, fare_url, fare_data) if fare_data is not None else []
+    sections = citybus_section_fares(route, fare_url, fare_data, variants, stop_list) \
+        if fare_data is not None else []
 
     transfers = []
     for language, url in (("en", en_url), ("zh", zh_url)):
@@ -526,13 +569,27 @@ def citybus_route(route, allow_unavailable=False, fetched=None):
     return route, sections, transfers, terms + sources
 
 
-def citybus_documents(routes, allow_unavailable, results=None):
+def citybus_documents(routes, allow_unavailable, results=None, catalogue=None):
     urls = [url for route in routes for url in citybus_source_urls(route)]
     if results is None:
         results = fetch_citybus_sources(urls)
     elif results.keys() != set(urls):
         raise ValueError("Collected URLs do not match the complete Citybus route plan")
-    return {("ctb", route): citybus_route(route, allow_unavailable, results) for route in routes}
+    if catalogue is None:
+        try:
+            catalogue = fetch_route_catalogue()
+        except (ValueError, OSError, EOFError) as error:
+            print(f"::warning::Cannot match Citybus section fare directions: {error}", flush=True)
+            catalogue = {}
+    variants = {}
+    for variant in catalogue.get("routeList", {}).values():
+        if variant.get("stops", {}).get("ctb"):
+            variants.setdefault(variant["route"], []).append(variant)
+    stop_list = catalogue.get("stopList", {})
+    return {
+        ("ctb", route): citybus_route(route, allow_unavailable, results, variants.get(route, ()), stop_list)
+        for route in routes
+    }
 
 
 def nlb_sections(layout, url):
@@ -802,9 +859,14 @@ def write_document(output, operator, route_id, data, retrieved_at):
     print(path)
 
 
-def joint_catalogue():
-    catalogue = json.loads(gzip.decompress(fetch(HKBUSETA_ROUTES)))
-    routes = {row["route"] for row in catalogue["dataSheet"]["routeList"].values()
+def fetch_route_catalogue():
+    return json.loads(gzip.decompress(fetch(HKBUSETA_ROUTES)))["dataSheet"]
+
+
+def joint_catalogue(catalogue=None):
+    if catalogue is None:
+        catalogue = fetch_route_catalogue()
+    routes = {row["route"] for row in catalogue["routeList"].values()
               if row.get("kmbCtbJoint")}
     if not routes:
         raise ValueError("No joint KMB and Citybus routes found in the HKBusETA catalogue")
@@ -854,12 +916,14 @@ def main():
     joint = {route.upper() for route in args.joint}
     citybus_routes = {route.upper() for route in args.citybus}
     citybus_results = None
+    route_catalogue = None
     if args.citybus_batches:
         from citybus_full_export import load_results
 
         citybus_routes, joint, citybus_results = load_results(*args.citybus_batches)
     elif args.all:
-        joint.update(joint_catalogue())
+        route_catalogue = fetch_route_catalogue()
+        joint.update(joint_catalogue(route_catalogue))
         citybus_routes.update(item["route"] for item in fetch_json(CITYBUS_ROUTES)["data"])
     with ThreadPoolExecutor(max_workers=6) as pool, ThreadPoolExecutor(max_workers=1) as citybus_pool:
         jobs = {}
@@ -882,7 +946,7 @@ def main():
                 jobs["kmb", route] = pool.submit(kmb_route, route, sections, feeds, sources)
         if args.citybus or joint or args.all:
             citybus_job = citybus_pool.submit(
-                citybus_documents, sorted(citybus_routes | joint), args.all, citybus_results
+                citybus_documents, sorted(citybus_routes | joint), args.all, citybus_results, route_catalogue
             )
         if args.nlb or args.all:
             catalogue = {str(item["routeId"]): item for item in fetch_json(NLB_ROUTES)["routes"]}
