@@ -450,5 +450,21 @@
       "language": "zh",
       "sourceUrl": "https://www.citybus.com.hk/concession/tc/route/85A"
     }
-  ]
+  ],
+  "refresh": {
+    "status": "stale",
+    "attemptedAt": "2026-12-19T06:31:54+00:00",
+    "unavailableSources": [
+      {
+        "language": "en",
+        "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/85A",
+        "status": "unavailable"
+      },
+      {
+        "language": "zh",
+        "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/85A",
+        "status": "unavailable"
+      }
+    ]
+  }
 }
