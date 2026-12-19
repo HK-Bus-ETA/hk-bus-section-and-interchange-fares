@@ -464,10 +464,17 @@ def citybus_section_fares(route, fare_url, fare_data):
             readers.append("designatedStop")
         for language, description in labels.items():
             tap_again = {"readers": readers, "sourceUrl": CITYBUS_TAP_AGAIN_INFO}
-            if "designatedStop" in readers and ">" in description:
-                tap_again["locations"] = [description.rsplit(">", 1)[1].strip()]
+            origin, separator, destination = map(str.strip, description.rpartition(">"))
+            has_stop_pair = bool(separator and origin and destination)
+            if language == "zh" and has_stop_pair:
+                description = f"{origin}至{destination}"
+            has_validator_location = has_stop_pair and "designatedStop" in readers
+            if has_validator_location:
+                tap_again["locations"] = [destination]
             sections.append(section(
                 language, fare_url, dollar_cents(row["fare"]), description,
+                origin=origin if has_validator_location else None,
+                destination=destination if has_validator_location else None,
                 source_fare_text=row["fare"], tap_again=tap_again,
             ))
     return sections
