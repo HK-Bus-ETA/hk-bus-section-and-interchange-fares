@@ -1488,5 +1488,26 @@
       "language": "zh",
       "sourceUrl": "https://www.citybus.com.hk/concession/tc/route/12M"
     }
-  ]
+  ],
+  "refresh": {
+    "status": "stale",
+    "attemptedAt": "2026-12-20T23:24:19+00:00",
+    "unavailableSources": [
+      {
+        "language": null,
+        "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/12M.json",
+        "status": "unavailable"
+      },
+      {
+        "language": "en",
+        "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/12M",
+        "status": "unavailable"
+      },
+      {
+        "language": "zh",
+        "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/12M",
+        "status": "unavailable"
+      }
+    ]
+  }
 }
