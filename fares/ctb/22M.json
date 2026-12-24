@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-23T00:26:53+00:00",
+  "retrievedAt": "2026-12-24T00:14:59+00:00",
   "route": {
     "operator": "ctb",
     "id": "22M",
@@ -518,6 +518,68 @@
       },
       "secondLeg": {
         "operator": "ctb",
+        "routeNumber": "20A",
+        "direction": "West Kowloon Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tak Long Estate, Shing Kai Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 750,
+          "child": 380,
+          "senior": 380
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Not applicable to second trip passengers using front-part section fare"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/22M",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "22M",
+        "direction": "To Kwa Wan",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "20A",
+        "direction": "Kai Tak Cruise Terminal",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "Tak Long Estate, Shing Kai Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 640,
+          "child": 320,
+          "senior": 320
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to second trip passengers using front-part section fare"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/22M",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "22M",
+        "direction": "To Kwa Wan",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
         "routeNumber": "55",
         "direction": "Tuen Mun (Ching Tin Estate)",
         "sourceDirectionCode": null,
@@ -1003,6 +1065,33 @@
         "sourceText": "L2"
       },
       "conditions": null
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/22M",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "20A",
+        "direction": "West Kowloon Station",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "22M",
+        "direction": "Kai Tak Cruise Terminal",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "Tak Long Estate, Shing Kai Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "Applicable to second trip passengers boarding at Shing Kai Road (towards Cruise Terminal)"
     },
     {
       "language": "en",
@@ -2302,6 +2391,68 @@
       },
       "secondLeg": {
         "operator": "ctb",
+        "routeNumber": "20A",
+        "direction": "西九龍站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "德朗邨, 承啟道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 750,
+          "child": 380,
+          "senior": 380
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "不適用於次程使用前段分段分段收費之乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/22M",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "22M",
+        "direction": "土瓜灣",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "20A",
+        "direction": "啟德郵輪碼頭",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "德朗邨, 承啟道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 640,
+          "child": 320,
+          "senior": 320
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於次程使用前段分段分段收費之乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/22M",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "22M",
+        "direction": "土瓜灣",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
         "routeNumber": "55",
         "direction": "屯門(菁田邨)",
         "sourceDirectionCode": null,
@@ -2787,6 +2938,33 @@
         "sourceText": "L2"
       },
       "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/22M",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "20A",
+        "direction": "西九龍站",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "22M",
+        "direction": "啟德郵輪碼頭",
+        "sourceDirectionCode": "B",
+        "description": null
+      },
+      "location": "德朗邨, 承啟道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {},
+        "sourceText": "L2"
+      },
+      "conditions": "只適用於次程於承啟道(往郵輪碼頭方向)之乘客"
     },
     {
       "language": "zh",

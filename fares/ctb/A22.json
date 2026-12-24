@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-23T00:26:53+00:00",
+  "retrievedAt": "2026-12-24T00:14:59+00:00",
   "route": {
     "operator": "ctb",
     "id": "A22",
@@ -3743,6 +3743,37 @@
         "sourceText": "TF"
       },
       "conditions": "Discount only applicable to passengers boarding at bus stops before Kai Tak Tunnel on first journey"
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/A22",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "Hoi Tat Estate",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A22",
+        "direction": "Airport",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "Austin Station, Jordan Road",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4400,
+          "child": 2200,
+          "senior": 2200
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "Applicable to passengers boarding at bus stops on Tseung Kwan O on first journey."
     },
     {
       "language": "en",
@@ -7672,6 +7703,37 @@
         "sourceText": "TF"
       },
       "conditions": "只適用於首程在啓德隧道之前各站登車的乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/A22",
+      "firstLeg": {
+        "operator": "ctb",
+        "routeNumber": "795",
+        "direction": "海達邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "secondLeg": {
+        "operator": "ctb",
+        "routeNumber": "A22",
+        "direction": "機場",
+        "sourceDirectionCode": "F",
+        "description": null
+      },
+      "location": "柯士甸站, 佐敦道",
+      "timeLimitMinutes": 120,
+      "maxTransfers": null,
+      "discount": {
+        "kind": "combinedFare",
+        "amountsCents": {
+          "adult": 4400,
+          "child": 2200,
+          "senior": 2200
+        },
+        "sourceText": "TF"
+      },
+      "conditions": "只適用於首程在將軍澳各站登車的乘客"
     },
     {
       "language": "zh",
