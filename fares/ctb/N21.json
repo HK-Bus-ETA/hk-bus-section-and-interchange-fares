@@ -258,5 +258,26 @@
       "language": "zh",
       "sourceUrl": "https://www.citybus.com.hk/concession/tc/route/N21"
     }
-  ]
+  ],
+  "refresh": {
+    "status": "stale",
+    "attemptedAt": "2026-12-25T00:11:48+00:00",
+    "unavailableSources": [
+      {
+        "language": null,
+        "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/N21.json",
+        "status": "unavailable"
+      },
+      {
+        "language": "en",
+        "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/N21",
+        "status": "unavailable"
+      },
+      {
+        "language": "zh",
+        "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/N21",
+        "status": "unavailable"
+      }
+    ]
+  }
 }
