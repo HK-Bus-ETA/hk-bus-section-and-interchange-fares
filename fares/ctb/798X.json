@@ -7208,5 +7208,26 @@
       "language": "zh",
       "sourceUrl": "https://www.citybus.com.hk/concession/tc/route/798X"
     }
-  ]
+  ],
+  "refresh": {
+    "status": "stale",
+    "attemptedAt": "2026-12-27T23:47:51+00:00",
+    "unavailableSources": [
+      {
+        "language": null,
+        "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/798X.json",
+        "status": "unavailable"
+      },
+      {
+        "language": "en",
+        "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/798X",
+        "status": "unavailable"
+      },
+      {
+        "language": "zh",
+        "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/798X",
+        "status": "unavailable"
+      }
+    ]
+  }
 }
