@@ -1,12 +1,49 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-29T03:04:39+00:00",
+  "retrievedAt": "2026-12-30T01:28:20+00:00",
   "route": {
     "operator": "ctb",
     "id": "B14",
     "number": "B14"
   },
-  "sectionFares": [],
+  "sectionFares": [
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/B14.json",
+      "kind": "twoWaySectionFare",
+      "fareCents": 1350,
+      "description": "Huanggang Port > Tai Lam Tunnel Bus-Bus Interchange",
+      "from": null,
+      "to": null,
+      "dayDescription": null,
+      "conditions": "Route B14 to Kai Tak Olympic Avenue (via Sung Wong Toi Station)",
+      "sourceFareText": "13.5",
+      "tapAgain": {
+        "readers": [
+          "onboard"
+        ],
+        "sourceUrl": "https://www.citybus.com.hk/en/uploadedPressRelease/22170_20260311_ENG.pdf"
+      }
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/B14.json",
+      "kind": "twoWaySectionFare",
+      "fareCents": 1350,
+      "description": "皇崗口岸至大欖隧道巴士轉乘站",
+      "from": null,
+      "to": null,
+      "dayDescription": null,
+      "conditions": "B14往啟德世運道 (經 宋皇臺站)",
+      "sourceFareText": "13.5",
+      "tapAgain": {
+        "readers": [
+          "onboard"
+        ],
+        "sourceUrl": "https://www.citybus.com.hk/en/uploadedPressRelease/22170_20260311_ENG.pdf"
+      }
+    }
+  ],
   "interchanges": [
     {
       "language": "en",

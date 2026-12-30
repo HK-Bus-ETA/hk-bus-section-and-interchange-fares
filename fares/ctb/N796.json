@@ -1,12 +1,49 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-29T03:04:39+00:00",
+  "retrievedAt": "2026-12-30T01:28:20+00:00",
   "route": {
     "operator": "ctb",
     "id": "N796",
     "number": "N796"
   },
-  "sectionFares": [],
+  "sectionFares": [
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/N796.json",
+      "kind": "twoWaySectionFare",
+      "fareCents": 1090,
+      "description": "Peninsula Hotel, Nathan Road > Grand Plaza, Nathan Road",
+      "from": null,
+      "to": null,
+      "dayDescription": null,
+      "conditions": null,
+      "sourceFareText": "10.9",
+      "tapAgain": {
+        "readers": [
+          "onboard"
+        ],
+        "sourceUrl": "https://www.citybus.com.hk/en/uploadedPressRelease/22170_20260311_ENG.pdf"
+      }
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/N796.json",
+      "kind": "twoWaySectionFare",
+      "fareCents": 1090,
+      "description": "半島酒店, 彌敦道至雅蘭中心, 彌敦道",
+      "from": null,
+      "to": null,
+      "dayDescription": null,
+      "conditions": null,
+      "sourceFareText": "10.9",
+      "tapAgain": {
+        "readers": [
+          "onboard"
+        ],
+        "sourceUrl": "https://www.citybus.com.hk/en/uploadedPressRelease/22170_20260311_ENG.pdf"
+      }
+    }
+  ],
   "interchanges": [
     {
       "language": "en",

@@ -1,12 +1,49 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-29T03:04:39+00:00",
+  "retrievedAt": "2026-12-30T01:28:20+00:00",
   "route": {
     "operator": "ctb",
     "id": "B15",
     "number": "B15"
   },
-  "sectionFares": [],
+  "sectionFares": [
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/B15.json",
+      "kind": "twoWaySectionFare",
+      "fareCents": 1630,
+      "description": "Huanggang Port > LR Lam Tei Stop, Castle Peak Road",
+      "from": null,
+      "to": null,
+      "dayDescription": null,
+      "conditions": "Route B15 to Tuen Mun Castle Peak Bay (via Hung Shui Kiu)",
+      "sourceFareText": "16.3",
+      "tapAgain": {
+        "readers": [
+          "onboard"
+        ],
+        "sourceUrl": "https://www.citybus.com.hk/en/uploadedPressRelease/22170_20260311_ENG.pdf"
+      }
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/B15.json",
+      "kind": "twoWaySectionFare",
+      "fareCents": 1630,
+      "description": "皇崗口岸至輕鐵藍地站, 青山公路",
+      "from": null,
+      "to": null,
+      "dayDescription": null,
+      "conditions": "B15往屯門青山灣 (經洪水橋)",
+      "sourceFareText": "16.3",
+      "tapAgain": {
+        "readers": [
+          "onboard"
+        ],
+        "sourceUrl": "https://www.citybus.com.hk/en/uploadedPressRelease/22170_20260311_ENG.pdf"
+      }
+    }
+  ],
   "interchanges": [
     {
       "language": "en",

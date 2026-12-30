@@ -1,12 +1,85 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-29T03:04:39+00:00",
+  "retrievedAt": "2026-12-30T01:28:20+00:00",
   "route": {
     "operator": "ctb",
     "id": "971",
     "number": "971"
   },
-  "sectionFares": [],
+  "sectionFares": [
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/971.json",
+      "kind": "twoWaySectionFare",
+      "fareCents": 770,
+      "description": "Shek Pai Wan > Water Street",
+      "from": null,
+      "to": null,
+      "dayDescription": null,
+      "conditions": "Route 971 to Hoi Lai Estate",
+      "sourceFareText": "7.7",
+      "tapAgain": {
+        "readers": [
+          "onboard"
+        ],
+        "sourceUrl": "https://www.citybus.com.hk/en/uploadedPressRelease/22170_20260311_ENG.pdf"
+      }
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/971.json",
+      "kind": "twoWaySectionFare",
+      "fareCents": 770,
+      "description": "石排灣至水街",
+      "from": null,
+      "to": null,
+      "dayDescription": null,
+      "conditions": "971往海麗邨",
+      "sourceFareText": "7.7",
+      "tapAgain": {
+        "readers": [
+          "onboard"
+        ],
+        "sourceUrl": "https://www.citybus.com.hk/en/uploadedPressRelease/22170_20260311_ENG.pdf"
+      }
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/971.json",
+      "kind": "twoWaySectionFare",
+      "fareCents": 730,
+      "description": "HKU Li Ka Shing Faculty of Medicine > Water Street",
+      "from": null,
+      "to": null,
+      "dayDescription": null,
+      "conditions": "Route 971 to Hoi Lai Estate",
+      "sourceFareText": "7.3",
+      "tapAgain": {
+        "readers": [
+          "onboard"
+        ],
+        "sourceUrl": "https://www.citybus.com.hk/en/uploadedPressRelease/22170_20260311_ENG.pdf"
+      }
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/971.json",
+      "kind": "twoWaySectionFare",
+      "fareCents": 730,
+      "description": "香港大學李嘉誠醫學院至水街",
+      "from": null,
+      "to": null,
+      "dayDescription": null,
+      "conditions": "971往海麗邨",
+      "sourceFareText": "7.3",
+      "tapAgain": {
+        "readers": [
+          "onboard"
+        ],
+        "sourceUrl": "https://www.citybus.com.hk/en/uploadedPressRelease/22170_20260311_ENG.pdf"
+      }
+    }
+  ],
   "interchanges": [
     {
       "language": "en",

@@ -1,12 +1,49 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-29T03:04:39+00:00",
+  "retrievedAt": "2026-12-30T01:28:20+00:00",
   "route": {
     "operator": "ctb",
     "id": "79",
     "number": "79"
   },
-  "sectionFares": [],
+  "sectionFares": [
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/79.json",
+      "kind": "twoWaySectionFare",
+      "fareCents": 1100,
+      "description": "Tai Wai Station > Wo Che Estate, Yuen Wo Road",
+      "from": null,
+      "to": null,
+      "dayDescription": null,
+      "conditions": "Route 79 to Queen's Hill Fanling (via: Tai Po)",
+      "sourceFareText": "11",
+      "tapAgain": {
+        "readers": [
+          "onboard"
+        ],
+        "sourceUrl": "https://www.citybus.com.hk/en/uploadedPressRelease/22170_20260311_ENG.pdf"
+      }
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/79.json",
+      "kind": "twoWaySectionFare",
+      "fareCents": 1100,
+      "description": "大圍站至禾輋邨, 源禾路",
+      "from": null,
+      "to": null,
+      "dayDescription": null,
+      "conditions": "79往粉嶺皇后山 (經:大埔)",
+      "sourceFareText": "11",
+      "tapAgain": {
+        "readers": [
+          "onboard"
+        ],
+        "sourceUrl": "https://www.citybus.com.hk/en/uploadedPressRelease/22170_20260311_ENG.pdf"
+      }
+    }
+  ],
   "interchanges": [
     {
       "language": "en",

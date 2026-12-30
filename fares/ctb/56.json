@@ -1,12 +1,49 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-29T03:04:39+00:00",
+  "retrievedAt": "2026-12-30T01:28:20+00:00",
   "route": {
     "operator": "ctb",
     "id": "56",
     "number": "56"
   },
-  "sectionFares": [],
+  "sectionFares": [
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/56.json",
+      "kind": "twoWaySectionFare",
+      "fareCents": 620,
+      "description": "Ching Tin Estate > Ng Lau Road, Lam Tei Interchange",
+      "from": null,
+      "to": null,
+      "dayDescription": null,
+      "conditions": "Route 56 to Sheung Shui (Tin Ping Estate)",
+      "sourceFareText": "6.2",
+      "tapAgain": {
+        "readers": [
+          "onboard"
+        ],
+        "sourceUrl": "https://www.citybus.com.hk/en/uploadedPressRelease/22170_20260311_ENG.pdf"
+      }
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/56.json",
+      "kind": "twoWaySectionFare",
+      "fareCents": 620,
+      "description": "菁田邨至五柳路, 藍地交匯處",
+      "from": null,
+      "to": null,
+      "dayDescription": null,
+      "conditions": "56往上水 (天平邨)",
+      "sourceFareText": "6.2",
+      "tapAgain": {
+        "readers": [
+          "onboard"
+        ],
+        "sourceUrl": "https://www.citybus.com.hk/en/uploadedPressRelease/22170_20260311_ENG.pdf"
+      }
+    }
+  ],
   "interchanges": [
     {
       "language": "en",

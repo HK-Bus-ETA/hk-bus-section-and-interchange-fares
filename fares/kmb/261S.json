@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-29T03:04:39+00:00",
+  "retrievedAt": "2026-12-30T01:28:20+00:00",
   "route": {
     "operator": "kmb",
     "id": "261S",
@@ -64,7 +64,7 @@
         },
         "sourceText": "減 $2.0"
       },
-      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
+      "conditions": null
     },
     {
       "language": "zh",
@@ -93,7 +93,7 @@
         },
         "sourceText": "減 $2.0"
       },
-      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
+      "conditions": null
     },
     {
       "language": "zh",
@@ -238,7 +238,7 @@
         },
         "sourceText": "減 $4.2"
       },
-      "conditions": null
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -267,7 +267,7 @@
         },
         "sourceText": "減 $4.2"
       },
-      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
+      "conditions": null
     },
     {
       "language": "zh",
@@ -339,8 +339,8 @@
       },
       "secondLeg": {
         "operator": null,
-        "routeNumber": "273",
-        "direction": "粉嶺(華明)",
+        "routeNumber": "270",
+        "direction": "翠麗花園",
         "sourceDirectionCode": null,
         "description": null
       },
@@ -368,6 +368,64 @@
       },
       "secondLeg": {
         "operator": null,
+        "routeNumber": "270",
+        "direction": "上水(太平)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "261S",
+        "direction": "上水(天平)",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "273",
+        "direction": "粉嶺(華明)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "261S",
+        "direction": "上水(天平)",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
         "routeNumber": "273A",
         "direction": "華明",
         "sourceDirectionCode": null,
@@ -376,6 +434,35 @@
       "location": "上水轉車站 - 上水站 (ND106)",
       "timeLimitMinutes": 150,
       "maxTransfers": 2,
+      "discount": {
+        "kind": "freeSecondLeg",
+        "amountsCents": {
+          "adult": 0
+        },
+        "sourceText": "免費"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "261S",
+        "direction": "上水(天平)",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "273B",
+        "direction": "上水(清河)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "上水轉車站 - 上水站 (ND483)",
+      "timeLimitMinutes": 150,
+      "maxTransfers": 1,
       "discount": {
         "kind": "freeSecondLeg",
         "amountsCents": {
@@ -470,7 +557,7 @@
         },
         "sourceText": "減 $16.9"
       },
-      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
+      "conditions": null
     },
     {
       "language": "zh",
@@ -528,7 +615,7 @@
         },
         "sourceText": "減 $15.7"
       },
-      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
+      "conditions": null
     },
     {
       "language": "zh",
@@ -905,7 +992,7 @@
         },
         "sourceText": "減 $14.3"
       },
-      "conditions": "適用第一程於屯門登車之乘客\nFor passenger boarding the first leg at Tuen Mun"
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客\n適用第一程於屯門登車之乘客\nFor passenger boarding the first leg at Tuen Mun"
     }
   ],
   "sources": []

@@ -1,12 +1,49 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-29T03:04:39+00:00",
+  "retrievedAt": "2026-12-30T01:28:20+00:00",
   "route": {
     "operator": "ctb",
     "id": "N930",
     "number": "N930"
   },
-  "sectionFares": [],
+  "sectionFares": [
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/N930.json",
+      "kind": "twoWaySectionFare",
+      "fareCents": 1090,
+      "description": "Tsuen Wan (Discovery Park) > Metroplaza, Hing Fong Road",
+      "from": null,
+      "to": null,
+      "dayDescription": null,
+      "conditions": "Route N930 to Causeway Bay (Moreton Terrace)",
+      "sourceFareText": "10.9",
+      "tapAgain": {
+        "readers": [
+          "onboard"
+        ],
+        "sourceUrl": "https://www.citybus.com.hk/en/uploadedPressRelease/22170_20260311_ENG.pdf"
+      }
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/N930.json",
+      "kind": "twoWaySectionFare",
+      "fareCents": 1090,
+      "description": "荃灣 (愉景新城)至新都會廣場, 興芳路",
+      "from": null,
+      "to": null,
+      "dayDescription": null,
+      "conditions": "N930往銅鑼灣 (摩頓台)",
+      "sourceFareText": "10.9",
+      "tapAgain": {
+        "readers": [
+          "onboard"
+        ],
+        "sourceUrl": "https://www.citybus.com.hk/en/uploadedPressRelease/22170_20260311_ENG.pdf"
+      }
+    }
+  ],
   "interchanges": [],
   "sources": [
     {

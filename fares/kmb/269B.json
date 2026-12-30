@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-29T03:04:39+00:00",
+  "retrievedAt": "2026-12-30T01:28:20+00:00",
   "route": {
     "operator": "kmb",
     "id": "269B",
@@ -126,7 +126,7 @@
         },
         "sourceText": "減 $2.0"
       },
-      "conditions": null
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -256,6 +256,64 @@
       },
       "secondLeg": {
         "operator": null,
+        "routeNumber": "49",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "269B",
+        "direction": "紅磡(紅鸞道)",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "49E",
+        "direction": "將軍澳工業邨",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 1,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 420
+        },
+        "sourceText": "減 $4.2"
+      },
+      "conditions": null
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "269B",
+        "direction": "紅磡(紅鸞道)",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
         "routeNumber": "68E",
         "direction": "青衣站",
         "sourceDirectionCode": null,
@@ -358,7 +416,7 @@
         },
         "sourceText": "減 $20.8"
       },
-      "conditions": null
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -416,7 +474,7 @@
         },
         "sourceText": "減 $11.5"
       },
-      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
+      "conditions": null
     },
     {
       "language": "zh",
@@ -532,7 +590,7 @@
         },
         "sourceText": "減 $4.2"
       },
-      "conditions": null
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -590,7 +648,7 @@
         },
         "sourceText": "減 $6.7"
       },
-      "conditions": null
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -793,7 +851,7 @@
         },
         "sourceText": "減 $20.8"
       },
-      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
+      "conditions": null
     },
     {
       "language": "zh",
@@ -822,7 +880,7 @@
         },
         "sourceText": "減 $20.8"
       },
-      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
+      "conditions": null
     },
     {
       "language": "zh",
@@ -1025,7 +1083,7 @@
         },
         "sourceText": "免費"
       },
-      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
+      "conditions": null
     },
     {
       "language": "zh",
@@ -1112,7 +1170,7 @@
         },
         "sourceText": "減 $17.2"
       },
-      "conditions": null
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -1141,7 +1199,7 @@
         },
         "sourceText": "減 $17.1"
       },
-      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
+      "conditions": null
     },
     {
       "language": "zh",
@@ -1199,7 +1257,7 @@
         },
         "sourceText": "減 $17.1"
       },
-      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
+      "conditions": null
     },
     {
       "language": "zh",
@@ -1547,7 +1605,7 @@
         },
         "sourceText": "減 $15.7"
       },
-      "conditions": null
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -1750,7 +1808,7 @@
         },
         "sourceText": "減 $20.8"
       },
-      "conditions": null
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -1808,7 +1866,7 @@
         },
         "sourceText": "減 $20.8"
       },
-      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
+      "conditions": null
     },
     {
       "language": "zh",
@@ -2156,7 +2214,7 @@
         },
         "sourceText": "減 $4.2"
       },
-      "conditions": null
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -2185,7 +2243,7 @@
         },
         "sourceText": "減 $4.2"
       },
-      "conditions": null
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -2214,7 +2272,7 @@
         },
         "sourceText": "減 $4.2"
       },
-      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
+      "conditions": null
     },
     {
       "language": "zh",
@@ -2388,7 +2446,7 @@
         },
         "sourceText": "減 $4.2"
       },
-      "conditions": null
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -2446,7 +2504,7 @@
         },
         "sourceText": "減 $4.2"
       },
-      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
+      "conditions": null
     },
     {
       "language": "zh",
@@ -2475,7 +2533,7 @@
         },
         "sourceText": "減 $4.2"
       },
-      "conditions": null
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -2939,7 +2997,7 @@
         },
         "sourceText": "減 $4.2"
       },
-      "conditions": null
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -2997,7 +3055,7 @@
         },
         "sourceText": "減 $4.2"
       },
-      "conditions": null
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -3142,7 +3200,7 @@
         },
         "sourceText": "減 $4.2"
       },
-      "conditions": null
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -3171,7 +3229,7 @@
         },
         "sourceText": "減 $4.2"
       },
-      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
+      "conditions": null
     },
     {
       "language": "zh",
@@ -3258,7 +3316,7 @@
         },
         "sourceText": "免費"
       },
-      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
+      "conditions": null
     },
     {
       "language": "zh",
@@ -3345,7 +3403,7 @@
         },
         "sourceText": "減 $4.2"
       },
-      "conditions": null
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -3432,7 +3490,7 @@
         },
         "sourceText": "免費"
       },
-      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
+      "conditions": null
     },
     {
       "language": "zh",
@@ -3490,7 +3548,7 @@
         },
         "sourceText": "免費"
       },
-      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
+      "conditions": null
     },
     {
       "language": "zh",
@@ -3577,7 +3635,7 @@
         },
         "sourceText": "免費"
       },
-      "conditions": null
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -3664,7 +3722,7 @@
         },
         "sourceText": "免費"
       },
-      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
+      "conditions": null
     },
     {
       "language": "zh",
@@ -3867,7 +3925,7 @@
         },
         "sourceText": "減 $4.2"
       },
-      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
+      "conditions": null
     },
     {
       "language": "zh",
@@ -3983,7 +4041,7 @@
         },
         "sourceText": "免費"
       },
-      "conditions": null
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -4012,7 +4070,7 @@
         },
         "sourceText": "減 $4.2"
       },
-      "conditions": null
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -4157,7 +4215,7 @@
         },
         "sourceText": "減 $4.2"
       },
-      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
+      "conditions": null
     },
     {
       "language": "zh",
@@ -4360,7 +4418,7 @@
         },
         "sourceText": "減 $19.8"
       },
-      "conditions": null
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -4418,7 +4476,7 @@
         },
         "sourceText": "減 $19.8"
       },
-      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
+      "conditions": null
     },
     {
       "language": "zh",
@@ -4505,7 +4563,7 @@
         },
         "sourceText": "減 $15.7"
       },
-      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
+      "conditions": null
     },
     {
       "language": "zh",
@@ -4592,7 +4650,7 @@
         },
         "sourceText": "減 $19.8"
       },
-      "conditions": null
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -4679,7 +4737,7 @@
         },
         "sourceText": "減 $20.8"
       },
-      "conditions": null
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -4940,7 +4998,7 @@
         },
         "sourceText": "免費"
       },
-      "conditions": null
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -4969,7 +5027,7 @@
         },
         "sourceText": "減 $11.5"
       },
-      "conditions": null
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",

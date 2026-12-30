@@ -1,12 +1,121 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-29T03:04:39+00:00",
+  "retrievedAt": "2026-12-30T01:28:20+00:00",
   "route": {
     "operator": "ctb",
     "id": "B13",
     "number": "B13"
   },
-  "sectionFares": [],
+  "sectionFares": [
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/B13.json",
+      "kind": "twoWaySectionFare",
+      "fareCents": 770,
+      "description": "Ko Po Tsuen, Kam Tin Road > San Tin",
+      "from": null,
+      "to": null,
+      "dayDescription": null,
+      "conditions": "Route B13 to Huanggang Port",
+      "sourceFareText": "7.7",
+      "tapAgain": {
+        "readers": [
+          "onboard"
+        ],
+        "sourceUrl": "https://www.citybus.com.hk/en/uploadedPressRelease/22170_20260311_ENG.pdf"
+      }
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/B13.json",
+      "kind": "twoWaySectionFare",
+      "fareCents": 770,
+      "description": "高埔村, 錦田公路至新田",
+      "from": null,
+      "to": null,
+      "dayDescription": null,
+      "conditions": "B13往皇崗口岸",
+      "sourceFareText": "7.7",
+      "tapAgain": {
+        "readers": [
+          "onboard"
+        ],
+        "sourceUrl": "https://www.citybus.com.hk/en/uploadedPressRelease/22170_20260311_ENG.pdf"
+      }
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/B13.json",
+      "kind": "twoWaySectionFare",
+      "fareCents": 1350,
+      "description": "Huanggang Port > Tai Lam Tunnel Bus-Bus Interchange",
+      "from": null,
+      "to": null,
+      "dayDescription": null,
+      "conditions": "Route B13 to Siu Sai Wan (Island Resort)",
+      "sourceFareText": "13.5",
+      "tapAgain": {
+        "readers": [
+          "onboard"
+        ],
+        "sourceUrl": "https://www.citybus.com.hk/en/uploadedPressRelease/22170_20260311_ENG.pdf"
+      }
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/B13.json",
+      "kind": "twoWaySectionFare",
+      "fareCents": 1350,
+      "description": "皇崗口岸至大欖隧道巴士轉乘站",
+      "from": null,
+      "to": null,
+      "dayDescription": null,
+      "conditions": "B13往小西灣 (藍灣半島)",
+      "sourceFareText": "13.5",
+      "tapAgain": {
+        "readers": [
+          "onboard"
+        ],
+        "sourceUrl": "https://www.citybus.com.hk/en/uploadedPressRelease/22170_20260311_ENG.pdf"
+      }
+    },
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/B13.json",
+      "kind": "twoWaySectionFare",
+      "fareCents": 1230,
+      "description": "Huanggang Port > San Tin",
+      "from": null,
+      "to": null,
+      "dayDescription": null,
+      "conditions": "Route B13 to Siu Sai Wan (Island Resort)",
+      "sourceFareText": "12.3",
+      "tapAgain": {
+        "readers": [
+          "onboard"
+        ],
+        "sourceUrl": "https://www.citybus.com.hk/en/uploadedPressRelease/22170_20260311_ENG.pdf"
+      }
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/B13.json",
+      "kind": "twoWaySectionFare",
+      "fareCents": 1230,
+      "description": "皇崗口岸至新田",
+      "from": null,
+      "to": null,
+      "dayDescription": null,
+      "conditions": "B13往小西灣 (藍灣半島)",
+      "sourceFareText": "12.3",
+      "tapAgain": {
+        "readers": [
+          "onboard"
+        ],
+        "sourceUrl": "https://www.citybus.com.hk/en/uploadedPressRelease/22170_20260311_ENG.pdf"
+      }
+    }
+  ],
   "interchanges": [
     {
       "language": "en",

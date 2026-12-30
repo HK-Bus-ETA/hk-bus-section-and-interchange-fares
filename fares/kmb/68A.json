@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-29T03:04:39+00:00",
+  "retrievedAt": "2026-12-30T01:28:20+00:00",
   "route": {
     "operator": "kmb",
     "id": "68A",
@@ -110,7 +110,7 @@
         },
         "sourceText": "減 $2.0"
       },
-      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
+      "conditions": null
     },
     {
       "language": "zh",
@@ -197,7 +197,7 @@
         },
         "sourceText": "減 $4.2"
       },
-      "conditions": null
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -255,7 +255,7 @@
         },
         "sourceText": "減 $4.2"
       },
-      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
+      "conditions": null
     },
     {
       "language": "zh",
@@ -429,7 +429,7 @@
         },
         "sourceText": "減 $4.2"
       },
-      "conditions": null
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -574,7 +574,7 @@
         },
         "sourceText": "減 $4.2"
       },
-      "conditions": null
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -661,7 +661,7 @@
         },
         "sourceText": "減 $4.2"
       },
-      "conditions": null
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -719,7 +719,36 @@
         },
         "sourceText": "減 $8.3"
       },
-      "conditions": "適用第一程於荃灣前登車之乘客\nFor passenger boarding the first leg before Tsuen Wan"
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客\n適用第一程於荃灣前登車之乘客\nFor passenger boarding the first leg before Tsuen Wan"
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.kmb.hk/storage/BBI_routeF1.js",
+      "firstLeg": {
+        "operator": "kmb",
+        "routeNumber": "68A",
+        "direction": "青衣站",
+        "sourceDirectionCode": "F1",
+        "description": null
+      },
+      "secondLeg": {
+        "operator": null,
+        "routeNumber": "49E",
+        "direction": "青衣(長宏邨)",
+        "sourceDirectionCode": null,
+        "description": null
+      },
+      "location": "任何能接駁第二程路線的巴士站",
+      "timeLimitMinutes": 120,
+      "maxTransfers": 2,
+      "discount": {
+        "kind": "reduction",
+        "amountsCents": {
+          "adult": 1260
+        },
+        "sourceText": "減 $12.6"
+      },
+      "conditions": null
     },
     {
       "language": "zh",
@@ -748,7 +777,7 @@
         },
         "sourceText": "兩程合共 $12.6"
       },
-      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
+      "conditions": null
     },
     {
       "language": "zh",
@@ -835,7 +864,7 @@
         },
         "sourceText": "免費"
       },
-      "conditions": null
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -951,7 +980,7 @@
         },
         "sourceText": "減 $12.1"
       },
-      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客\n適用第一程於藍地或之前登車之乘客\nFor passenger boarding the first leg on or before Lam Tei"
+      "conditions": "適用第一程於藍地或之前登車之乘客\nFor passenger boarding the first leg on or before Lam Tei"
     },
     {
       "language": "zh",
@@ -1009,7 +1038,7 @@
         },
         "sourceText": "減 $12.1"
       },
-      "conditions": "適用第一程於藍地或之前登車之乘客\nFor passenger boarding the first leg on or before Lam Tei"
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客\n適用第一程於藍地或之前登車之乘客\nFor passenger boarding the first leg on or before Lam Tei"
     },
     {
       "language": "zh",
@@ -1270,7 +1299,7 @@
         },
         "sourceText": "減 $12.1"
       },
-      "conditions": "適用第一程於藍地或之前登車之乘客\nFor passenger boarding the first leg on or before Lam Tei"
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客\n適用第一程於藍地或之前登車之乘客\nFor passenger boarding the first leg on or before Lam Tei"
     },
     {
       "language": "zh",
@@ -1328,7 +1357,7 @@
         },
         "sourceText": "減 $4.2"
       },
-      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
+      "conditions": null
     },
     {
       "language": "zh",
@@ -1705,7 +1734,7 @@
         },
         "sourceText": "減 $12.1"
       },
-      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客\n適用第一程於藍地或之前登車之乘客\nFor passenger boarding the first leg on or before Lam Tei"
+      "conditions": "適用第一程於藍地或之前登車之乘客\nFor passenger boarding the first leg on or before Lam Tei"
     },
     {
       "language": "zh",
@@ -1763,7 +1792,7 @@
         },
         "sourceText": "減 $12.1"
       },
-      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客\n適用第一程於藍地或之前登車之乘客\nFor passenger boarding the first leg on or before Lam Tei"
+      "conditions": "適用第一程於藍地或之前登車之乘客\nFor passenger boarding the first leg on or before Lam Tei"
     },
     {
       "language": "zh",
@@ -1966,7 +1995,7 @@
         },
         "sourceText": "減 $4.2"
       },
-      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
+      "conditions": null
     },
     {
       "language": "zh",
@@ -2082,7 +2111,7 @@
         },
         "sourceText": "減 $4.0"
       },
-      "conditions": null
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -2140,7 +2169,7 @@
         },
         "sourceText": "減 $12.1"
       },
-      "conditions": null
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -2198,7 +2227,7 @@
         },
         "sourceText": "減 $12.1"
       },
-      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客\n適用第一程於藍地或之前登車之乘客\nFor passenger boarding the first leg on or before Lam Tei"
+      "conditions": "適用第一程於藍地或之前登車之乘客\nFor passenger boarding the first leg on or before Lam Tei"
     },
     {
       "language": "zh",
@@ -2227,7 +2256,7 @@
         },
         "sourceText": "減 $12.1"
       },
-      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客\n適用第一程於藍地或之前登車之乘客\nFor passenger boarding the first leg on or before Lam Tei"
+      "conditions": "適用第一程於藍地或之前登車之乘客\nFor passenger boarding the first leg on or before Lam Tei"
     },
     {
       "language": "zh",
@@ -2256,7 +2285,7 @@
         },
         "sourceText": "減 $12.1"
       },
-      "conditions": "適用第一程於藍地或之前登車之乘客\nFor passenger boarding the first leg on or before Lam Tei"
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客\n適用第一程於藍地或之前登車之乘客\nFor passenger boarding the first leg on or before Lam Tei"
     },
     {
       "language": "zh",
@@ -2314,7 +2343,7 @@
         },
         "sourceText": "減 $12.1"
       },
-      "conditions": "適用第一程於藍地或之前登車之乘客\nFor passenger boarding the first leg on or before Lam Tei"
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客\n適用第一程於藍地或之前登車之乘客\nFor passenger boarding the first leg on or before Lam Tei"
     },
     {
       "language": "zh",
@@ -2488,7 +2517,7 @@
         },
         "sourceText": "減 $12.6"
       },
-      "conditions": null
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -2575,7 +2604,7 @@
         },
         "sourceText": "減 $12.6"
       },
-      "conditions": null
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -2807,7 +2836,7 @@
         },
         "sourceText": "減 $12.6"
       },
-      "conditions": null
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -2836,7 +2865,7 @@
         },
         "sourceText": "減 $4.2"
       },
-      "conditions": null
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -2884,7 +2913,7 @@
         "sourceDirectionCode": null,
         "description": null
       },
-      "location": "香港家庭計劃指導會 (YL220)",
+      "location": "元朗盲人安老院 (YL220)",
       "timeLimitMinutes": 120,
       "maxTransfers": 3,
       "discount": {
@@ -2923,7 +2952,7 @@
         },
         "sourceText": "減 $12.1"
       },
-      "conditions": "適用第一程於藍地或之前登車之乘客\nFor passenger boarding the first leg on or before Lam Tei"
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客\n適用第一程於藍地或之前登車之乘客\nFor passenger boarding the first leg on or before Lam Tei"
     },
     {
       "language": "zh",
@@ -3010,7 +3039,7 @@
         },
         "sourceText": "減 $2.0"
       },
-      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
+      "conditions": null
     },
     {
       "language": "zh",
@@ -3097,7 +3126,7 @@
         },
         "sourceText": "減 $2.0"
       },
-      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
+      "conditions": null
     },
     {
       "language": "zh",
@@ -3126,7 +3155,7 @@
         },
         "sourceText": "免費"
       },
-      "conditions": null
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -3213,7 +3242,7 @@
         },
         "sourceText": "免費"
       },
-      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
+      "conditions": null
     },
     {
       "language": "zh",
@@ -3300,7 +3329,7 @@
         },
         "sourceText": "免費"
       },
-      "conditions": null
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -3329,7 +3358,7 @@
         },
         "sourceText": "免費"
       },
-      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
+      "conditions": null
     },
     {
       "language": "zh",
@@ -3532,7 +3561,7 @@
         },
         "sourceText": "免費"
       },
-      "conditions": null
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -4054,7 +4083,7 @@
         },
         "sourceText": "免費"
       },
-      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
+      "conditions": null
     },
     {
       "language": "zh",
@@ -4112,7 +4141,7 @@
         },
         "sourceText": "免費"
       },
-      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
+      "conditions": null
     },
     {
       "language": "zh",
@@ -4228,7 +4257,7 @@
         },
         "sourceText": "免費"
       },
-      "conditions": null
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -4257,7 +4286,7 @@
         },
         "sourceText": "減 $12.1"
       },
-      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客\n適用第一程於屯門公路轉車後登車之乘客\nFor passenger boarding the first leg after Tuen Mun Road Interchange"
+      "conditions": "適用第一程於屯門公路轉車後登車之乘客\nFor passenger boarding the first leg after Tuen Mun Road Interchange"
     },
     {
       "language": "zh",
@@ -4634,7 +4663,7 @@
         },
         "sourceText": "免費"
       },
-      "conditions": null
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -4779,7 +4808,7 @@
         },
         "sourceText": "減 $12.6"
       },
-      "conditions": null
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -4924,7 +4953,7 @@
         },
         "sourceText": "減 $12.6"
       },
-      "conditions": null
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -4953,7 +4982,7 @@
         },
         "sourceText": "減 $12.6"
       },
-      "conditions": null
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -5011,7 +5040,7 @@
         },
         "sourceText": "減 $12.6"
       },
-      "conditions": null
+      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
     },
     {
       "language": "zh",
@@ -5214,7 +5243,7 @@
         },
         "sourceText": "減 $4.2"
       },
-      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客"
+      "conditions": null
     },
     {
       "language": "zh",
@@ -5272,7 +5301,7 @@
         },
         "sourceText": "減 $10.5"
       },
-      "conditions": "轉乘優惠只適用於第一程於荃灣或以後登車之乘客\n適用於第一程在屯門公路轉車站之前登車之乘客\nFor passengers boarding first leg before Tuen Mun Road BBI"
+      "conditions": "適用於第一程在屯門公路轉車站之前登車之乘客\nFor passengers boarding first leg before Tuen Mun Road BBI"
     },
     {
       "language": "zh",

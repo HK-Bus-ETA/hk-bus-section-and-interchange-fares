@@ -1,12 +1,49 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-29T03:04:39+00:00",
+  "retrievedAt": "2026-12-30T01:28:20+00:00",
   "route": {
     "operator": "ctb",
     "id": "79X",
     "number": "79X"
   },
-  "sectionFares": [],
+  "sectionFares": [
+    {
+      "language": "en",
+      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/79X.json",
+      "kind": "twoWaySectionFare",
+      "fareCents": 1100,
+      "description": "Queen's Hill Estate > Chun Yiu, Sha Tau Kok Road",
+      "from": null,
+      "to": null,
+      "dayDescription": null,
+      "conditions": "Route 79X to Cheung Sha Wan (Kom Tsun Street) (via: Mong Kok)",
+      "sourceFareText": "11",
+      "tapAgain": {
+        "readers": [
+          "onboard"
+        ],
+        "sourceUrl": "https://www.citybus.com.hk/en/uploadedPressRelease/22170_20260311_ENG.pdf"
+      }
+    },
+    {
+      "language": "zh",
+      "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/79X.json",
+      "kind": "twoWaySectionFare",
+      "fareCents": 1100,
+      "description": "皇后山邨至磚窰, 沙頭角公路",
+      "from": null,
+      "to": null,
+      "dayDescription": null,
+      "conditions": "79X往長沙灣 (甘泉街) (經: 旺角)",
+      "sourceFareText": "11",
+      "tapAgain": {
+        "readers": [
+          "onboard"
+        ],
+        "sourceUrl": "https://www.citybus.com.hk/en/uploadedPressRelease/22170_20260311_ENG.pdf"
+      }
+    }
+  ],
   "interchanges": [
     {
       "language": "en",
