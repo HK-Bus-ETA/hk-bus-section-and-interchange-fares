@@ -1192,5 +1192,26 @@
       "language": "zh",
       "sourceUrl": "https://www.citybus.com.hk/concession/tc/route/78P"
     }
-  ]
+  ],
+  "refresh": {
+    "status": "stale",
+    "attemptedAt": "2027-01-02T01:20:39+00:00",
+    "unavailableSources": [
+      {
+        "language": null,
+        "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/78P.json",
+        "status": "unavailable"
+      },
+      {
+        "language": "en",
+        "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/78P",
+        "status": "unavailable"
+      },
+      {
+        "language": "zh",
+        "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/78P",
+        "status": "unavailable"
+      }
+    ]
+  }
 }

@@ -3639,5 +3639,21 @@
       "language": "zh",
       "sourceUrl": "https://www.citybus.com.hk/concession/tc/route/78C"
     }
-  ]
+  ],
+  "refresh": {
+    "status": "stale",
+    "attemptedAt": "2027-01-02T01:20:39+00:00",
+    "unavailableSources": [
+      {
+        "language": "en",
+        "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/78C",
+        "status": "unavailable"
+      },
+      {
+        "language": "zh",
+        "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/78C",
+        "status": "unavailable"
+      }
+    ]
+  }
 }

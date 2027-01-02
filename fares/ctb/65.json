@@ -6708,5 +6708,26 @@
       "language": "zh",
       "sourceUrl": "https://www.citybus.com.hk/concession/tc/route/65"
     }
-  ]
+  ],
+  "refresh": {
+    "status": "stale",
+    "attemptedAt": "2027-01-02T01:20:39+00:00",
+    "unavailableSources": [
+      {
+        "language": null,
+        "sourceUrl": "https://www.citybus.com.hk/app/newfare/data/65.json",
+        "status": "unavailable"
+      },
+      {
+        "language": "en",
+        "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/en/65",
+        "status": "unavailable"
+      },
+      {
+        "language": "zh",
+        "sourceUrl": "https://www.citybus.com.hk/concessionApi/public/bbi/api/v1/route/tc/65",
+        "status": "unavailable"
+      }
+    ]
+  }
 }
